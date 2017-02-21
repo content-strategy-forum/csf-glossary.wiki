@@ -2,36 +2,36 @@ The **Issues** feature of a GitHub repository is extremely important and useful.
 
 # Reasons to create an issue
 
-There are 5 scenarios for why you might create an issue:
+There are 5 situations for why you might create an issue:
 
-## 1) Make a claim to write or revise a definition for a target glossary term
+1. Make a claim to write or finish a definition for a target glossary term
+1. Propose a new term, challenge a target term, or argue to reinstate a dropped term
+1. Challenge a definition article draft if you think it has one or more problems
+1. Give general feedback on any aspect of the glossary initiative
+1. Ask a question when the answer isn't already provided somewhere (please scour the wiki and README pages first)
 
-We use a [glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k/edit#gid=0) to:
+**Issues about terms:**
+With respect to the first two situations on _terms_, we should try to never create more than one issue for a given term, whether or not the issue is open or closed. This way we keep all the decision history for a given term together in one thread. If a term issue is closed, we can always reopen it if warranted, depending what labels it's flagged with. If an issue is flagged with **dropped term** and **no debate**, the issue is dead and not debatable.
 
-1. Keep an inventory of target terms (those we expect to write definitions for at any given time).
-1. Track images and provide their necessary microcopy per given definition article.
-1. Track metadata per given definition article.
+For issues concerning specific terms, title should begin with the "term:" namespace, followed by the term itself (all lowercase is fine). For example: `term: content audit`. This makes it easy to see at a glance that the issue is about a specific term, for whatever reason. 
 
-Look through the target terms and find one you might like to start a draft for or finish. If there's no issue started for the term already (you might have to search/filter issues by status, name, etc), or you're claiming to revise/finish a definition that has not issue, create a new issue and:
+To claim a term to write or finish a definition for, first find the term you want in the **Target terms** tab of the [glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k/edit#gid=0). Then search through the existing issues for the repository to see if there's not already an issue for it. If there is, use the existing issue. If not, start a new issue and add the title as described. In the message body, indicate what your intentions are and give a time when you might start. Don't claim a term then forget about it for more than 7 days, or you lose your right to the claim; someone else can claim it away from you in that case. Before saving the issue, flag the issue with the blue **definition claimed** label, and remove any other flags that might conflict with the new status.
 
-* Enter title as `term: "term"`, and replace `"term"` with the term you choose.
-* Provide a note about when you might work on the draft (don't claim a term and forget about or your claim will be removed).
-* Label it with the blue **claimed definition** label.
+To propose a new term for consideration. Start a new issue with the appropriate term title as describe, provide a brief argument for your proposal, and flag the issue with the **term pending** and *opinions needed** labels. Wait for the eventual reply/debate. If the term is favored after debate, the term will be added to the glossary terms register. If not favored, the term will be flagged with the **term dropped** label and the issue closed. If it's a stalemate situation, the issue remains in a perpetual **term pending** / **opinions needed** state and no action is taken on it until a decision is made one way or the other.
 
-Start the definition draft, when ready, or revise/finish one that was started. 
+To challenge an existing target term in the register, find it's associated repo issue, reply to the thread with your argument for removal, and flag it with the **term challenged** label. Keep in mind a challenge like this is expected before people invest time/effort on writing a definition, so if you do challenge a term or definition after the fact, it should be be with a strong argument.
 
-## 2) Propose a new term, challenge a target term, or argue to reinstate a dropped term
+**Propose a new term, challenge a target term, or argue to reinstate a dropped term:**
 
 Now that we're using GitHub, we can simplify that register a bit.
 
-## 3) Challenge a definition article draft if you think it has one or more problems
+**Challenge a definition article draft if you think it has one or more problems:**
 
 
-## 4) Give general feedback on any aspect of the glossary initiative
+**Give general feedback on any aspect of the glossary initiative:**
 
 
-## 5) Ask a question when the answer isn't already provided somewhere (please scour the wiki and README pages first).
-
+**Ask a question when the answer isn't already provided somewhere (please scour the wiki and README pages first):**
 
 
 
