@@ -22,7 +22,7 @@ Provide simple examples if it helps clarify understanding. Add your examples eit
 
 **Cross-linking:** 
 
-If you're definition uses a term elsewhere in the glossary repo, surround it with double straight brackets, [[like this]], so editors know where to bridge links later. 
+If you're definition uses a term elsewhere in the glossary repo, surround it with double straight brackets, `[[term]]`, so editors know where to bridge links later. 
 
 # Related terms
 
