@@ -39,7 +39,7 @@ Avoid suggesting the addition of “buzzy” terms, like _engagement_, _storytel
 
 (Keep in mind this is the kind of thing that can be [challenged and debated with Issues](Using-Issues-for-collaboration).)
 
-### Formatting
+# Formatting
 
 We'll use Markdown for formatting article drafts here in the repository because GitHub favors it and it transfers easily to the production CMS when the time comes. See [GitHub's Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) for the Markdown that GitHub actually supports. 
 
@@ -91,7 +91,7 @@ Alt: alt text here
 
 However, if you're intention is to provide a missing image for a definition that has already been drafted, or to provide one you think is better than what might exist, you must 'challenge the definition' using the associated issue. Read the doc on [Using issues for collaboration](Using-Issues-for-collaboration), notably the section on challenging definitions.
 
-## The target working state for a definition draft
+# The target working state for a definition draft
 
 A definition is considered in a working (production-grade) state when the draft file includes:
 
