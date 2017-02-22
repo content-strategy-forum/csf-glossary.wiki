@@ -2,16 +2,27 @@ The **Issues** feature of a GitHub repository is extremely important and useful.
 
 # Reasons to create an issue
 
-There are 5 situations for why you might create an issue:
+There are 5 situations that warrant creating an issue:
 
-1. Make a claim to write or finish a definition for a target glossary term
-1. Propose a new term, challenge a target term, or argue to reinstate a dropped term
-1. Challenge a definition article draft if you think it has one or more problems
-1. Give general feedback on any aspect of the glossary initiative
-1. Ask a question when the answer isn't already provided somewhere (please scour the wiki and README pages first)
+1. Make a claim to write or finish a definition for a target glossary term.
+1. Propose a new term, challenge a target term, or argue to reinstate a dropped term.
+1. Challenge a definition article draft if you think it has one or more problems.
+1. Give general feedback on any aspect of the glossary initiative.
+1. Ask a question when the answer isn't already provided somewhere (please scour the wiki and README pages first).
 
-**Issues about terms:**
-With respect to the first two situations on _terms_, we should try to never create more than one issue for a given term, whether or not the issue is open or closed. This way we keep all the decision history for a given term together in one thread. If a term issue is closed, we can always reopen it if warranted, depending what labels it's flagged with. If an issue is flagged with **dropped term** and **no debate**, the issue is dead and not debatable.
+We'll detail these situations closer in a minute, but first a couple of useful feature descriptions.
+
+# Essential issue features
+
+GitHub issues, like [the issues for this repo](https://github.com/content-strategy-forum/csf-glossary/issues), have three main features: Filters, Labels, and Milestones. We're only concerned with the first two, and mostly with Labels.
+
+Filters are simply a way to filter the issues list.  The **Filters** might be useful for you too when there starts to be many issues in the repo.
+
+
+
+**Issues concerning glossary terms:**
+
+With respect to the first two situations above on _terms_, try not to create more than one issue for a given term, whether or not the issue is open or closed. This way we keep all decision history for a given term together in one thread. If a term issue is closed, we can always reopen it if warranted, depending on how it's flagged. For example, if an issue is flagged with **dropped term** and **no debate**, then it's permanently closed and not debatable. 
 
 For issues concerning specific terms, title should begin with the "term:" namespace, followed by the term itself (all lowercase is fine). For example: `term: content audit`. This makes it easy to see at a glance that the issue is about a specific term, for whatever reason. 
 
@@ -32,7 +43,6 @@ Now that we're using GitHub, we can simplify that register a bit.
 
 
 **Ask a question when the answer isn't already provided somewhere (please scour the wiki and README pages first):**
-
 
 
 
