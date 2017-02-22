@@ -46,7 +46,7 @@ You will use labels according to the 5 situations listed at top of this page. We
 
 With respect to the first two situations listed at top concerning _terms_... 
 
-If a term issue is closed, we can always reopen it if warranted, depending on how it's labeled. For example, if a term issue is labeled with **dropped term** and **no debate**, then it's permanently closed. In that case, if your intention was to argue for adding the term back to the glossary, forget about it. But that's probably not the norm. It's unlikely that we'll have to constantly debate decisions that were originally made on good reason. Give it a year at least.
+If a term issue is closed, we can always reopen it if warranted, depending on how it's labeled. For example, if a term issue is labeled with **dropped term** and **dead issue**, then it's permanently closed. In that case, if your intention was to argue for adding the term back to the glossary, forget about it. But that's probably not the norm. It's unlikely that we'll have to constantly debate decisions that were originally made on good reason. Give it a year at least.
 
 ## Titling term issues
 
@@ -72,13 +72,13 @@ The suggested workflow:
 
 ## Propose a new term
 
-To propose a new term for consideration, start a new issue with the appropriate term title as describe, provide a brief argument for your proposal, and add the labels **term pending** and *opinions needed**. 
+To propose a new term for consideration, start a new issue with the appropriate term title as describe, provide a brief argument for your proposal, and add the labels **term pending** and *debate needed**. 
 
 Wait for the eventual reply/debate. You'll be notified via email from the system when a reply is made.
 
 If the term is favored after debate, the term will be added to the glossary terms register, and you should make sure editors do, in case they are slow moving. If not favored after debate, the term will be flagged with the **term dropped** label and the issue closed. 
 
-If the debating results in a stalemate situation, the issue remains in a perpetual **term pending** / **opinions needed** state and no action is taken on the term until a decision is made, eventually, one way or the other. 
+If the debating results in a stalemate situation, the issue remains in a perpetual **term pending** and **debate needed** state and no action is taken on the term until a decision is made, eventually, one way or the other. 
 
 ## Challenge an existing term
 
