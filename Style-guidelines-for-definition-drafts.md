@@ -63,7 +63,7 @@ It's fine to use the _ideas_ discussed in your source information as part of you
 
 > John Von Hämmer at JVH Media Inc. says, "dada, dada, bla-bla". So that's the end of it then. We've got nothing more to say on the matter.
 
-There's nothing wrong with inline citations, generally speaking, but in this case we want definition copy free of such verbiage so it reads clear and easy. (And, btw, there's likely more to say on the matter regardless of what  Mr. Hämmer says.)
+There's nothing wrong with inline citations, generally speaking, but in this case we want definition copy free of such verbiage so it reads clear and easy. (And, there's likely more to say on the matter regardless of what  Mr. Hämmer says.)
 
 References should be added as footnotes, with footnote numbers added to the ends of sentences for which source information is most applicable. Add the numbers using syntax like this: `[^1]`. Then, provide the reference at the bottom of the article in numbered list fashion. We won't be keeping footnotes _and_ a comprehensive bibliography (e.g. at the back of the entire glossary), so structure your references in a more bibliography-like format: 
 
