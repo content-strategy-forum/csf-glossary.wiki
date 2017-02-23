@@ -23,7 +23,7 @@ Oh, one last heads up before we dive in.
 
 In addition to using the GitHub client for working with the glossary repo, you'll need a text editor that supports the Markdown file format, `.md`. Mac users will have this covered, no doubt. Linux users too. Windows users may have to look into this. (Hey, any break from MS Word is a good thing.)
 
-You won't have to use a lot of Markdown, but you do need to be able to work with Markdown files, and a little Markdown formatting — very little — is expected in your definition copy. But that's as close as you'll ever get to code. See the [[Style guidelines for definition drafts]] for more idea of how much Markdown we're talking about.
+You won't have to use a lot of Markdown, but you do need to be able to work with Markdown files, and a little Markdown formatting — very little — is expected in your definition copy. But that's as close as you'll ever get to code. See the [[Style guidelines for definition drafts]] for more idea of how much Markdown we're talking about (not much).
 
 # The mile-high look at GitHub ecology
 
