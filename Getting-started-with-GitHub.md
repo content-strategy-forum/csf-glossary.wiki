@@ -6,7 +6,7 @@ Let's be honest, GitHub tends to be scary to non dev/designer types because of t
 
 Hear us out. It's not as hard as the unfortunate vocabulary would make it sound. If you can use Google Drive, you can use GitHub. And if you had the impression, say from a long past run-in with a team using subversion (another one of those nasty words), that you needed to be a command-line jockey to work with a repository... Pfft! Have no fear. It is not true anymore. GitHub provides a free client application requires no knowledge of commands at all. [Download the Github client for Mac and Windows here](https://desktop.github.com).
 
-The truth is, in order to contribute to the glossary project beyond just making comments in [[Using Issues for glossary collaboration|Issues]], you'll need to interact with the repository files, and the GitHub client is the easiest way to do it. This document is going to walk you through it, but we'll have to use that unfamiliar vocabulary to do it. All part of the learning process.
+The truth is, in order to contribute to the glossary project beyond just making comments in [[Using Issues for collaboration|Issues]], you'll need to interact with the repository files, and the GitHub client is the easiest way to do it. This document is going to walk you through it, but we'll have to use that unfamiliar vocabulary to do it. All part of the learning process.
 
 # The mile-high look at how it works
 
