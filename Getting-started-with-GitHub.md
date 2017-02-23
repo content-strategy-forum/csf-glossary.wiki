@@ -35,7 +35,7 @@ One difference between Drive and GitHub, however, is that Drive syncs changes be
 
 Another difference between Drive and GitHub is that Drive's sync is a bidirectional sync between both directories (assuming it's a shared directory and people are working at both ends). With GitHub, the sync is one way, either to local or to cloud, depending how you initiate it. Because the cloud directory is the "master" repository for content, the first sync should always be from cloud to local. Again, you have to manually do this, it doesn't happen automatically. This ensures whatever version of files you have in local first reflect all the changes your collaborators might have made since you last visited the project. You would then push your local changes back up to the master directory. Your collaborators repeat the same process wherever they are -- sync down, edit locally, push up.
 
-That's pretty much it. Not so foreign, right? Of course, there are more sophisticated concepts about versioning control systems, but they are irrelevant here and we don't burden ourselves or you with them.
+That's pretty much it. Not so foreign, right? Of course, there are more sophisticated concepts, and you can [read on it until you choke](https://help.github.com), but they are irrelevant here and we don't burden ourselves or you with them.
 
 # Making sense of the vocabulary 
 
