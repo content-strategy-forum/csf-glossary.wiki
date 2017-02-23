@@ -9,12 +9,12 @@ Bottom line, in order to participate in the glossary project beyond discussing i
 In this document we're going to:
 
 1. Unravel the (not so) mysterious vocabulary of GitHub.
-1. Introduce you to the [Github client for Mac and Windows here](https://desktop.github.com).
-1. Set you up with your first local repository — the glossary repo. (Takes 5 minutes or less.)
-1. Explain how to make a useful change in relation to the glossary project. (Takes 5 minutes or less.)
+1. Introduce you to the [Github client for Mac and Windows](https://desktop.github.com).
+1. Create your first local repository — the glossary repo. (Takes 5 minutes or less.)
+1. Explain how to make a useful changes in relation to the glossary project. (Takes 5 minutes or less.)
 1. Show you how to commit your local changes back to the master repository depending on your access rights. (Takes 30 seconds, give or take.)
 
-# The mile-high look at how it works
+# The mile-high look at GitHub ecology
 
 The glossary repository is basically a directory in the cloud where we keep the individual draft definition files. A classic folder-file situation. GitHub provides some controlled methods for adding and changing the files inside the master directory depending on access rights to it. One way to access and work with content is directly on the files via the GitHub web interface. Another way is to make a copy of the directory on your local machine, syncing the two directories, so when a change is made at one directory it can be made equally at the other. Again, this is all fairly standard routine that allows a person to work on content when not connected to the internet. If you have ever used Google Drive and synced a copy of your files to your local hard drive to work when offline, it's the same idea.
 
