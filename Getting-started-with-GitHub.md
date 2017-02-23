@@ -80,104 +80,114 @@ Next let's look around the GitHub client interface so you know where and how to 
 
 # GitHub desktop client display and features
 
-Before worrying about editing files and committing changes back to the master repo, let's get familiar with the GitHub client features you'll use most of the time.
+The GitHub client is basically a repository file viewer with built-in functions for managing repositories and syncing changes between the master and clone repos. We're not going to cover every feature and function, only what's needed for you to work with the glossary as a contributor.
 
-## Client interface layout
+## Toolbar
 
-The GitHub client interface is basically a repository file viewer with many built-in functions for managing repositories and syncing changes between the master and clone repos. 
+At the top of the client window is a toolbar with various buttons and icons. The 3 we are concerned with here are:
 
-### Toolbar
-
-At the top of the client window is a toolbar with various buttons and icons. We don't need to cover all of them, but we will talk about these in following sections in context of their use:
-
-* The toggle icon for the repositories list.
+* The toggle icon for the **Repositories list**.
 * The **No Uncommitted Changes** and **History** buttons for switching display context between clone and master repo files.
 * The **Pull Request** button.
 
-### Commits timeline (for lack of better name)
+We'll come back to these as we explain how to use them.
 
-This near-black region under the toolbar is a commit timeline for the master repo. It provides you with some visual information about your commit activity. That by itself is not very interesting. 
+## Commits timeline
 
-Within this dark region are two buttons: a **Compare** button on the far left, and a **Sync** button on the far right. You can ignore the Compare button; it's not relevant to the glossary repo. But the **Sync** button is extremely important. 
+Under the toolbar is a near-black region containing **Compare** and **Sync** buttons and a kind of commit timeline (for lack of a better name) to visually monitor when commits happen to the master repo. The timeline thing is not very interesting, and you won't ever need to use the Compare feature. But the **Sync** button is _extremely important_!
 
-The **Sync** button is used to sync all your collaborators committed changes in the master repo down to your cloned version. You should always click this button and sync down before ever trying to push/commit changes up to the master repo. Not syncing before pushing can lead to conflicts between the master and your clone. We talk about this more in the last section, _Troubleshooting conflicts_.
+Whenever we talk about syncing the master changes down to your local clone, the **Sync** button is what you click to do that. When clicked, it syncs any and all changes made by your collaborators since you last opened the client application. You should always click this button and sync down before ever trying to push/commit changes up to the master repo.
 
-### Repositories list
+Yes, we'll keep repeating that message.
 
-The repositories list is the gray column in the left side of the window. It's a reflection of your local file tree, but it only shows repos you clone from GitHub. 
+## Repositories list
 
-You can toggle the repositories list open and closed using the toggle icon mentioned earlier in the toolbar. If you only ever work with one repo — the glossary — you might as well close the repositories list, which gives more room for the 2 file panels.
+The **Repositories list** is the gray column in the left side of the window. It's a reflection of your local file tree, but it only shows repos you clone from GitHub. 
 
-### File panels
+You can toggle the column open and closed using the **Repositories list** toggle icon, mentioned earlier, in the toolbar. The icon button looks like a square with a vertical black bar on the left side. 
 
-When you toggle the repositories list closed, the GitHub client window divides into two panels for viewing repo files. The left panel is a file list, and the right panel displays the contents of a given file you click in the file list. 
+If you only ever work with one repo — the glossary — there's no need to have the **Repositories list** open. You might as well close it, which gives more room for the 2 file panels.
 
-The panels work in relation to one another and have two contexts: clone files and master files. You switch between the two contexts using the **Uncommitted Changes** and **History** buttons in the middle of the toolbar. The **Uncommitted Changes** context is on files in your local clone repo. The **History** context is on files in the master repo.
+## File panels
 
-#### Uncommitted changes context
+When you toggle the repositories list closed, the client window divides into two panels for viewing repo files: the **File list** on the left and the **File display** on the right. The display shows the contents of a given file when clicked in the file list.
 
-This context is the most important, because it's where you'll need to be when committing changes back to the master repo. We'll talk more about this context and associated functions later.
+The panels have two contexts: your local clone files and the master repo files. You switch between the two contexts using the **Uncommitted Changes** and **History** buttons in the middle of the toolbar. The **Uncommitted Changes** context is on your clone and the **History** context is on the master repo.
+
+### Clone files context
 
 Note the text on the **Uncommitted Changes** button is actually dynamic. When you first clone a repo, the button text will read as "No Uncommitted Changes". It will keep adjusting like that to reflect how many changed files are uncommitted in your local repo ("1 Uncommitted Change", "2 Uncommitted Changes", etc).
 
-### History context
+In this context, only the files you changed (added, deleted, edited, renamed...) appear in the file list, meaning they are not in sync with the master. They are the _uncommitted_ changed files. If you click on one in the file list, you can see where changes were made to the content in the files display.
 
-The **History** context is on the master repo files. In this context the file list shows the latest files updated in the master across all collaborators on the project. You don't do anything in this context other than monitor the global collaborative activity.
+Next to each listed file is a check box, and all uncommitted/changed files are checked by default. A file must be checked when you're ready to commit your changes back to the master repo. You can uncheck boxes for any changed files that you're not ready to commit, and they will be ignored when you commit the others.
+
+Finally, at bottom of the file list, in this context, are the controls you would use to commit your changed files **_if_** you had the necessary rights to commit directly to the master repository. 
+
+The commit controls include:
+
+* **Summary** text field (required)
+* **Description** textarea field (optional)
+* **Commit and Sync master** button
+
+If you had direct commit rights (e.g. glossary editors) you would add a brief **Summary** indicating what you changed and/or why — a few words max. You could skip the **Description** field unless your summary note is getting too long. If that's the case, use the summary to indicate what you changed and the description to explain why. But don't worry about being too specific. The summary and description are not the primary means by which we communicate about our collaboration. For that we use [Issues](Using Issues for collaboration) in GitHub's web interface.
+
+If you don't have the right to commit changes this way (glossary writers), it won't work if you try. In that case you must do a pull request, which is explained shortly.
+
+### Master files context
+
+When you click the **History** button, your context switches to the master repo files. The file list shows what files were most recently changed, and who changed them, and you can see what the changes were in the file display. Aside from that, you don't do anything in this context, it's just a way to see what's going on at the master repo level since you visited last.
+
+Now let's put all this client interface knowledge to use.
 
 # Commit changes to master repo by _push_ or _pull request_  
 
-Earlier we talked about access rights, where some collaborators can commit changes directly to the master repo, while others must do a pull request. Either situation requires having something ready to commit, so first let's walk through a contribution scenario that leads to something to commit.
+Earlier we talked about access rights. Some collaborators can commit changes directly to the master repo (glossary editors), while others must do a pull request (definition writers). Either situation requires having something ready to commit, as you should understand by now. 
 
-At time of writing this doc, we are in the process of porting our draft files from Google Drive to the new glossary repository. Just adding a new file to the clone repo is a kind of uncommitted change. We don't have to write or edit anything yet to contribute. We can just start adding the initial draft files, even if blank, which can be expanded on later by any collaborator.
+But let's walk through the motions and do a real commit as it would be useful for the glossary. At time of writing this doc, we are in the process of porting our draft files from Google Drive to the new GitHub repository. Just adding a new file to the clone repo is a kind of uncommitted change. We don't have to write or edit anything yet to contribute. We can just start adding the initial draft files, even if blank, which can be expanded on later by any collaborator.
 
-So, with your Markdown-compatible text editor ready, do this: 
+## Make a change to your clone files
+
+This will be the same process regardless of rights — both writers and editors will do this. You must make some kind of change before you have anything to commit to the master repo. So, with your Markdown-compatible text editor ready, try this: 
  
-1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), pick a term from the list in the _Target terms_ tab, and follow the associated draft link. (This will open the old G-doc draft file.)
+1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), pick a term from the list in the _Target terms_ tab, and follow the associated draft link. (This will open the old G-doc draft file in Google Drive.)
 1. Copy the content of the G-doc file, if there is anything to copy, and paste it into a new file created with the Markdown editor. 
-1. Save the file in `.md` format to your clone directory, naming it using the term the draft file is for. Use hyphens (not underscores) in place of any blank spaces (e.g., "pair-writing.md").
+1. Save the file in `.md` format to your clone directory. Name it using the term the draft file is for, and use hyphens (not underscores) in place of any blank spaces (e.g., "pair-writing.md").
 
-Now jump back to your Github client. The clone context button should read **1 Uncommitted Change**. The 1 is referring to the file you just added into your cloned glossary repo. It means your clone is working correctly. You now have a change ready to commit by either push or pull request.
+Now jump back to your Github client. The text on the clone files context button should now read **1 Uncommitted Change**. The 1 is referring to the file you just added into your cloned glossary repo. It means your clone is working correctly. You now have a change ready to commit by either push or pull request.
 
-## A push commit
+Switch into clone files content, if not already there, by clicking the **1 Uncommitted Change** button in the toolbar. The `.md` file you added will appear in the file list (the only file listed) and be active by default, you'll see the contents of the file in the file display. 
 
-Again, this is for collaborators with rights to commit file changes directory to the repo.
+The display shows your file content highlighted in green only at this point, because you've added a new file, so the entire file is a "new" change. If this had been a file previously committed to the repo and you edited it afterward, unchanged regions would be in white, changed-from regions would be in red (i.e. the stuff you edited), and change-to regions would be in green (i.e. the stuff you changed the red regions to).
 
-1. Click the **Sync** button in the top right of the client window to sync any new master changes to your local clone and avoid conflicts.
-1. Click the **1 Uncommitted Change** button in the toolbar so your in context of your uncommitted files.
-1. Make sure the check box next to the file in the files list is ticked.
-1. In the **Summary** field at bottom of the file list panel, add a short note (e.g. "{term} file added"). Skip the Description field
+At this point you could add another file or more using the steps above. Each file would appear in the file list, and the context button would adjust to reflect the uncommitted file count. You could then uncheck the boxes by these files as you wish so that only checked files will be committed to the master repo.
+
+Now we divide by access rights. Contributing writers should move to the following section for pull requests, and editors should move to the section after about push commits.
+
+## Doing a pull request
+
+(forthcoming)
+
+## Doing a push commit
+
+For collaborators with rights to commit changes directory to the master repo, and have changes ready to commit, do the following:
+
+1. Click the **Sync** button in the top right of the client window to sync any new master changes to your local clone. (This avoids conflicts between clone and master.)
+1. Switch files view to clone context (uncommitted changes context).
+1. Check the box next to the file(s) to be committed.
+1. In the **Summary** field at bottom of the file list, add a short note (e.g. "{term} draft file added"). Skip the Description field.
 1. Click the **Commit and Sync master** button.
 
-It may take a moment or two, but if the commit works, the one uncommitted file in the file list will go away. You just did a successful push to a repo. Easy eh?
-
-## A pull-request commit
-
-files, which are now in context of the cloned repo and still uncommitted. There's no rush to _commit_ them. They'll sit there until you get around to it. You could turn your machine off and come back in a week and they'd still be there waiting, no problem. 
-
-Note the check boxes next to the files in the uncommitted changes list. You can check and uncheck these as you want or need, so when you're ready to commit changes to the master repo, only the checked items will be pushed. If you're not ready to commit a given file, simply uncheck it and your GitHub client will ignore it when a push action is made.
-
-Before I explain the push process using your client, let me emphasize something important...
-
-
-Now, let's pretend you're ready to push a file to the master repo. (We still haven't cleaned up the definition copy with any needed Markdown fixes, but that doesn't matter. You can always do that later and re-push again. No penalty.) At the bottom of the uncommitted files list column, you'll see your headshot icon next to a **Summary** field. And under that is a **Description** box, followed by a **Commit and Sync master** button. 
-
-Every time you commit changes to the master repo, you'll need to provide a couple of words in the **Summary** field. This is more to indicate _why_ you made a change than what it was you changed. Collaborators can easily see what was changed from the **History** view, but they won't know why. So your summary could provide that angle. But keep it brief. For example, "fixed broken link"; "momma said so", etc. Don't worry about it too much. The description is optional and 99.9% of the time you don't need it. Maybe coders do, but we don't. When you summary is tapped, and the files you want to commit are ticked, you hit the **Commit and Sync master** button and cross your fingers. ;)
-
-
-Finally, this doesn't concern you, but most collaborators won't have the direct push capabilities you have. Anyone can still contribute, but they'll need to do a "pull request" (basically ask to have their changes merged) instead of being able to commit them directly. People who are keen to contribute on a regular or ongoing basis can be given rights like you have, but otherwise the pull-request process will be the routine.  This will, no doubt, be a barrier to entry for those who are scared of anything but MS Word, so we'll need to lower the barrier through education as much as possible. That's what the wiki will be for; writing simple docs to take the mystery out of things.
+It may take a moment or two, but if the commit works, the uncommitted file(s) will disappear from your files list, meaning they have successfully synced upward (committed) to the master. You just did a successful push to a repo!
 
 # Troubleshooting conflicts
 
-The terms, _commit_ and _push_, are synonymous in GitHub world. They both mean the action of transferring local changes to the master repo branch in the GitHub cloud. By contrast, _sync_ means a transfer from the master repo back to your local machine. To do a sync, you would click the **Sync** button in the top-right corner of the GitHub client window (Not the "Pull request" button. That's something different and won't concern you on this project because you're Glossary Octocat Chieftans.)
+As we've been intentionally redundant about through this document, you must sync the master to your clone each time before committing changes back to master. This ensures your clone has latest master changes from your collaborators, who did their work and committed before you did since last visit. If you don't, sync first, you'll likely experience a 'conflict' when you try to commit changes. If this happens, and you'll know when it does because the GitHub client will make it clear, don't panic. You won't have broken anything at the master end. 
 
-Understanding the difference  between committing/pushing vs. syncing is critical, because you always want your local repo to be synced with master _BEFORE_ you try and push new changes back to to it. If you try and push changes without syncing first, there can be confusing and scary conflicts between your repo and master. 
+The first thing to try in case of a conflict is undo the changes you made locally so you can sync with the master repo again. Fortunately, you don't have to remember what those changes were, only the files on which they happened. Make sure their check boxes are ticked, then use the **Discard Changes to Select Files...** option under **Repository** in the GitHub client menu. Each time you undo a change, try to sync the master to see if it works. When it does, you're back in business. You will have lost whatever changes you made and need to redo them, but that's the penalty for not having synced first like your were supposed to. ;)
 
-Conflicts will happen if someone else committed changes to the master repo since you last synced your local clone, and you then try to  commit your own changes without syncing first. If this happens, and you'll know when it does because the GitHub client will make it clear, don't panic. You won't have broken anything at the master end. 
+If you struggle to get back to a synced state with the method above, you can delete your local clone directory entirely using your machines file manager, then re-clone the repo again as described originally. This will setup the clone again with the current state of the master branch. A fresh start. That's kind of the brute force way of fixing it, and, again, you'll lose whatever changes you originally wanted to push, but at least you'll be in operation again. 
 
-The first thing to try in cases of conflicts is undo whatever local changes you made to your files, to get back to the state where you can sync with the master repo. Fortunately, you don't have to remember what those changes were, only the files on which they happened. You make sure their check boxes are ticked, then use the **Discard Changes to Select Files...** option under **Repository** in the GitHub client menu. I've never tried that, but theoretically it will get you back to a state where you can click the **Sync** button again without conflict. Once synced, redo your changes again and then commit them.
+One last time... Such conflicts are easily avoided by remembering to always sync your local repo BEFORE trying to commit new changes you've made. You just get in the habit of doing that like breathing air: open the GitHub client and first thing  you do is hit the **Sync** button. This ensures any commits from other collaborators are synced down to your local clone. If you then make some local changes after syncing, click the **Sync** button _again_ just before you're ready to commit your changes. The time interval between first syncing then pushing should be short.
 
-Worst case scenario is you go to your computer's regular file manager and delete the entire cloned repo directory. Then, using a web browser, go back to the master repo site and re-clone the repo again as described earlier. This will setup the clone again with the current state of the master branch. A fresh start. That's kind of the brute force way of fixing it, and you'll lose whatever changes you originally wanted to push, but at least you'll be in operation again. 
-
-Such conflicts are easily avoided by remembering to always sync your local repo BEFORE trying to commit new changes you've made. You just get in the habit of doing that like breathing air... You open the GitHub client and first thing  you do is hit the **Sync** button. This ensures any commits from other collaborators are 'shoved' (my word) down to your local clone. If you then make some local changes after syncing, click the **Sync** button _again_ just before you're ready to push your changes. The time interval between first syncing then pushing should be short. Then commit your own changes back without problem.
-
-Don't be worried about that elaboration. Once you've done it a couple of times it's gravy. Just remember: sync first, then commit.
+Welcome to the club, Octocat!
