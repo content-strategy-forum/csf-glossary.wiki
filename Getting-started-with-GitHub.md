@@ -8,11 +8,14 @@ Bottom line, in order to participate in the glossary project beyond discussing i
 
 In this document we're going to:
 
-1. Unravel the (not so) mysterious vocabulary of GitHub.
-1. Introduce you to the [Github client for Mac and Windows](https://desktop.github.com).
-1. Create your first local repository — the glossary repo. (Takes 5 minutes or less.)
-1. Explain how to make a useful changes in relation to the glossary project. (Takes 5 minutes or less.)
-1. Show you how to commit your local changes back to the master repository depending on your access rights. (Takes 30 seconds, give or take.)
+1. Overview the big picture of how GitHub works.
+1. Unravel the (not so) mysterious vocabulary.
+1. Orient you to the [Github client for Mac and Windows](https://desktop.github.com).
+1. Create your first local repository — the glossary repo.
+1. Explain how to make a useful changes in relation to the glossary project.
+1. Show you how to commit your local changes back to the master repository depending on your access rights.
+
+It will take you longer to read this document than it will to actually do the last 3 things in that list. But lecture before diploma.
 
 Oh, one last heads up before we dive in. 
 
