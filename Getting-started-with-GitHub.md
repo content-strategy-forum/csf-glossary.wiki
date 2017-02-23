@@ -49,7 +49,7 @@ Now that you have the big picture understanding, let's match that weird GitHub v
 The next two GitHub terms make more sense if we distinguish another level of access rights to a master repository. When we talk about pushing and committing changes, the assumption is you have direct push rights to the master. But this isn't always the case. More commonly, you are a contributor to a project (like this glossary) and can clone the master to  your local machine, but you can't directly push your changes back to the master repo. Instead you must make a _request_ to the repository owners to consider adding your changes, which they generally do if your changes were made with good intention and according to project protocols. So, the additional terms are:
 
 * **pull request** = a request you initiate to owners of the master repo to merge your local changes into the master files
-* **merge** = what happens when your pull request is granted.
+* **merge** = what happens when your pull request is granted
 
 The term 'merge' is a little nuanced, in fact. It can mean other scenarios of data merging, such as between branches of the master repository, but that's out of scope for this project. The glossary represents one of the simplest kinds of GitHub projects you can work on. There's no code (outside of a little Markdown syntax), and there are no complex branches, milestones, and other advanced scenarios to worry about.
 
@@ -57,8 +57,10 @@ Now, let's get to it!
 
 # Cloning the glossary repository
 
-1. [Create a GitHub account](https://github.com), if you don't already have one. (N.B. you can use your GitHub account to sign up to the [CSF Discussion boards](https://discussion.csf.community).)
-1. [Download the Github client for Mac and Windows here](https://desktop.github.com).
+It will be easier to explain the GitHub client interface and features (next section) if you first use the client to clone the glossary repo. It takes 5 minutes or less. Here's what you do:
+
+1. [Create a GitHub account](https://github.com), if you don't already have one.
+1. [Download the Github client for Mac and Windows](https://desktop.github.com).
 1. In your user directory of your local file system, create a new folder called 'GitHub'. (This is a good place to clone the repo too, and can be used for other repos in the future when you're a Master Octocat Chieftain.)   
 1. Open the GitHub client you installed in step 2 and connect with your GitHub user account from step 1. 
 1. Jump to a web browser and go to the [glossary repo main page](https://github.com/content-strategy-forum/csf-glossary). Look for the green **Clone or download** button on the right side. Click it! 
@@ -68,7 +70,7 @@ Now, let's get to it!
 
 After a few seconds or less, the cloned repo will add to your GitHub client. You'll see the repo name — csf-glossary — appear in the left column.
 
-# GitHub client display and features
+# GitHub desktop client display and features
 
 Before worrying about editing files and committing changes back to the master repo, let's get familiar with the GitHub client features you'll use most of the time.
 
