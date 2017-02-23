@@ -1,12 +1,16 @@
-If you're new to using GitHub, then it's time to turn you into a GitHub Octocat!
+This is where we turn you into a GitHub Octocat!
 
-This is where we sell you on that idea...
+We know from personal experience that the idea of using GitHub is unappealing and scary if you've never touched code, or maybe even if you have. It's got a funny name and requires unfamiliar vocabulary too. Pushing and pulling. Committing and syncing. Clones and repositories. Yipes! And if you had the impression from internet whisperings that you needed to be a terminal command-line jockey to work with a repository... Well, its not true. We can't change the name or vocabulary, but we can unravel the mystery and help you see that GitHub is not as scary and hard as the unfortunate terms would make it sound.
 
-Let's be honest, GitHub tends to be scary to non dev/designer types because of the unfamiliar vocabulary it requires to talk about the data-versioning process. Pushing and pulling. Committing and syncing. Clones and repositories. Yipes! Just those few words makes you want to run back to MS Word, right? 
+Truth is, in order to participate in the glossary project beyond discussing it in the [glossary area of the discussion boards](https://discussion.csf.community/t/glossary), you'll need a GitHub account to at least comment in [Issues](Using Issues for collaboration) via GitHub's web interface. (N.B. you can use your GitHub account to sign up in the [CSF Discussion boards](https://discussion.csf.community). Two great systems with one account.). But if you want to contribute as an author or editor, you'll need to interact with the repository files too, and that also requires the GitHub account. 
 
-Hear us out. It's not as hard as the unfortunate vocabulary would make it sound. If you can use Google Drive, you can use GitHub. And if you had the impression, say from a long past run-in with a team using subversion (another one of those nasty words), that you needed to be a command-line jockey to work with a repository... Pfft! Have no fear. It is not true anymore. GitHub provides a free client application requires no knowledge of commands at all. [Download the Github client for Mac and Windows here](https://desktop.github.com).
+In this document we're going to:
 
-The truth is, in order to contribute to the glossary project beyond just making comments in [Issues](https://github.com/content-strategy-forum/csf-glossary/wiki/Using-Issues-for-collaboration), you'll need to interact with the repository files, and the GitHub client is the easiest way to do it. This document walks you through it, but we'll need to use the unfamiliar vocabulary. All part of the learning process.
+1. Unravel the (not so) mysterious vocabulary of GitHub.
+1. Introduce you to the [Github client for Mac and Windows here](https://desktop.github.com).
+1. Set you up with your first local repository — the glossary repo. (Takes 5 minutes or less.)
+1. Explain how to make a useful change in relation to the glossary project. (Takes 5 minutes or less.)
+1. Show you how to commit your local changes back to the master repository depending on your access rights. (Takes 30 seconds, give or take.)
 
 # The mile-high look at how it works
 
