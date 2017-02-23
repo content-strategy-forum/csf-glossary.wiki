@@ -17,7 +17,7 @@ In this document we're going to:
 
 It will take you longer to read this document than it will to actually do the last 3 things in that list. But lecture before diploma.
 
-Oh, one last heads up before we dive in. 
+One last heads up before we dive in. 
 
 # Markdown
 
@@ -53,7 +53,7 @@ The next two GitHub terms make more sense if we distinguish another level of acc
 
 The term 'merge' is a little nuanced, in fact. It can mean other scenarios of data merging, such as between branches of the master repository, but that's out of scope for this project. The glossary represents one of the simplest kinds of GitHub projects you can work on. There's no code (outside of a little Markdown syntax), and there are no complex branches, milestones, and other advanced scenarios to worry about.
 
-Now, let's get to it!
+Now let's _do_ something!
 
 # Cloning the glossary repository
 
@@ -68,11 +68,15 @@ It will be easier to explain the GitHub client interface and features (next sect
 1. Your GitHub client will jump to front and show you a file manager window for saving your repo clone. Navigate to the 'GitHub' folder you created in step 3. (If you skipped step 3, like a naughty, you can use the file manager window to create the folder now. Just make sure you get in context of the 'GitHub' folder.)
 1. Click the **Clone** button.
 
-After a few seconds or less, the cloned repo will add to your GitHub client. You'll see the repo name — csf-glossary — appear in the left column, which is called the **Repositories list**. Congrats! You just cloned the glossary repo to your local machine. Easy eh? At this very moment, your local repo is exactly the same as the master, and there's a kind of symbolic connection between the two that is made possible by the GitHub client you installed and used. 
+After a few seconds or less, the cloned repo will add to your GitHub client. You'll see the repo name — csf-glossary — appear in the left column, which is called the **Repositories list**. 
 
-As explained earlier, your clone doesn't automatically sync with the master whenever changes are made -- whether at the master end or your local end. For now you don't have to worry about a thing. You could even make some local changes and go on vacation without committing them. But, when you're ready to commit your changes, you _must_ sync the master repo to your local repo first, because other collaborators were probably busy while you were sipping piña coladas. If you don't do that sync down before pushing up, you could run into versioning 'conflicts'. Don't be scared by that. We all sometimes forget the sync downward and get a conflict. We'll cover handling conflicts in the last section.
+Congrats! You just cloned the glossary repo to your local machine. Easy eh? At this very moment, your local repo is exactly the same as the master, and there's a kind of symbolic connection between the two that is made possible by the GitHub client you installed and used. 
 
-Now, let's take our time looking around the GitHub client interface so you know where and how to sync and push things. 
+As explained earlier, your clone doesn't automatically sync with the master whenever changes are made -- whether at the master end or your local end. You'll have to manually do the syncing when you're ready to do it. In the meantime you don't have to worry about it. You could even make some local changes and go on vacation without committing them. 
+
+But, when you're ready to commit your changes, you _must_ sync the master repo to your local repo first, because other collaborators were probably busy while you were sipping piña coladas. If you don't do that sync down before pushing up, you could run into versioning 'conflicts'. Don't be scared by that. We all sometimes forget the sync downward and get a conflict. We'll cover handling conflicts in the last section.
+
+Next let's look around the GitHub client interface so you know where and how to sync and push things when the time comes. 
 
 # GitHub desktop client display and features
 
