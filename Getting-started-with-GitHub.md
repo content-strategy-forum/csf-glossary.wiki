@@ -14,6 +14,14 @@ In this document we're going to:
 1. Explain how to make a useful changes in relation to the glossary project. (Takes 5 minutes or less.)
 1. Show you how to commit your local changes back to the master repository depending on your access rights. (Takes 30 seconds, give or take.)
 
+Oh, one last heads up before we dive in. 
+
+# Markdown
+
+In addition to using the GitHub client for working with the glossary repo, you'll need a text editor that supports the Markdown file format, `.md`. Mac users will have this covered, no doubt. Linux users too. Windows users may have to look into this. (Hey, any break from MS Word is a good thing.)
+
+You won't have to use a lot of Markdown, but you do need to be able to work with Markdown files, and a little Markdown formatting — very little — is expected in your definition copy. But that's as close as you'll ever get to code. See the [[Style guidelines for definition drafts]] for more idea of how much Markdown we're talking about.
+
 # The mile-high look at GitHub ecology
 
 If you understand the concept of twin directories synced between a cloud server and your local machine (e.g. Google Drive, Dropbox, and so on), then feel free to drop to the next section on vocabulary. But there are a couple of differences in GitHub's case regarding the syncing process, which are helpful to know...
@@ -28,27 +36,21 @@ That's pretty much it. Not so foreign, right? Of course, there are more sophisti
 
 # Making sense of the vocabulary 
 
-Now that you have the big picture understanding, let's simply match that weird GitHub vocabulary with the concepts you already know:
+Now that you have the big picture understanding, let's match that weird GitHub vocabulary with the concepts you already know:
 
-* **repository** (a.k.a "repo") = cloud directory = master
-* **clone** = a copy of the master repo on your local machine; the 2 repos are synced at time the clone is created; the process of creating the clone is also known as 'cloning', or it can be used as a verb, "clone the master"
+* **repository** (a.k.a "repo") = cloud directory = the 'master'
+* **clone** = (noun) a copy of the master repo on your local machine; the 2 repos are synced at time the clone is created; the process of creating the clone is also known as 'cloning', or it can be used as a verb, "clone the master repo"
 * **sync** = a manual action on your part to update your clone with any changes at the master's end (i.e. a sync downward)
 * **push** = commit = a manual action on your part to transfer changes you made in your clone repo back to the master (i.e., a sync upward)
 
-The next two GitHub terms make more sense if we distinguish another level of access rights to a master repository. In the above scenarios we've talked about the data transfer with the assumption you have direct push rights to the master. But this isn't always the case. More commonly, you are a contributor to a project (like this glossary) and can clone the master to  your local machine, but you can't directly push your changes back to the master repo. In this situation you must make a _request_ to the repository owners to consider adding your changes, which they generally do if your changes were made with good intention and according to project protocols. So, the additional terms are:
+The next two GitHub terms make more sense if we distinguish another level of access rights to a master repository. When we talk about pushing and committing changes, the assumption is you have direct push rights to the master. But this isn't always the case. More commonly, you are a contributor to a project (like this glossary) and can clone the master to  your local machine, but you can't directly push your changes back to the master repo. Instead you must make a _request_ to the repository owners to consider adding your changes, which they generally do if your changes were made with good intention and according to project protocols. So, the additional terms are:
 
 * **pull request** = a request you initiate to owners of the master repo to merge your local changes into the master files
 * **merge** = what happens when your pull request is granted.
 
-The term 'merge' is a little nuanced, in fact. It can mean other scenarios of data merging, such as between branches of the master repository, but that's out of scope for this project. The glossary represents one of the simplest kinds of GitHub projects you can work on. There's no code (outside of a little Markdown syntax), and there's not complex branches, milestones, and other scary words to worry about. 
-    
-# Speaking of Markdown
+The term 'merge' is a little nuanced, in fact. It can mean other scenarios of data merging, such as between branches of the master repository, but that's out of scope for this project. The glossary represents one of the simplest kinds of GitHub projects you can work on. There's no code (outside of a little Markdown syntax), and there are no complex branches, milestones, and other advanced scenarios to worry about.
 
-In addition to using the GitHub client for working with the glossary repo, you'll need a text editor that supports the Markdown file format, `.md`. Mac users will this covered, no doubt. Linux users too. Windows users may have to look into this. (Hey, any break from MS Word is a good thing.)
-
-You won't have to use a lot of Markdown, but you do need to be able to work with Markdown files, and a little Markdown syntax is expected. But that's as close as you'll ever get to code. See the [[Style guidelines for definition drafts]] for more idea of how much Markdown we're talking about.
-
-Now let's have some fun.
+Now, let's get to it!
 
 # Cloning the glossary repository
 
