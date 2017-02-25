@@ -1,4 +1,4 @@
-Our humble ToC for the wiki. You should read every doc here if you intend to contribute to the glossary. Just sayin'.
+Our humble ToC for the wiki.
 
 – **[Style guidelines for definition drafts](Style-guidelines-for-definition-drafts)**
 
