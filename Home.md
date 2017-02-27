@@ -1,11 +1,11 @@
 ## Wiki Table of Content
 
-– **[[Glossary project overview]]**
+– **[[Glossary project overview]]** — Target audience and collaborators, collaboration levels, glossary scope, and phases of development.
 
-– **[[Getting started]]**
+– **[[Getting started]]** — What to do if you want to write or edit.
 
-– **[[Style guidelines for definition drafts]]**
+– **[[Using Issues for collaboration]]** — Collaboration protocols, which center on using _Issues_, which include search **Filters** and **Labels** to track collaborator intentions and the status of draft documents.
 
-– **[[Using Issues for collaboration]]** — _Issues_ are central to our collaborative communication. They includes **Filters** to help search through them, and **Labels** to convey our intentions and status of actions. As the document explains in more detail, you will use issues for specific situations. We may revise the scenarios as we begin to learn how to improve.
+– **[[Getting started with GitHub]]** (forthcoming) — If you're new to GitHub these will be helpful, and are written in context of this project.
 
-– **[[Getting started with GitHub]]** (forthcoming) — We assume collaborators are mostly writers and editors with knowledge of glossary terms, but who may be new to using GitHub. We hope that's the case because GitHub is just as valuable for writers, editors, and UX content strategists as it for front-end designers and application programmers. This glossary project gives you an opportunity to learn GitHub basics, while helping to create something cool and useful. 
+– **[[Style guidelines for definition drafts]]** 
