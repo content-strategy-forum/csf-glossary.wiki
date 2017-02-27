@@ -6,7 +6,7 @@ The target users of this glossary are people working with content across various
 
 The scope of the glossary should be an undefined number of terms that are suitable for collaborative use across all UX disciplines. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
 
-Collaborators should work out any further questions about audience or scope as the glossary develops following the [collaborative process](Collaboration protocols).
+Collaborators should work out any further questions regarding audience or scope as part of glossary development.
 
 # Collaborators and rights structure
 
