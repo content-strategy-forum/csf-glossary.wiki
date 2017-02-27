@@ -22,7 +22,7 @@ There are 4 levels of collaboration on the glossary in relation to repository ac
 
 **Commenters.** You don't have to contribute to drafts to have something to say. If you have a GitHub account, you may create new issues with a topic for discussion. If you don't have/want a GitHub account (silly person), then you may do the same in the [Glossary area of CSF Discussion boards](https://discussion.csf.community/t/glossary). Either way, we welcome whatever gripe you may have. Just keep it professional.
 
-All 4 groups of collaborators must [use Issues for collaboration](Collaboration-protocols) and follow the protocols for doing so.
+All 4 groups of collaborators must communicate together using the same [[Collaboration protocols]].
 
 # Development phases
 
@@ -46,6 +46,6 @@ Likewise, your lovely copy on the individual definition articles will be somethi
 
 ## Post-production phase
 
-The glossary will be an ongoing — _rolling_ — initiate. This means terms and definitions may be revised, added, removed, merged, or what have you as time goes by. The more contributions, the merrier, as long as everyone is courteous and collaborates by the outlined process.
+The glossary will be an ongoing (rolling) initiative. This means terms and definitions may be revised, added, removed, merged, or what have you as time goes by. The more contributions, the merrier, as long as everyone is courteous and collaborates by the outlined process.
 
 As draft definitions evolve with time, Vinish (and perhaps other technical editors later) will ensure the production glossary evolves in relation, but after quality control measures and consideration to suggested changes, which is what the draft files are for to discussion such changes in the side margins and come to final decisions.
