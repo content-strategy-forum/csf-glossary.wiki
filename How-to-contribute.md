@@ -4,7 +4,7 @@ To contribute to this project, beyond just discussing it in the [Discussion Boar
 
 # Issues participation
 
-At the very least, your GitHub account will allow you to ask questions and provide feedback using [Issues](Using-Issues-for-collaboration). 
+At the very least, your GitHub account will allow you to ask questions and provide feedback using [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) according to our [Collaboration protocols](Collaboration-protocols). 
 
 To get your name in the production credits, however, you will need to actually contribute revisions to the definition drafts.
 
@@ -17,7 +17,6 @@ To contribute to the development of the glossary itself and earn your name in th
 1. Add any of the definition sections, or draft the initial definition entirely
 1. Provide a relevant figure with associated caption and `alt` text
 1. Revise an existing draft definition according to collaboration protocols using Issues.
-
 
 
 
