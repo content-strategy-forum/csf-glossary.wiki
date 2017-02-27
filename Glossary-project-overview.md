@@ -1,12 +1,12 @@
-The glossary is an open, collaborative project coordinated by CSF. This is an ongoing initiative — a _rolling_ glossary. The goal is to create a core set of common, practical terms that benefit collaborators across borders/cultures and user experience professions (content strategy, information architecture, interaction design, and so forth). 
+The glossary is an open, collaborative project coordinated by [CSF](https://csf.community). The goal is to create a core set of common, practical terms that benefit collaborators across borders/cultures and user experience professions (content strategy, information architecture, interaction design, and so forth). 
 
 # Audience and scope
 
 The target users of this glossary are people working with content across various UX fields.
 
-The scope of the glossary should be a "core" set of terms that are suitable for use across all UX disciplines in collaborative situations. While we don't put any limit on the number of terms, neither is the goal to create a comprehensive dictionary of every concievable content-related word. Nor should the result be overly biased to a given discipline, like technical communication or content marketing. 
+The scope of the glossary should be an undefined number of terms that are suitable for collaborative use across all UX disciplines. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
 
-We'll let the collaborative process of building the glossary work out remaining details.
+The collaborative process of building the glossary should work out any further questions of audience or scope.
 
 # Collaborators and rights structure
 
