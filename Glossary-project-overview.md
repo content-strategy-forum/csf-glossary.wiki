@@ -24,7 +24,7 @@ There are 4 levels of collaboration on the glossary in relation to repository ac
 
 **Commenters.** You don't have to contribute to drafts to have something to say. If you have a GitHub account, you may create new issues with a topic for discussion. If you don't have/want a GitHub account (silly person), then you may do the same in the [Glossary area of CSF Discussion boards](https://discussion.csf.community/t/glossary). Either way, we welcome whatever gripe you may have. Just keep it professional.
 
-All 4 groups of collaborators must [use Issues for collaboration](Using-Issues-for-collaboration) and follow the protocols for doing so.
+All 4 groups of collaborators must [use Issues for collaboration](Collaboration-protocols) and follow the protocols for doing so.
 
 # Development phases
 
