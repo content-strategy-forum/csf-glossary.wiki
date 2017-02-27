@@ -2,7 +2,7 @@
 
 ## Wiki Table of Content
 
-– **[[Glossary project overview]]** — Target audience and collaborators, collaboration levels, glossary scope, and phases of development.
+– **[[Project overview]]** — Target audience and collaborators, collaboration levels, glossary scope, and phases of development.
 
 – **[[How to contribute]]** — Options for contributing, what you will need, and how to get started.
 
