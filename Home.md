@@ -2,10 +2,10 @@
 
 – **[[Glossary project overview]]** — Target audience and collaborators, collaboration levels, glossary scope, and phases of development.
 
-– **[[Getting started]]** — What to do if you want to write or edit.
+– **[[How to contribute]]** — Options for contributing, what you will need, and how to get started.
 
-– **[[Using Issues for collaboration]]** — Collaboration protocols, which center on using _Issues_, which include search **Filters** and **Labels** to track collaborator intentions and the status of draft documents.
+– **[[Collaboration protocols]]** — Important! How to communicate with your collaborators using _Issues_.
 
-– **[[Getting started with GitHub]]** (forthcoming) — If you're new to GitHub these will be helpful, and are written in context of this project.
+– **[[Getting started with GitHub]]** — If you're new to GitHub these will be helpful, and are written in context of this project.
 
-– **[[Style guidelines for definition drafts]]** 
+– **[[Style guidelines for definition drafts]]** — When you're all setup and ready to write/edit, these are the guidelines to follow.
