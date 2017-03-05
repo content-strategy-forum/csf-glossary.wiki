@@ -23,3 +23,4 @@ To contribute to this project beyond [general discussion](https://discussion.csf
 
 * [[Collaboration protocols]]** (heavily centers around using **Issues**).
 * [[Style guidelines for definition drafts]] (when you're ready to edit a definition draft).
+* [[Troubleshooting repository conflicts]] (i.e. when your clone and master are not in sync -- don't panic)
