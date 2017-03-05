@@ -14,7 +14,7 @@ To contribute to this project beyond [general discussion](https://discussion.csf
 
 1. Read our [[GitHub Overview]] (written in context of this project).
 1. [Create a GitHub account](https://github.com) (and consider filling out your profile too).
-1. Install the [GitHub Desktop Client](https://desktop.github.com) (available for Mac or Windows).
+1. [[Install and Review the GitHub Desktop Client]].
 1. [[Clone the Glossary Repository]].
 1. [[Make a Change to the Glossary]]
 
