@@ -2,14 +2,23 @@
 
 ***
 
-## Wiki Table of Content
+# Wiki Table of Contents
 
-**[[Project overview]]** — Covers target audience and collaborators, collaboration levels, glossary scope, and phases of development.
+## Project overview
 
-**[[How to contribute]]** — Options for contributing, what you will need, and how to get started.
+The [[Project Overview]] covers target audience and collaborators, collaboration levels, glossary scope, and phases of development.
 
-**[[Collaboration protocols]]** — Important! How to communicate with your collaborators using _Issues_.
+## How to contribute
 
-**[[Getting started with GitHub]]** — If you're new to GitHub these will be helpful, and are written in context of this project.
+To contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary), you will need a GitHub account. (You can use your GitHub account to sign up in the [discussion boards](https://discussion.csf.community) too.) If you already have a GitHub account and know your way around working with repositories, skip to number ??? below. If you're just starting with GitHub, begin with number one and proceed in order: [[How to contribute]]
 
-– **[[Style guidelines for definition drafts]]** — When you're all setup and ready to write/edit, these are the guidelines to follow.
+1. Read our [[GitHub Overview]] (written in context of this project).
+1. [Create a GitHub account](https://github.com) (and consider filling out your profile too).
+1. Install the [GitHub Desktop Client](https://desktop.github.com) (available for Mac or Windows).
+1. [[Clone the Glossary Repository]].
+1. [[Make a Change to the Glossary]]
+
+## Important reference
+
+* [[Collaboration protocols]]** (heavily centers around using **Issues**).
+* [[Style guidelines for definition drafts]] (when you're ready to edit a definition draft).
