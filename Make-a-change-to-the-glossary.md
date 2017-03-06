@@ -1,4 +1,4 @@
-As explained in the project overview page, glossary editors can commit (push) changes directly to the master repo, while definition writers must request to have their changes merged (a pull request). Either situation requires having something ready to commit, so we'll walk through each situation by adding a new draft to master repository.
+As explained in [[collaborator types]], glossary editors can commit (push) changes directly to the master repo, while definition writers must request to have their changes merged (a pull request). Either situation requires having something ready to commit, so we'll walk through each situation by adding a new draft to master repository.
 
 **Context:** At time of writing this doc, we are in the process of porting our draft files from Google Drive to the new GitHub repository. Just adding a new file to the repository is a kind of uncommitted change, whether or not any changes are made to the file contents too. The files can always be edited further anytime after the initial commit to the master repository. We'll use this initial step of adding a file to the repository for demonstrating direct commits and pull requests. 
 
