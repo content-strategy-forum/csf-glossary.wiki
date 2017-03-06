@@ -1,36 +1,26 @@
-The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions (but changes must be made following collaboration protocols). The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions.  
+The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions (but changes must be made following [[collaboration protocols]]). The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub. (See [[GitHub overview]] if you're new to it.)
 
-# Audience and scope
+# Audience
 
-Target users of this glossary are people working across different UX fields who collaborate on content in various ways. 
+We'll make a distinction between target audience and glossary development collaborators.
 
-The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content collaboration. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
+## Target glossary users
 
-Collaborators should work out any further questions regarding audience or scope as part of glossary development.
+Target users of this glossary are:
 
-# Collaborators and rights structure
+1. People working across different UX fields who collaborate on content in various ways.
+1. People new to a given content/UX field (e.g. students and industry cross-overs).
+1. People in different roles who may need a reference to the vocabulary we use (managers, recruiters, journalists...). 
 
-We assume collaborators are mostly writers and editors with knowledge of content terms used in UX fields, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as valuable to writers, editors, and UX content strategists as it is to front-end designers and application programmers. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful in return.
+## Glossary collaborators
 
-There are 4 levels of collaboration on the glossary in relation to repository access rights.
+We assume collaborators are mostly people who work with content across UX fields, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as valuable to writers, editors, and UX content strategists as it is to front-end designers and application programmers. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return.
 
-## Coordinators
+# Scope
 
-The repository owners, wiki editors, and helpful techies. As repository owners, they manage repo branches, deal with syncing conflicts, and address pull requests.
+The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like 'technical communication' or 'content marketing'. 
 
-## Editors
-
-The [Glossers](https://github.com/orgs/content-strategy-forum/teams/glossers) team and invited outside contributors who have direct push access to the repository. Editors can write and edit glossary definitions, but are especially picked for making near-final to final draft changes based on existing [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) raised from everyone else. Editors can edit files directly in the repository via the GitHub UI, or, preferably, clone the repository and push changes to it without pull requests.
-
-## Contributing writers
-
-Anyone who wants to contribute to drafting and/or revising glossary definitions. These contributors don't have direct push access to the repository so must clone the repo and make pull requests to have changes merged by coordinators.
-
-## Commenters
-
-You don't have to contribute to drafts to have something to say. If you have a GitHub account, you may create new issues with a topic for discussion. If you don't have/want a GitHub account (silly person), then you may do the same in the [Glossary area of CSF Discussion boards](https://discussion.csf.community/t/glossary). Either way, we welcome whatever gripe you may have. Just keep it professional.
-
-All 4 groups of collaborators must communicate together using the same [[collaboration protocols]].
+Collaborators should work out any further questions regarding scope as part of glossary development. This should be done following [[collaboration protocols]].
 
 # Development phases
 
@@ -44,16 +34,30 @@ This represents the initial terms and working definitions here in the repository
 
 **Working Definitions:** All definitions will follow a specific structure, and the **definition template** (link forthcoming) is provided for use. Not every definition must have all the structural components (e.g. some definitions may not need images), but whatever components are used should be organized according to the standard.
 
-## Production phase
+# Project development phases
 
-When we have at least 50 definitions articles written and vetted (summaries, full defs, meta descriptions, any associated image files and captions, etc) from our working list of terms, the production glossary will be launched and become part of the overall rolling workflow. Additional terms/definitions will be added as they are ready.
+We'll remain a little flexible on this, but following are the high-level stages of development.
 
-The production location is expected to be `glossary.csf.community`, but this could still change. The main page of the site will include a project introduction, credited contributors, and an index of terms that link their respective definition articles. All very lovely and usable. 
+## I) Repository development (current stage)
 
-Likewise, your lovely copy on the individual definition articles will be something to dance about, with lovely typography, generous layout, appropriate visual aides, and additional link features that connect the production articles with their associated drafts here in the repo.
+The first stage is to fill out the working glossary repository with draft files for the terms so far established prior to moving to GitHub. Anyone setup and comfortable with GitHub can do this now. The relevant docs to refer [[Make a change to the glossary]] and the important [Guidelines and references](#guidelines-and-references) for structure and collaboration.
 
-## Post-production phase
+If you're not setup and comfortable using GitHub yet, begin with the **[How to contribute](https://github.com/content-strategy-forum/csf-glossary/wiki#how-to-contribute)** section on wiki Home page and follow the steps in order.
 
-The glossary will be an ongoing (rolling) initiative. This means terms and definitions may be revised, added, removed, merged, or what have you as time goes by. The more contributions, the merrier, as long as everyone is courteous and collaborates by the outlined process.
+## II) Platform development
 
-As draft definitions evolve with time, Vinish (and perhaps other technical editors later) will ensure the production glossary evolves in relation, but after quality control measures and consideration to suggested changes, which is what the draft files are for to discussion such changes in the side margins and come to final decisions.
+When at least 50 definitions articles are fully written and sufficiently debated in the working repository, CSF's web squad will begin creating the production architecture. In fact, [conception on production design](https://discussion.csf.community/d/20) is already underway, and the discussion boards are the place to pipe in about it if you have something say.
+
+The production location is expected to be `glossary.csf.community`.
+
+## III) Migration
+
+When the production platform is ready, glossary editors will be invited to serve as production technical editors too, along with CSF web hands. Editors will begin the manual process of porting draft articles to the production CMS. This means some willing glossary editors will parse definition article components into the corresponding CMS fields, and CSF's editors will handle the final formatting tweaks and adjustments that are always needed in relation to CMS characteristics.
+
+**Again:** Additional definitions drafts beyond the initial 50 stated above will be added to the production site as they are ready. Likewise, any other repository changes will reflect in the production site over time.
+
+## IV) Evolution
+
+The glossary is _rolling_ — always growing, reducing, refining... — and the repository is the collaborative epicenter where all evolutionary changes are made. The initial count of 50 articles is simply a milestone to move to the next stage (repo development to platform development), it's not a finish point for the glossary drafts. The production site updates in relation to repository changes.
+
+Following the [[collaboration protocols]] is key to it working effectively over time.
