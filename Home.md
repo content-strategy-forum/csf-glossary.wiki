@@ -1,4 +1,4 @@
-**Past contributors:** We know [who you are](https://github.com/content-strategy-forum/csf-glossary/issues/7) and you'll still get credit in the production launch. Further writing/editing contributions will require following the instructions outlined here in the wiki.
+**Past contributors:** We know [who you are](https://github.com/content-strategy-forum/csf-glossary/issues/7) and you'll still get credit in the production launch. Additional contributions will require following the instructions documented in this wiki.
 
 ***
 
@@ -16,8 +16,8 @@ To contribute to this project beyond [general discussion](https://discussion.csf
 1. [Create a GitHub account](https://github.com) (and add some details in your account profile).
 1. [Download and Install the Github Desktop Client](https://desktop.github.com). Then open the application and connect with your GitHub account credentials (the app will walk you through it).
 1. [[Clone the Glossary Repository]].
-1. Review the [[Desktop Client Layout and Features]]
-1. [[Make a Change to the Glossary]]
+1. Review the [[Desktop Client Layout and Features]].
+1. [[Make a Change to the Glossary]].
 
 ## Important reference
 
