@@ -6,7 +6,7 @@
 
 ## Project overview
 
-The [[Project Overview]] covers target audience and collaborators, collaboration levels, glossary scope, and phases of development.
+The [[project overview]] covers target audience and collaborators, collaboration levels, glossary scope, and phases of development.
 
 ## How to contribute
 
