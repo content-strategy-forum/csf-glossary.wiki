@@ -16,12 +16,12 @@ If you already have a GitHub account and know your way around working with repos
 
 If you're just starting with GitHub, begin with the first item and proceed in order:
 
-1. Read our [[GitHub Overview]] (written in context of this project).
+1. Read our [[GitHub overview]] (written in context of this project).
 1. [Create a GitHub account](https://github.com) (and add some details in your account profile).
-1. [Download and Install the Github Desktop Client](https://desktop.github.com). Then open the application and connect with your GitHub account credentials. (The app will walk you through it.)
-1. [[Clone the Glossary Repository]].
+1. Download and install the [Github Desktop Client](https://desktop.github.com). Then open the application and connect with your GitHub account credentials. (The app will walk you through it.)
+1. [[Clone the glossary repository]].
 1. Review the [[desktop client layout and features]].
-1. [[Make a Change to the Glossary]].
+1. [[Make a change to the glossary]].
 
 ## Important reference
 
