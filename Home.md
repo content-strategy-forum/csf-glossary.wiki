@@ -10,7 +10,7 @@ The [[Project Overview]] covers target audience and collaborators, collaboration
 
 ## How to contribute
 
-To contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary), you will need a GitHub account. (You can use your GitHub account to sign up in the [discussion boards](https://discussion.csf.community) too.) 
+You will need a GitHub account to contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary). (**Tip:** You can use your GitHub account to sign up in the [discussion boards](https://discussion.csf.community) too.) 
 
 If you already have a GitHub account and know your way around working with repositories, skip to number 6 below. If you're just starting with GitHub, begin with the first item and proceed in order:
 
@@ -25,4 +25,4 @@ If you already have a GitHub account and know your way around working with repos
 
 * [[Collaboration protocols]] (centers heavily on using **Issues**).
 * [[Style guidelines for definition drafts]] (when you're ready to edit a definition draft).
-* [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo)
+* [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
