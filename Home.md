@@ -25,4 +25,4 @@ If you already have a GitHub account and know your way around working with repos
 
 * [[Collaboration protocols]] (centers heavily on using **Issues**).
 * [[Style guidelines for definition drafts]] (when you're ready to edit a definition draft).
-* [[Troubleshooting repository conflicts]] (i.e. when your clone and master are not in sync -- don't panic)
+* [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo)
