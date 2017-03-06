@@ -23,7 +23,7 @@ If you're just starting with GitHub, begin with the first item and proceed in or
 1. Review the [[desktop client layout and features]].
 1. [[Make a change to the glossary]].
 
-## Important reference
+## Guidelines and references
 
 * [[Collaboration protocols]] (centers heavily on using **Issues**).
 * [[Style guidelines for definition drafts]] (when you're ready to edit a definition draft).
