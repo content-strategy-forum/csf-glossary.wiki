@@ -6,7 +6,8 @@
 
 ## Project overview
 
-The [[project overview]] covers audience, scope, and development cycle.
+* [[Audience and scope]]
+* [[Project development phases]]
 
 ## How to contribute
 
