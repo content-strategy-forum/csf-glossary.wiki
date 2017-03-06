@@ -23,8 +23,12 @@ If you're just starting with GitHub, begin with the first item and proceed in or
 1. Review the [[desktop client layout and features]].
 1. [[Make a change to the glossary]].
 
+## Collaboration protocols
+
+* [[Collaborator types]] (you will be one of these)
+* [[Using issues]] (to track status and decision history for each term/definition).
+
 ## Guidelines and references
 
-* [[Collaboration protocols]] (centers heavily on using **Issues**).
 * [[Style guidelines for definition drafts]] (when you're ready to edit a definition draft).
 * [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
