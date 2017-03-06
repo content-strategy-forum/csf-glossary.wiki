@@ -1,4 +1,4 @@
-The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions (but changes must be made following [[collaboration protocols]]). The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub. (See [[GitHub overview]] if you're new to it.)
+The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions (but changes must be made following [collaboration protocols](https://github.com/content-strategy-forum/csf-glossary/wiki#Collaboration-protocols)). The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub. (See [[GitHub overview]] if you're new to it.)
 
 # Audience
 
@@ -20,7 +20,7 @@ We assume collaborators are mostly people who work with content across UX fields
 
 The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like 'technical communication' or 'content marketing'. 
 
-Collaborators should work out any further questions regarding scope as part of glossary development. This should be done following [[collaboration protocols]].
+Collaborators should work out any further questions regarding scope as part of glossary development. This should be done following [collaboration protocols](https://github.com/content-strategy-forum/csf-glossary/wiki#Collaboration-protocols).
 
 # Development phases
 
@@ -40,7 +40,7 @@ We'll remain a little flexible on this, but following are the high-level stages 
 
 ## I) Repository development (current stage)
 
-The first stage is to fill out the working glossary repository with draft files for the terms so far established prior to moving to GitHub. Anyone setup and comfortable with GitHub can do this now. The relevant docs to refer [[Make a change to the glossary]] and the important [Guidelines and references](#guidelines-and-references) for structure and collaboration.
+The first stage is to fill out the working glossary repository with draft files for the terms so far established prior to moving to GitHub. Anyone setup and comfortable with GitHub can do this now. The relevant docs to refer [[Make a change to the glossary]] and the important [Guidelines and references](https://github.com/content-strategy-forum/csf-glossary/wiki#guidelines-and-references) for structure and collaboration.
 
 If you're not setup and comfortable using GitHub yet, begin with the **[How to contribute](https://github.com/content-strategy-forum/csf-glossary/wiki#how-to-contribute)** section on wiki Home page and follow the steps in order.
 
@@ -60,4 +60,4 @@ When the production platform is ready, glossary editors will be invited to serve
 
 The glossary is _rolling_ — always growing, reducing, refining... — and the repository is the collaborative epicenter where all evolutionary changes are made. The initial count of 50 articles is simply a milestone to move to the next stage (repo development to platform development), it's not a finish point for the glossary drafts. The production site updates in relation to repository changes.
 
-Following the [[collaboration protocols]] is key to it working effectively over time.
+Following the [collaboration protocols](https://github.com/content-strategy-forum/csf-glossary/wiki#Collaboration-protocols) is key to it working effectively over time.
