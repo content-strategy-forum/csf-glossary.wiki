@@ -1,6 +1,10 @@
-As explained in [[collaborator types]], glossary editors can commit (push) changes directly to the master repo, while definition writers must request to have their changes merged (a pull request). Either situation requires having something ready to commit, so we'll walk through each situation by adding a new draft to master repository.
+**Note:** To do anything described on this page, you should have already walked through the steps under the [How to contribute](https://github.com/content-strategy-forum/csf-glossary/wiki#how-to-contribute) section on the wiki homepage.
 
-**Context:** At time of writing this doc, we are in the process of porting our draft files from Google Drive to the new GitHub repository. Just adding a new file to the repository is a kind of uncommitted change, whether or not any changes are made to the file contents too. The files can always be edited further anytime after the initial commit to the master repository. We'll use this initial step of adding a file to the repository for demonstrating direct commits and pull requests. 
+***
+
+As explained in [[collaborator types]], glossary editors can commit (push) changes directly to the master repository, while definition writers must request to have their changes merged (a pull request). Either situation requires having some changes ready to go, so we'll walk through each situation by adding a new draft to the master repository.
+
+**Context:** We are in the process of porting our draft files from Google Drive to the new GitHub repository. Just adding a new file to the repository is a kind of uncommitted change, whether or not any changes are made to the file contents too. The files can always be edited further anytime after the initial commit to the master repository. We'll use this initial step of adding a file to the repository for demonstrating direct commits and pull requests. 
 
 # Port a draft file to your repository clone (writers and editors)
 
@@ -34,5 +38,4 @@ It may take a moment or two, but if the commit works, the uncommitted file(s) wi
 
 # Request (pull request) to have your changes merged (writers)
 
-
-Welcome to the club, Octocat!
+(steps needed)
