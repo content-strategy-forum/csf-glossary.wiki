@@ -7,6 +7,7 @@
 ## Project overview
 
 * [[Audience and scope]]
+* [[Terms and definitions]]
 * [[Project development phases]]
 
 ## How to contribute
