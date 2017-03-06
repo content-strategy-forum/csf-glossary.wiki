@@ -2,19 +2,23 @@
 
 ***
 
-As explained in [[collaborator types]], glossary editors can commit (push) changes directly to the master repository, while definition writers must request to have their changes merged (a pull request). Either situation requires having some changes ready to go, so we'll walk through each situation by adding a new draft to the master repository.
+As explained in [[collaborator types]], glossary editors can commit (push) changes directly to the master repository, while definition writers must request to have their changes merged (a pull request). 
 
-**Context:** We are in the process of porting our draft files from Google Drive to the new GitHub repository. Just adding a new file to the repository is a kind of uncommitted change, whether or not any changes are made to the file contents too. The files can always be edited further anytime after the initial commit to the master repository. We'll use this initial step of adding a file to the repository for demonstrating direct commits and pull requests. 
+Either situation requires having some changes ready to be added to the master repository. So, we'll explain the _push_ and _pull request_ scenarios by adding a new draft to the master repository, which benefits the **repository development** stage we're currently in, as described in [[Project development phases]] 
 
 # Port a draft file to your repository clone (writers and editors)
 
-This will be the same process regardless of rights — both writers and editors will do this. You must make some kind of change before you have anything to commit to the master repo. So, with your Markdown-compatible text editor ready, try this: 
+This will be the same process regardless if your an editor or a writer type of collaborator.
+
+Adding a new file to the repository qualifies as an uncommitted change, whether or not any changes are made to the file itself. Not all changes have to be done at once. The files can be edited further anytime after the initial commit to the master repository.
+
+With your Markdown-compatible text editor ready, try this: 
  
 1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), pick a term from the list in the _Target terms_ tab, and follow the associated draft link. (This will open the old G-doc draft file in Google Drive.)
 1. Copy the content of the G-doc file, if there is anything to copy, and paste it into a new file created with the Markdown editor. 
 1. Save the file in `.md` format to your clone directory. Name it using the term the draft file is for, and use hyphens (not underscores) in place of any blank spaces (e.g., "pair-writing.md").
 
-Now jump back to your Github client. The text on the clone files context button should now read **1 Uncommitted Change**. The 1 is referring to the file you just added into your cloned glossary repo. It means your clone is working correctly. You now have a change ready to commit by either push or pull request.
+Jump back to your Github client. The text on the clone files context button should now read **1 Uncommitted Change**. The 1 is referring to the file you just added into your cloned glossary repo. It means your clone is working correctly. You now have a change ready to commit by either push or pull request.
 
 Switch into clone files content, if not already there, by clicking the **1 Uncommitted Change** button in the toolbar. The `.md` file you added will appear in the file list (the only file listed) and be active by default, you'll see the contents of the file in the file display. 
 
