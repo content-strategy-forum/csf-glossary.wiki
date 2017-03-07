@@ -43,8 +43,8 @@ The specific components, top-to-bottom, that make up the definition article type
 The body copy of each definition should be written with a specific structural order too. Something like this:
 
 1. Para 1: Principle definition of glossary term.
-1. Para 2: An example of the definition.
-1. Full-width figure with caption (if appropriate).
+1. Para 2: An example of the term in action (can be a model, theoretical scenario, a real use-case demo, or whatever).
+1. Full-width figure with caption (if appropriate, to help demonstrate the example).
 1. Para 3: Historical context (e.g., when/where/how did the term come into use).
 1. Para 4+: Description of synonymous terms; could be single paragraph, or one per additional new para if elaboration is warranted.
 
