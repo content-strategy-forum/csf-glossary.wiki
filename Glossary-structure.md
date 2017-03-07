@@ -2,7 +2,7 @@ Keep this top-to-bottom structure in mind as we work to production development l
 
 # Production glossary site
 
-The production glossary will function as a standalone web product at `glossary.csf.community`. 
+The production glossary will function as a standalone web product at `glossary.csf.community`. The site will be built as an HTML5 document type, semantically structured with RDFa against [schema.org](https://schema.org), have sufficient metadata for search ranking, and so forth.  
 
 # Glossary index
 
@@ -12,17 +12,47 @@ At top of the index will be a brief overview of the collaborative effort. At bot
 
 # Definition page
 
-A given definition page will have the following constructs:
+Aside from the definition type components, a given definition page will include:
 
-* HTML5 document type
-* semantically structured with RDFa
-* appropriate metadata
-* complimentary content elements (to be determined)
-* content components specific to definition content type 
+* Breadcrumb navigation at top, using pattern: `Home ❯ Glossary ❯ Term`.
+* A link to the associated repository draft file to promote more collaboration interest. (Presentation yet to be determined.)
+* Pagination navigation at bottom, using pattern: `Previous Term ❮ Current page ❯ Next Term`.
+* Contextual content elements
+
+Contextual elements are typically external links — designed as call-to-actions or ad blocks — to information and/or resources related to the given term. One or more of the following could apply (though these are still being discussed at the CSF level): 
+
+* template link (likely)
+* partner product (possibly)
+* adopt-a-page sponsor (to be determined)
+* LoCS bridge to related term (possibly, if we can get some partner link cooperation back)
+* other 
 
 # Definition components
 
+The specific components, top-to-bottom, that make up the definition article type:
+
+1. Title (glossary term)
+1. Summary (brief, and used at top of definition copy and as hover-title microcopy on index links)
+1. Names and affiliations of contributors for the definition (as tracked through repo collaboration and Issue history)
+1. Keywords
+1. Definition body (including any figures as inserted components)  
+1. Footnote references
+
+The definition body of each article will be written with a specific structural order too. Something like this:
+
+1. Para 1: Principle definition of glossary term.
+1. Para 2: An example of the definition.
+1. Full-width figure with caption (if appropriate).
+1. Para 3: Historical context (e.g., when/where/how did the term come into use).
+1. Para 4+: Description of synonymous terms; could be single paragraph, or one per additional new para if elaboration is warranted.
+
+Not every definition must have all the descriptive elements. For example, some definitions may not need figures, have no synonymous terms, or what have you. But whatever components _are_ used should be edited in the above order.
 
 # Glossary terms
 
-**Working Definitions:** All definitions will follow a specific structure, and the **definition template** (link forthcoming) is provided for use. Not every definition must have all the structural components (e.g. some definitions may not need images), but whatever components are used should be organized according to the standard.
+In addition to drafting/editing definitions, a key aspect of the collaboration process ([[using issues]]) is to hash out:
+
+1. What terms represent the principle glossary entries among potentially synonymous terms.
+1. What terms can be left out of the glossary entirely.
+
+In the latter case, expect to exclude proprietary terms, proper nouns, expressions coined and used by one person or agency, and so forth. This determination is a little subjective, of course, which is why all terms (selected for the glossary or not) must have an associated Issue for friendly debate and status tracking.
