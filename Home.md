@@ -16,8 +16,7 @@ And there's more insightful reading in the **protocols** and **guidelines** sect
 
 We can facilitate you along depending on your familiarity with using GitHub...
 
-* [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-jedi-path)
-* [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-padawan-path)
+
 
 If you're already a GitHub user and familiar with working with repositories, we recommend this path to getting started:
 
