@@ -1,4 +1,4 @@
-We'll remain a little flexible on this, but following are the high-level stages of development.
+We'll remain a little flexible on this, but following are the high-level stages of development from draft to production.
 
 # I) Repository development (current stage)
 
