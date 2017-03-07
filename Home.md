@@ -12,7 +12,7 @@
 
 ## How to contribute
 
-As detailed in [[collaboration levels]], you will need a GitHub account to contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary). After that we can facilitate you along depending on your familiarity with GitHub. (Be sure to also peruse the important information in the **overview** section above and the **protocols** and **guidelines** sections at bottom.)
+As detailed in [[collaboration levels]], you will need a GitHub account to contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary). After that we can facilitate you along below depending on your familiarity with using GitHub. (Be sure to also peruse the important information in the **overview** section above and the **protocols** and **guidelines** sections at bottom.)
 
 ### Competent GitHub users
 
