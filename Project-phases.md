@@ -4,7 +4,7 @@ We'll remain a little flexible on this, but following are the high-level stages 
 
 The first stage is to fill out the working glossary repository with draft files for the terms that were established prior to moving to GitHub. 
 
-Anyone setup and comfortable with GitHub can do this now. The relevant docs to refer to are [[Make a change to the glossary]] and the important [Guidelines and references](https://github.com/content-strategy-forum/csf-glossary/wiki#guidelines-and-references) for structure and collaboration.
+Anyone setup and comfortable with GitHub can do this now. The relevant docs to refer to are [[Make a glossary change]] and the important [Guidelines and references](https://github.com/content-strategy-forum/csf-glossary/wiki#guidelines-and-references) for structure and collaboration.
 
 If you're not setup and comfortable using GitHub yet, begin with the [How to contribute](https://github.com/content-strategy-forum/csf-glossary/wiki#how-to-contribute) section on wiki Home page and follow the steps in order.
 
