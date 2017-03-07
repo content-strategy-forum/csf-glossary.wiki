@@ -18,6 +18,6 @@ We assume [glossary collaborators](https://github.com/content-strategy-forum/csf
 
 # Scope
 
-The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like 'technical communication' or 'content marketing'. 
+The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
 
 Collaborators should work out any further questions regarding scope as part of glossary development. This should be done following [collaboration protocols](https://github.com/content-strategy-forum/csf-glossary/wiki#collaboration-protocols).
