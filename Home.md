@@ -16,8 +16,8 @@ And there's more insightful reading at bottom for when you're busy doing things,
 
 We can facilitate you along depending on your familiarity with GitHub:
 
-* [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-jedi-path-to-collaboration)
-* [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-padawan-path-to-collaboration)
+* [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration)
+* [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration)
 
 ## Collaboration protocols
 
