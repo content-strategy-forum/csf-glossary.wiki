@@ -1,4 +1,4 @@
-The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions (but changes must be made following [collaboration protocols](https://github.com/content-strategy-forum/csf-glossary/wiki#collaboration-protocols). The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub. (See [[GitHub overview]] if you're new to it.)
+The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions. The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub. (See [[GitHub overview]] if you're new to it.)
 
 # Audience
 
