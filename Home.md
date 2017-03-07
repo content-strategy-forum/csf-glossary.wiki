@@ -16,7 +16,7 @@ But first things first...
 
 ## How to get started
 
-Facilitate your journey via GitHub familiarity:
+Facilitate your journey by GitHub familiarity:
 
 * [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration)
 * [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration)
