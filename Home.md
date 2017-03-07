@@ -21,8 +21,8 @@ We can facilitate you along depending on your familiarity with GitHub:
 
 ## Collaboration protocols
 
-* [[Collaboration levels]] (you will be one of these)
-* [[Using issues]] (to track status and decision history for each term/definition).
+* [[Collaboration levels]] (you will operate by one of these levels)
+* [[Using issues]] (important for tracking status and decision history for each term/definition).
 
 ## Guidelines and references
 
