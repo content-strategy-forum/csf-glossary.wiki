@@ -2,7 +2,7 @@ New to using GitHub, eh? Good! One of several reasons we use GitHub for this pro
 
 Start by reading the [project overview](https://github.com/content-strategy-forum/csf-glossary/wiki#project-overview) items. The doc on [[glossary structure]] might be particularly insightful.
 
-Then — if terms like "clone", "push", "pull request", "conflict", and so forth are completely foreign — read the [[GitHub overview]], which is written in context of this project. It will help put the GitHub way of things in context of what you already do, most likely.
+Then — if terms like "clone", "push", "pull request", "conflict", and so forth are completely foreign — read the [[GitHub overview]], which is written in context of this project. It will help frame GitHub's language and workflow in a way you probably already understand.
 
 Then you're ready to decide what [[collaboration levels]] to operate by. Since you are beginning, there's no harm starting at the 'Commenters' level. You can always self-promote to the 'Writers' level at any time. Requirements in both cases are detailed next.
 
