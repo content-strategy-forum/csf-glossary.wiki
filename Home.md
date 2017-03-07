@@ -12,11 +12,15 @@
 
 ## How to contribute
 
-You will need a GitHub account to contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary). (You can use your GitHub account to sign up in the [discussion boards](https://discussion.csf.community) too.) 
+As detailed in [[collaboration levels]], you will need a GitHub account to contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary). After that we can facilitate you along depending on your familiarity with GitHub. (Be sure to also peruse the important information in the **overview** section above and the **protocols** and **guidelines** sections at bottom.)
 
-If you already have a GitHub account and know your way around working with repositories, skip to number 6 below. 
+### Competent GitHub users
 
-If you're just starting with GitHub, begin with the first item and proceed in order:
+If you already have a GitHub account and know your way around working with repositories, skip to number 6 in the following list. 
+
+### New to GitHub?
+
+Good! No problem. Read the **Project overview** materials above, if you haven't already, then proceed through the following steps in order:
 
 1. Read our [[GitHub overview]] (written in context of this project).
 1. [Create a GitHub account](https://github.com) (and add some details in your account profile).
