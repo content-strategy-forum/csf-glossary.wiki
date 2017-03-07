@@ -4,13 +4,15 @@
 
 ## Project overview
 
-Insightful reading before you jump into anything.
+Insightful reading before you jump in.
 
 * [[Audience and scope]]
 * [[Project phases]]
 * [[Glossary structure]]
 
-And there's more insightful reading at bottom for when you're busy doing things, but first things first...
+And there's more insightful reading at bottom for when after you jump. 
+
+But first things first...
 
 ## How to get started
 
