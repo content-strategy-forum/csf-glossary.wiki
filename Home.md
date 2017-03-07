@@ -7,7 +7,7 @@
 Insightful reading before you jump into anything.
 
 * [[Audience and scope]]
-* [[Project development phases]]
+* [[Project phases]]
 * [[Glossary structure]]
 
 And there's more insightful reading in the **protocols** and **guidelines** sections at bottom, but first things first.
