@@ -10,11 +10,11 @@ Insightful reading before you jump into anything.
 * [[Project phases]]
 * [[Glossary structure]]
 
-And there's more insightful reading in the **protocols** and **guidelines** sections at bottom, but first things first.
+And there's more insightful reading at bottom for when you're busy doing things, but first things first...
 
-## How to contribute
+## How to get started
 
-We can facilitate you along depending on your familiarity with using GitHub...
+We can facilitate you along depending on your familiarity with GitHub:
 
 * [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-jedi-path-to-collaboration)
 * [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-padawan-path-to-collaboration)
