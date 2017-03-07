@@ -21,12 +21,18 @@ Facilitate your journey via GitHub familiarity:
 * [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration)
 * [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration)
 
-## Collaboration protocols
+## Guidelines and protocols
+
+For collective attentions, these important conventions:
 
 * [[Collaboration levels]] (you will operate by one of these levels)
 * [[Using issues]] (important for tracking status and decision history for each term/definition).
-
-## Guidelines and references
-
 * [[Style guidelines]] (when you're ready to edit a definition draft).
+
+## GitHub mechanics
+
+Learn the tools. Build the things.
+
+* [[GitHub overview]] (our take in context of this project; very basic)
+* [[GitHub desktop client overview]]
 * [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
