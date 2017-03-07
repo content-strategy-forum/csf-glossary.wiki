@@ -2,7 +2,7 @@
 
 ***
 
-As explained in [[collaborator types]], glossary editors can commit (push) changes directly to the master repository, while definition writers must request to have their changes merged (a pull request). 
+As explained in [[collaboration levels]], glossary editors can commit (push) changes directly to the master repository, while definition writers must request to have their changes merged (a pull request). 
 
 Either situation requires having some changes ready to be added to the master repository. So, we'll explain the _push_ and _pull request_ scenarios by adding a new draft to the master repository, which benefits the **repository development** stage we're currently in, as described in [[Project development phases]] 
 
