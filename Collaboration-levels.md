@@ -1,4 +1,4 @@
-Glossary collaborators will classify as a given type in relation to the CSF "organization" on GitHub and with respect to GitHub's features for grouping types of collaborators. This is convenient for producing the necessary documentation and making collaboration protocols clear. 
+Glossary collaborators will classify at a given level in relation to expected duties performed and the rights management features provided by GitHub. This is convenient for creating a harmonious process, making collaboration protocols clear, and writing the necessary documentation. 
 
 The collaboration level you choose to be will likely depend on your interest in this project, your commitment to it, your time availability, and your familiarity with using GitHub. 
 
