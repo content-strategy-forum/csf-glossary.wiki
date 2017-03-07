@@ -1,4 +1,4 @@
-**Past contributors:** We know [who you are](https://github.com/content-strategy-forum/csf-glossary/issues/7). You'll still get credit in the production launch. Further contributions will require doing it the GitHub way, however.
+**Past contributors:** We know [who you are](https://github.com/content-strategy-forum/csf-glossary/issues/7). You'll still get credit in the production launch. Further contributions will require doing things the GitHub way, however.
 
 ***
 
