@@ -20,12 +20,14 @@ Coordinators will be credited on the index page of the production glossary.
 
 # Editors
 
-The members of [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators), which is another GitHub term meaning people with special rights to one or more of the "organization's" repositories, but who are not actual crew members of the organization.
+Glossary editors can be found in the list of [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators), which is another GitHub term meaning people who are not members of the "organization", but nevertheless have special rights to one or more of the repositories. 
 
-Outside collaborators on the glossary project are classified as **glossary editors** and have 'write' access to the glossary repository. This means they can:
+(**FYI:** Not everyone in the outside collaborators list may be associated to the glossary repository, and thus not glossary editors. You have to check which repository the person is associated with by clicking names and seeing what matches up.)
 
+People in the outside collaborators list who are associated with the glossary repository are editors, and have 'write' access to it. Editors can edit draft files in two ways:
+
+1. Commit (push) changes to the repository from a local clone. Recommended.
 1. Edit draft files directly in the GitHub web UI.
-1. Commit (push) changes directly to the repository from a local clone.
 
 Editor duties include:
 
