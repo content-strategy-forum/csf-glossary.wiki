@@ -1,8 +1,8 @@
 Glossary collaborators will classify as a given type in relation to the CSF "organization" on GitHub and with respect to GitHub's features for grouping types of collaborators. This is convenient for producing the necessary documentation and making collaboration protocols clear. 
 
-The type of collaborator you choose to be will likely depend on your interest in this project, your commitment to it, your time availability, and your familiarity with using GitHub. Whatever type you choose will have the recognized rights and abilities of any lesser types too. 
+The collaboration level you choose to be will likely depend on your interest in this project, your commitment to it, your time availability, and your familiarity with using GitHub. 
 
-The 4 types of collaboration are described below highest to lowest in terms of project coordination. The first 3 types earn having their names credited on the index page of the production glossary.
+Collaboration levels are described below highest to lowest in terms of project coordination. Whatever type you choose will have the recognized rights and abilities of any lower levels too.
 
 # Administrators
 
@@ -15,6 +15,8 @@ Coordinator duties include:
 * Design/build the production platform.
 * Make decisions about any glossary partnering relationships.
 * Serve as peacekeepers among other collaborators should there ever be a need.
+
+Coordinators will be credited on the index page of the production glossary.
 
 # Editors
 
@@ -32,6 +34,8 @@ Editor duties include:
 * Make near-final to final draft changes based on existing [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) raised from everyone else.
 * Port draft files to the production CMS (when the time comes).
 
+Editors will be credited on the index page of the production glossary.
+
 # Writers
 
 Contributing writers are anyone else in an associated content field who wants to contribute to drafting and/or revising glossary definitions. 
@@ -46,20 +50,20 @@ Scope of writer duties:
 
 Writers can also challenge (via a term's issue) any editor changes to their copy if there is a valid reason and a good argument made. But editors still have final say after all details are fairly considered. An editor may choose to get more opinions on the matter to make their decision by flagging the issue with the appropriate labels.
 
-In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the the individual definition pages _if_ they contribute the initial copy towards a published version.
+In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the the individual definition pages if they contribute the initial copy towards a published version.
 
 # Commenters
 
-Commenters are anyone interested in the project and have GitHub accounts, but who do not want to clone the repository and commit changes or make pull requests. 
+Commenters are anyone interested in the project and have GitHub accounts, but who do not want to clone the repository and commit changes or make pull requests.
 
-These people will not be credited in the production glossary as they do not actually contribute writing/editing efforts to definition copy.
-
-However, commenters do have the following important abilities to help guide the project:
+Commenters have the following abilities to help guide the project:
 
 * Propose new glossary terms. (Via a new issue.)
 * Challenge an existing term to have it changed or removed as a principle entry. (Via the existing issue for the term).
 * Challenge the topic depth and/or scope of an existing draft file, typically written by another writer. (Via the term's issue.)
 * Propose and/or challenge any figures for a given draft definition. (Via the term's issue.)
+
+Commenters will be credited on the index page of the glossary if they contribute to at least 5 different term issues in a productive way. However, commenters will not be credited in the individual definition pages for which they comment. Local credit goes to those who contribute at the Writer level or above.
 
 # Inquirers
 
