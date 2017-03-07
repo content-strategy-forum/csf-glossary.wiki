@@ -38,7 +38,9 @@ The specific components, top-to-bottom, that make up the definition article type
 1. Definition body (including any figures as inserted components)  
 1. Footnote references
 
-The definition body of each article will be written with a specific structural order too. Something like this:
+# Definition body structure
+
+The body copy of each definition should be written with a specific structural order too. Something like this:
 
 1. Para 1: Principle definition of glossary term.
 1. Para 2: An example of the definition.
@@ -55,4 +57,6 @@ In addition to drafting/editing definitions, a key aspect of the collaboration p
 1. What terms represent the principle glossary entries among potentially synonymous terms.
 1. What terms can be left out of the glossary entirely.
 
-In the latter case, expect to exclude proprietary terms, proper nouns, expressions coined and used by one person or agency, and so forth. This determination is a little subjective, of course, which is why all terms (selected for the glossary or not) must have an associated Issue for friendly debate and status tracking.
+**Expect to exclude:** proprietary terms, terms strongly aligned to one specific area of interest, proper nouns, expressions coined and used by one person or agency, and so forth. This determination is a little subjective, of course, which is why all terms (selected for use or not) must have an associated [Issue](https://github.com/content-strategy-forum/csf-glossary/issues) for friendly debate and status tracking.
+
+See the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k) for the current working list of terms. See [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) for decision status of any given term. If a term does not yet have an issue, feel free to create it following the protocols for [[using issues]] in this project.
