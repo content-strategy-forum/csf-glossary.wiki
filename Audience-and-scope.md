@@ -1,8 +1,8 @@
-The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions. The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub. (See [[GitHub overview]] if you're new to it.)
+The glossary is an open, collaborative, and _rolling_ project for people working with content in UX fields. "Rolling" meaning there is no end point to refining the definitions. The goal is to assemble and normalize in writing a core set of common, practical terms that may benefit collaborators across borders and UX professions. If nothing else, it's a fun excuse to interact with others and learn the ropes of a versioning control system like GitHub.
 
 # Audience
 
-We'll make a distinction between target audience and glossary development collaborators.
+We'll distinguish between target audience and glossary collaborators.
 
 ## Target glossary users
 
@@ -14,7 +14,7 @@ Target users of this glossary are:
 
 ## Glossary collaborators
 
-We assume collaborators are mostly people who work with content across UX fields, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as valuable to writers, editors, and UX content strategists as it is to front-end designers and application programmers. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return.
+We assume [glossary collaborators](https://github.com/content-strategy-forum/csf-glossary/wiki/Collaboration-levels) work in content-realted situations across UX fields, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return.
 
 # Scope
 
