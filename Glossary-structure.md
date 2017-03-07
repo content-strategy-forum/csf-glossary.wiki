@@ -33,7 +33,7 @@ The specific components, top-to-bottom, that make up the definition article type
 
 1. Title (glossary term)
 1. Summary (brief, and used at top of definition copy and as hover-title microcopy on index links)
-1. Names and affiliations of contributors for the definition (as tracked through repo collaboration and Issue history)
+1. Names and affiliations of contributors to the definition (as tracked through repo collaboration and [[using issues]])
 1. Keywords
 1. Definition body (including any figures as inserted components)  
 1. Footnote references
