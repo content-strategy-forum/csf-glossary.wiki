@@ -27,7 +27,7 @@ If you're just starting with GitHub, begin with the first item and proceed in or
 
 ## Collaboration protocols
 
-* [[Collaborator types]] (you will be one of these)
+* [[Collaboration levels]] (you will be one of these)
 * [[Using issues]] (to track status and decision history for each term/definition).
 
 ## Guidelines and references
