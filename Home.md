@@ -1,18 +1,20 @@
-**Past contributors:** We know [who you are](https://github.com/content-strategy-forum/csf-glossary/issues/7). You'll still get credit in the production launch. Further contributions will require doing things the GitHub way, however.
-
-***
-
 # Wiki Table of Contents
 
+**Note to past contributors:** We know [who you are](https://github.com/content-strategy-forum/csf-glossary/issues/7). You'll still get credit in the production launch. Further contributions will require doing things the GitHub way, however.
+
 ## Project overview
+
+Insightful reading before you jump into anything.
 
 * [[Audience and scope]]
 * [[Project development phases]]
 * [[Glossary structure]]
 
+And there's more insightful reading in the **protocols** and **guidelines** sections at bottom.
+
 ## How to contribute
 
-As detailed in [[collaboration levels]], you will need a GitHub account to contribute to this project beyond [general discussion](https://discussion.csf.community/t/glossary). After that we can facilitate you along below depending on your familiarity with using GitHub. (Be sure to also peruse the important information in the **overview** section above and the **protocols** and **guidelines** sections at bottom.)
+We can facilitate you along depending on your familiarity with using GitHub...
 
 ### Competent GitHub users
 
