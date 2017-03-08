@@ -1,8 +1,4 @@
-Glossary collaborators will classify at a given level in relation to expected duties performed and the rights management features provided by GitHub. This is convenient for creating a harmonious process, making collaboration protocols clear, and writing the necessary documentation. 
-
-The collaboration level you choose to be will likely depend on your interest in this project, your commitment to it, your time availability, and your familiarity with using GitHub. 
-
-Collaboration levels are described below highest to lowest in terms of project coordination. Whatever type you choose will have the recognized rights and abilities of any lower levels too.
+Glossary project collaboration levels are described below, highest to lowest, in terms of coordination and rights of access to the repository. Whatever type you choose will have the recognized rights and abilities of any lower levels too. The higher the level, the more we expect your interest and commitment to be.
 
 # Administrators
 
