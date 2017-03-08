@@ -1,10 +1,10 @@
-Glossary project collaboration levels are described below, highest to lowest, in terms of coordination and rights of access to the repository. Whatever type you choose will have the recognized rights and abilities of any lower levels too. The higher the level, the more we expect your interest and commitment to be.
+Glossary project collaboration levels are described below, highest to lowest, in terms of coordination and rights of access to the repository. Whichever level you operate in will have the rights and abilities of any lower levels too. The higher the level, the more we expect your interest and commitment to be.
 
 # Administrators
 
-Administrators are the members of the [GitHub CSF organization](https://github.com/orgs/content-strategy-forum/people) (CSF sometimes refers to them as "crew"). "Organization" is a GitHub term meaning the owners/admins of the repositories under the CSF name. 
+Administrators are the members of the [GitHub CSF organization](https://github.com/orgs/content-strategy-forum/people) (CSF sometimes refers to them as "crew"). "Organization" is a GitHub term meaning the owners/admins of the repositories under the CSF name. People at this level represent CSF steering "crew", which means you're interested in a lot more than just the glossary. Otherwise, this level is not for you.
 
-Coordinator duties include:
+Administrator duties include:
 
 * Admin the glossary repository (merge pull requests, resolve conflicts, make technical decisions, manage collaborator access rights, etc.).
 * Write/edit wiki documentation.
@@ -12,13 +12,13 @@ Coordinator duties include:
 * Make decisions about any glossary partnering relationships.
 * Serve as peacekeepers among other collaborators should there ever be a need.
 
-Coordinators will be credited on the index page of the production glossary.
+Administrators will be credited on the index page of the production glossary.
 
 # Editors
 
-Glossary editors can be found in the list of [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators), which is another GitHub term meaning people who are not members of the "organization", but nevertheless have special rights to one or more of the repositories.
+Glossary editors can be found in the list of [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators), which is another GitHub term meaning people who are not members of the "organization", but nevertheless have special rights to one or more of the CSF's repositories.
 
-(**FYI:** Not everyone in the outside collaborators list may be associated to the glossary repository, and thus not glossary editors. You have to check which repository the person is associated with by clicking names and seeing what matches up.)
+Not everyone in the outside collaborators list may be associated to the glossary repository, and thus not glossary editors. You have to check which repository the person is associated with by clicking names and seeing what matches up.
 
 People in the outside collaborators list who are associated with the glossary repository are editors, and have 'write' access to it. Editors can edit draft files in two ways:
 
@@ -32,9 +32,9 @@ Editor duties include:
 * Make near-final to final draft changes based on existing [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) raised from everyone else.
 * Port draft files to the production CMS (when the time comes).
 
-If you would like to collaborate at this level, create a new [issue](https://github.com/content-strategy-forum/csf-glossary/issues) and make your interest clear. But, it's generally a good idea to collaborate at the 'Writer' level first, helping to progress 2 or 3 drafts to near completion status.  
-
 Editors will be credited on the index page of the production glossary.
+
+If you would like to collaborate at this level, create a new [issue](https://github.com/content-strategy-forum/csf-glossary/issues) and make your interest clear. But, it's generally a good idea to collaborate at the 'Writer' level first, helping to progress 2 or 3 drafts to near completion status.
 
 # Writers
 
