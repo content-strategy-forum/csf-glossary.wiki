@@ -48,13 +48,15 @@ Writers must clone the repository and make glossary pull requests to have coordi
 
 Scope of writer duties:
 
-* Add a new draft file for an accepted (sufficiently debated) term. (And start the associated new term issue for recording history of discussion, debate, status changes, etc.)
-* Write the initial definition copy, partially or entirely.
+* Add new draft files for working (sufficiently debated) terms. ([[Using issues]] to start the associated new term issue for recording history of discussion, debate, status changes, etc.)
+* Write the initial draft definition copy, partially or entirely. (Using the term's issue to communicate definition status to collaborators.)
 * Provide an initial figure for a definition, where warranted.
 
-Writers can also challenge (via a term's issue) any editor changes to their copy if there is a valid reason and a good argument made. But editors still have final say after all details are fairly considered. An editor may choose to get more opinions on the matter to make their decision by flagging the issue with the appropriate labels.
+Writers can also challenge ([[using issues]]) any editor changes to their copy if there is a valid reason and a good argument made. But editors still have final say after all details are fairly considered. An editor may choose to get more opinions on the matter to make their decision by flagging the issue with the appropriate labels.
 
-In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the the individual definition pages if they contribute the initial copy towards a published version.
+In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the individual definition pages if they contribute the initial copy towards a published version.
+
+* [[Quickstart for writers]]
 
 # Commenters
 
@@ -69,8 +71,10 @@ Commenters have the following abilities to help guide the project:
 
 Commenters will be credited on the index page of the glossary if they contribute to at least 5 different term issues in a productive way. However, commenters will not be credited in the individual definition pages for which they comment. Local credit goes to those who contribute at the Writer level or above.
 
+* [[Quickstart for commenters]]
+
 # Inquirers
 
-Inquirers are people who don't have a GitHub account (nor intend to create one) but still have an itch to scratch about the project. These people can get it off their minds in the [Glossary area of CSF Discussion boards](https://discussion.csf.community/t/glossary). We welcome whatever gripe you may have. Just keep it professional.
+Inquirers are people who don't have — nor want — a GitHub account, but still have an itch to scratch about the project. If this is you, get it off your chest in the [Glossary category of the CSF Discussion boards](https://discussion.csf.community/t/glossary). We welcome whatever gripe you may have. Please keep it professional.
 
-**Tip:** You can sign up in the discussion boards using a Twitter or GitHub account. So, obviously, if you do sign up in the discussions boards via a GitHub account, your qualified to contribute by one of the higher collaborator types described above.
+**Tip:** You can sign up in the discussion boards using a Twitter or GitHub account. Hence, if you do sign up in the discussions boards via a GitHub account, your immediately qualified to collaborate at higher levels.
