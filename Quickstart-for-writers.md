@@ -9,6 +9,6 @@ Then:
 
 Congrats! You're setup to collaborate at the 'Writers' level. 
 
-Now you can [[make a glossary change]] in relation to the [first stage objectives](https://github.com/content-strategy-forum/csf-glossary/wiki/Project-development-phases). Be sure to start a history thread [[using issues] for whatever term or definition you work on.
+Now you can [[make a glossary change]] in relation to the [first stage objectives](https://github.com/content-strategy-forum/csf-glossary/wiki/Project-development-phases). Be sure to start a history thread [[using issues]] for whatever term or definition you work on.
 
 Mind the [[style guidelines]].
