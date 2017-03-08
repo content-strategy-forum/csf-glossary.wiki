@@ -6,7 +6,8 @@ Then — if terms like "clone", "push", "pull request", "conflict", and so forth
 
 Then you're ready to decide what [[collaboration levels]] to operate by. Since you are beginning, there's no harm starting at the 'Commenters' level. You can always self-promote to the 'Writers' level at any time.
 
-# Quickstart for commenters
+* [[Quickstart for commenters]]
+* [[Quickstart for writers]]
 
 All you need to collaborate at this level is have a GitHub account.  So, [create a GitHub account](https://github.com) and add some details in your account profile. 
 
