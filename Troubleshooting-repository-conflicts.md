@@ -16,7 +16,7 @@ Each time you undo a change with the menu control, try to sync the master to see
 
 # Troubleshoot 2: Replace cloned repository
 
-If you struggle to get back to a synced state with the method above, there's always the brute force solution. You can delete your local clone directory entirely using your machine's file manager, then [[Clone the Glossary Repository]] again like the first time. A fresh start. Again, you'll lose whatever changes you originally wanted to push, but at least you'll be back in working order. 
+If you struggle to get back to a synced state with the method above, there's always the brute force solution. You can delete your local clone directory entirely using your machine's file manager, then [[Clone the master repository]] again like the first time. A fresh start. Again, you'll lose whatever changes you originally wanted to push, but at least you'll be back in working order. 
 
 # One last time... 
 
