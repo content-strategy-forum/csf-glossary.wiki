@@ -1,6 +1,13 @@
 We'll remain a little flexible on this, but following are the high-level stages of development from draft to production.
 
-# I) Repository development (current stage)
+# I) Migration from Google Drive
+
+To get settled into GitHub, we need to get all prior work in Google Drive migrated over, including decision history of respective terms. For purposes of this stage, and because [[using issues]] will be central to our collaborative communication, we'll start with all terms considered so far. See instructions for:
+
+* [[Migrating glossary terms]]
+* [[Migrating initial drafts]]
+
+# II) Repository development (current stage)
 
 The first stage is to fill out the working glossary repository with draft files for the terms that were established prior to moving to GitHub. Anyone can do this now, no matter your comfort zone with GitHub: 
 
