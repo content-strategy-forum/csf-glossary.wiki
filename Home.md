@@ -45,3 +45,9 @@ For collective attentions, these important conventions:
 * [[GitHub client push commits]] (for 'Editors' and up)
 * [[GitHub client pull requests]] (for 'Writers' only)
 * [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
+
+## Markdown and templates
+
+* [[Markdown scope for glossary]]
+* [[Draft definition template]]
+* [[Production definition template]]
