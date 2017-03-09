@@ -1,6 +1,4 @@
-As explained in [[Make a glossary change]] and [[project phases]], the first objective for migrating away from Google Drive is recreating the so-far scoped terms in the glossary terms register as repository issues.
-
-We'll work in the order of **Dropped/pending terms** first, then **Target terms**.
+As explained in [[Make a glossary change]] and [[project phases]], the first objective for migrating away from Google Drive is to recreate terms in the glossary terms register as repository issues. We'll work in the order of **Dropped/pending terms** first, then **Target terms**.
 
 # Dropped/pending terms
 
