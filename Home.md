@@ -29,10 +29,23 @@ For collective attentions, these important conventions:
 * [[Using issues]] (important for tracking status and decision history for each term/definition).
 * [[Style guidelines]] (when you're ready to edit a definition draft).
 
-## GitHub mechanics
+## Git / GitHub
 
 Learn the tools. Build the things.
 
+* [Sign up for a free GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
+* [Install the GitHub Desktop Client](https://desktop.github.com). Take the extra minute to open the client and connect it with GitHub using your new (or existing) account credentials.
+
+(Command-line users keep on truckin'.)
+
+### Platform orientation
+
 * [[GitHub overview]] (our take in context of this project; very basic)
+
+### Desktop client use
+
 * [[GitHub desktop client overview]]
+* [[Clone the Glossary Repository]]
+* [[GitHub client push commits]] (for 'Editors' and up)
+* [[GitHub client pull requests]] (for 'Writers' only)
 * [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
