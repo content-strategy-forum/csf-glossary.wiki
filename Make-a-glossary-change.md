@@ -1,54 +1,34 @@
-Changes to the repository should be done in relation to the relevant [[project phases]]. For the time being, this means phases I and II. A main goal of these early phases is to migrate the work originally done in Google Drive to this repository so that we completely eliminate Google Drive from our workflow. This requires doing 2 things:
+Changes to the repository should be done in relation to the relevant [[project phases]]. For the time being, this means mostly phase I, but it may overlap into phase II.
+
+# Phase I: migrating from Google Drive
+
+A main goal of phase I is to migrate the work originally done in Google Drive to this repository so that we completely eliminate Google Drive from our workflow. Anyone with a GitHub account can help with Phase I objectives.
+
+This requires doing 3 things:
 
 1. Create repository **Issues** for each of the existing terms in the _Glossary terms register_.
 1. Migrate any pre-existing Google Doc drafts _if_ they actually have any definition content. (Blank files should be deleted from Drive and Drive draft links removed from terms register.)
 1. Build up the repository's glossary index, which, combined with using repository issues, will replace need for the terms register in Google Drive.
 
-Until were completely migrated, however, the terms register spreadsheet will be our means for monitoring the progress of phases I and II.
+The systematic process for to complete phase I:
 
-# Phase I objectives: migrating terms
+* [[Migrating glossary terms]] (stages 1 and 2)
+* [[Migrating initial drafts]]
 
-Anyone with a GitHub account can help with Phase I objectives. See [[Migrating glossary terms]] instructions. 
+When that's completed we eliminate Google Drive from our glossary collaboration workflow.
 
-# Phase II objectives: repository changes
+# Phase II: writing and editing in context of GitHub
 
-Anyone collaborating as a writer or higher level can help with Phase II objectives. (See [[collaboration levels]] about rights and abilities for different collaborators.) 
+If you helped with [[Migrating initial drafts]] from Google Drive, then you may already feel up to speed with using your GitHub client and working with the repository. But we'll go over the mechanics again, this time without context to Google Drive, which is no longer relevant to us.
 
-In short, editors can commit (push) changes directly to the master repository, while collaborating writers must request to have their changes merged (a pull request). Both methods are described below. But first some context for making changes that would be productive for the glossary effort at this point. 
+## Document editing
 
+(forthcoming)
 
-# Working with the repository
+## Push commits (Editors level and up)
 
-Before anyone with editor rights can push changes to the repository, or before writers can make a pull request, there has to be a change made to one or more repository files. Adding a new file to the repository qualifies as an uncommitted change, whether or not any edits were made to file composition. Not all changes have to be done at once. The files can be edited further anytime after the initial commit to the master repository.
+(forthcoming)
 
-With your Markdown-compatible text editor ready, try this: 
- 
-1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), pick a term from the list in the _Target terms_ tab, and follow the associated draft link. (This will open the old G-doc draft file in Google Drive.)
-1. Copy the content of the G-doc file, if there is anything to copy, and paste it into a new file created with the Markdown editor. 
-1. Save the file in `.md` format to your clone directory. Name it using the term the draft file is for, and use hyphens (not underscores) in place of any blank spaces (e.g., "pair-writing.md").
+## Pull requests (Writers only)
 
-Jump back to your Github client. The text on the clone files context button should now read **1 Uncommitted Change**. The 1 is referring to the file you just added into your cloned glossary repo. It means your clone is working correctly. You now have a change ready to commit by either push or pull request.
-
-Switch into clone files content, if not already there, by clicking the **1 Uncommitted Change** button in the toolbar. The `.md` file you added will appear in the file list (the only file listed) and be active by default, you'll see the contents of the file in the file display. 
-
-The display shows your file content highlighted in green only at this point, because you've added a new file, so the entire file is a "new" change. If this had been a file previously committed to the repo and you edited it afterward, unchanged regions would be in white, changed-from regions would be in red (i.e. the stuff you edited), and change-to regions would be in green (i.e. the stuff you changed the red regions to).
-
-At this point you could add another file or more using the steps above. Each file would appear in the file list, and the context button would adjust to reflect the uncommitted file count. You could then uncheck the boxes by these files as you wish so that only checked files will be committed to the master repo.
-
-Now we divide by access rights. Contributing writers should move to the following section for pull requests, and editors should move to the section after about push commits.
-
-# Commit (push) directly to master repository (editors)
-
-For collaborators with rights to commit changes directory to the master repo, and have changes ready to commit, do the following:
-
-1. Click the **Sync** button in the top right of the client window to sync any new master changes to your local clone. (This avoids conflicts between clone and master.)
-1. Switch files view to clone context (uncommitted changes context).
-1. Check the box next to the file(s) to be committed.
-1. In the **Summary** field at bottom of the file list, add a short note (e.g. "{term} draft file added"). Skip the Description field.
-1. Click the **Commit and Sync master** button.
-
-It may take a moment or two, but if the commit works, the uncommitted file(s) will disappear from your files list, meaning they have successfully synced upward (committed) to the master. You just did a successful push to a repo!
-
-# Request (pull request) to have your changes merged (writers)
-
-(steps needed)
+(forthcoming)
