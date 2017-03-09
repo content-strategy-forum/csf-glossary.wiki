@@ -1,16 +1,55 @@
-**Note:** To do anything described on this page, you should have already walked through the steps under the [How to contribute](https://github.com/content-strategy-forum/csf-glossary/wiki#how-to-contribute) section on the wiki homepage.
+As explained in [[collaboration levels]], people collaborating as editors can commit (push) changes directly to the master repository, while collaborating writers must request to have their changes merged (a pull request). Both methods are described below. But first some context for making changes that would be productive for the glossary effort at this point. 
 
-***
+# Migrating drafts from Google Drive
 
-As explained in [[collaboration levels]], glossary editors can commit (push) changes directly to the master repository, while definition writers must request to have their changes merged (a pull request). 
+Anyone collaborating at the 'Writers' level and  up can do this. 
 
-Either situation requires having some changes ready to be added to the master repository. So, we'll explain the _push_ and _pull request_ scenarios by adding a new draft to the master repository, which benefits the **repository development** stage we're currently in, as described in [[Project development phases]] 
+As explained in [[project phases]] (phase I), we're currently migrating the work originally done in Google Drive to this repository. The overall goal of phase I is to completely remove Google Drive from the workflow. This requires doing 2 things:
 
-# Port a draft file to your repository clone (writers and editors)
+1. Create repository **Issues** for each of the existing terms in the _Glossary terms register_.
+1. Migrate any pre-existing Google Doc drafts _if_ they actually have any definition content. (Blank files should be deleted from Drive and Drive draft links removed from terms register.)
 
-This will be the same process regardless if your an editor or a writer type of collaborator.
+The terms register spreadsheet will be our means for monitoring the progress of phase I. The process for each of the above objectives are described next.
 
-Adding a new file to the repository qualifies as an uncommitted change, whether or not any changes are made to the file itself. Not all changes have to be done at once. The files can be edited further anytime after the initial commit to the master repository.
+## Creating term issues
+
+We'll work in the order of **Dropped/pending terms** first, then **Target terms**.
+
+### Dropped/pending terms
+
+We want to start with **Dropped/pending terms** first so the debate history is recorded/established in the right place for future discussion. This should help prevent new collaborators from proposing the same terms again unnecessarily. 
+
+The suggested workflow:
+
+1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), look in the **Dropped/pending terms** sheet, and check if there's a link under the **Issue exists in GitHub?** column.
+1. If no link, [create a new issue](https://github.com/content-strategy-forum/csf-glossary/issues) in GitHub using the title convention, `term: Term name`, where `Term name` is the actual term (e.g. [term: Multichannel](https://github.com/content-strategy-forum/csf-glossary/issues/11)).
+1. Make a comment in the new issue in relation to any **Reasons for dropping** and **Counter-arguments** that may exist for the term in the terms register columns. Include the names of people from who the reasons and arguments come from, if not yourself. 
+1. Click the "Labels" link at right of the issue comment box, and add one or more labels based on what's indicated under the **Status** column of the terms register:
+  * If status is "term dropped", add the corresponding label.
+  * If status is "term pending", add the corresponding label.
+  * If status is "needs debate", add both the "needs debate" and "term pending" labels.
+  * If status is blank, add both "term pending" and "needs debate" labels.
+
+When an issue has been created for all existing terms in the **Dropped/pending terms** sheet of the terms register, the sheet should be deleted from the register clearly show that part is fully migrated to GitHub workflow. Any further discussions about those terms takes place using the associated issues created.
+
+### Target terms and associated draft files
+
+After the dropped/pending terms, focus should go to the **Target terms**, and particularly for definition draft files that have already been started. 
+
+The suggested workflow:
+
+1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), look in the **Target terms** sheet, and check if there's a link under the **Issue** column of the **Exists in GitHub repository?** pair. (If yes, skip to the next step.)
+1. If no issue link, look in the **Google Doc status** column for any entry _except_ "Blank". (Admins will take care of "Blank" terms.)
+1. For all other entries beside "Blank", [create a new issue]().
+1. Copy the content in the old doc file, paste it into a text file,
+
+Regarding step 2 above, repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working (https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).  
+
+Once we get that far, then collaborating writers and editors can't start working on the real meat and potatoes — the draft definitions.
+
+# Working with the repository
+
+Before anyone with editor rights can push changes to the repository, or before writers can make a pull request, there has to be a change made to one or more repository files. Adding a new file to the repository qualifies as an uncommitted change, whether or not any edits were made to file composition. Not all changes have to be done at once. The files can be edited further anytime after the initial commit to the master repository.
 
 With your Markdown-compatible text editor ready, try this: 
  
