@@ -1,58 +1,23 @@
-As explained in [[collaboration levels]], people collaborating as editors can commit (push) changes directly to the master repository, while collaborating writers must request to have their changes merged (a pull request). Both methods are described below. But first some context for making changes that would be productive for the glossary effort at this point. 
-
-# Migrating drafts from Google Drive
-
-Anyone collaborating at the 'Writers' level and  up can do this. 
-
-As explained in [[project phases]] (phase I), we're currently migrating the work originally done in Google Drive to this repository. The overall goal of phase I is to completely remove Google Drive from the workflow. This requires doing 2 things:
+Changes to the repository should be done in relation to the relevant [[project phases]]. For the time being, this means phases I and II. A main goal of these early phases is to migrate the work originally done in Google Drive to this repository so that we completely eliminate Google Drive from our workflow. This requires doing 2 things:
 
 1. Create repository **Issues** for each of the existing terms in the _Glossary terms register_.
 1. Migrate any pre-existing Google Doc drafts _if_ they actually have any definition content. (Blank files should be deleted from Drive and Drive draft links removed from terms register.)
+1. Build up the repository's glossary index, which, combined with using repository issues, will replace need for the terms register in Google Drive.
 
-The terms register spreadsheet will be our means for monitoring the progress of phase I. The process for each of the above objectives are described next.
+Until were completely migrated, however, the terms register spreadsheet will be our means for monitoring the progress of phases I and II.
 
-## Creating term issues
+# Phase I objectives: migrating terms
 
-We'll work in the order of **Dropped/pending terms** first, then **Target terms**.
+Anyone with a GitHub account can help with Phase I objectives. 
 
-### Dropped/pending terms
+See [[Migrating glossary terms]] instructions for suggested workflow. 
 
-We want to start with **Dropped/pending terms** first so the debate history is recorded/established in the right place for future discussion. This should help prevent new collaborators from proposing the same terms again unnecessarily. 
+# Phase II objectives: repository changes
 
-The suggested workflow:
+Anyone collaborating as a writer or higher level can help with Phase II objectives. (See [[collaboration levels]] about rights and abilities for different collaborators.) 
 
-1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), look in the **Dropped/pending terms** sheet, and check if there's a link under the **Issue exists in GitHub?** column.
-1. If no link, [create a new issue](https://github.com/content-strategy-forum/csf-glossary/issues) in GitHub using the title convention, `term: Term name`, where `Term name` is the actual term (e.g. [term: Multichannel](https://github.com/content-strategy-forum/csf-glossary/issues/11)).
-1. Make a comment in the new issue in relation to any **Reasons for dropping** and **Counter-arguments** that may exist for the term in the terms register columns. Include the names of people from who the reasons and arguments come from, if not yourself. 
-1. Click the "Labels" link at right of the issue comment box, and add one or more labels based on what's indicated under the **Status** column of the terms register:
-  * If status is "term dropped", add the corresponding label.
-  * If status is "term pending", add the corresponding label.
-  * If status is "needs debate", add both the "needs debate" and "term pending" labels.
-  * If status is blank, add both "term pending" and "needs debate" labels.
-1. Save the new issue.
+In short, editors can commit (push) changes directly to the master repository, while collaborating writers must request to have their changes merged (a pull request). Both methods are described below. But first some context for making changes that would be productive for the glossary effort at this point. 
 
-Change labels if you made a mistake with them. No problem.
-
-When issues exist for all **Dropped/pending terms** in the register, that sheet should be deleted from the register and all further workflow for new or existing terms takes place in GitHub [[using issues]].
-
-### Target terms
-
-After the dropped/pending terms, focus should go to the **Target terms**, and particularly for definition draft files that have already been started. 
-
-The suggested workflow:
-
-1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), look in the **Target terms** sheet, and check if there's a link under **Exists in GitHub repository?** > **Issue**. (If yes, skip to the next step.)
-1. If no link, look in the **Google Doc status** column for any entry _except_ "Blank". (Admins will take care of "Blank" terms.)
-1. For all other entries beside "Blank", [create a new issue](https://github.com/content-strategy-forum/csf-glossary/issues) for the term in GitHub using the titling convention described earlier.
-1. For the issue comment, say something like, "Creating initial target term issue."
-1. Add these 2 labels: **add to index** and **definition needs finished**.
-1. Save the new issue.
-
-Regarding step 2: repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).
-
-Regarding step 5: if you are a collaborating editor, you can update the [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) list yourself using the web interface editor. If you do this, remove the **add to index** label from the associated term issue.  
-
-Once we get that far, then collaborating writers and editors can't start working on the real meat and potatoes — the draft definitions.
 
 # Working with the repository
 
