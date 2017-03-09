@@ -41,7 +41,7 @@ For collective attentions, these important conventions:
 
 * [Install the GitHub Desktop Client](https://desktop.github.com). Take the extra minute to open the client and connect it with GitHub using your new (or existing) account credentials.
 * [[GitHub client UI explained]]
-* [[Clone the Glossary Repository]]
+* [[Clone the master repository]]
 * [[GitHub client push commits]] (for 'Editors' and up)
 * [[GitHub client pull requests]] (for 'Writers' only)
 * [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
