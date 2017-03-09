@@ -31,12 +31,7 @@ For collective attentions, these important conventions:
 
 ## Git / GitHub
 
-Learn the tools. Build the things.
-
-* [Sign up for a free GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
-* [Install the GitHub Desktop Client](https://desktop.github.com). Take the extra minute to open the client and connect it with GitHub using your new (or existing) account credentials.
-
-(Command-line users keep on truckin'.)
+[Sign up for a free GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/). Learn the tools. Build the things. (Command-line users keep on truckin'.)
 
 ### Platform orientation
 
@@ -44,7 +39,8 @@ Learn the tools. Build the things.
 
 ### Desktop client use
 
-* [[GitHub desktop client overview]]
+* [Install the GitHub Desktop Client](https://desktop.github.com). Take the extra minute to open the client and connect it with GitHub using your new (or existing) account credentials.
+* [[GitHub client UI explained]]
 * [[Clone the Glossary Repository]]
 * [[GitHub client push commits]] (for 'Editors' and up)
 * [[GitHub client pull requests]] (for 'Writers' only)
