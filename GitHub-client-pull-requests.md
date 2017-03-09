@@ -1,4 +1,4 @@
-**Attention: Work-in-progress! Not yet usable. This message will go away when use-safe.
+**Attention:** Work-in-progress! Not yet usable. This message will go away when use-safe.
 
 ***
 
