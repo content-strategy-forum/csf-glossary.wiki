@@ -8,9 +8,7 @@ Until were completely migrated, however, the terms register spreadsheet will be 
 
 # Phase I objectives: migrating terms
 
-Anyone with a GitHub account can help with Phase I objectives. 
-
-See [[Migrating glossary terms]] instructions for suggested workflow. 
+Anyone with a GitHub account can help with Phase I objectives. See [[Migrating glossary terms]] instructions. 
 
 # Phase II objectives: repository changes
 
