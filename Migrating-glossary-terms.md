@@ -41,6 +41,6 @@ The suggested workflow:
 
 Regarding step 4: repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).
 
-Regarding step 5.3: if you are a collaborating editor, you can update the [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) list yourself using the web interface editor. If you do this, remove the **add to index** label from the associated term issue.   
+Regarding step 5.iii: if you are a collaborating editor, you can update the [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) list yourself using the web interface editor. If you do this, remove the **add to index** label from the associated term issue.   
 
 Once terms migration is mostly wrapped up, then writers and editors can't start working on the real meat and potatoes — the draft definitions. Jump back to [[Make a glossary change]] for more on that direction.
