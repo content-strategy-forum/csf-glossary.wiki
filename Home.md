@@ -36,6 +36,8 @@ For collective attentions, these important conventions:
 ### Platform orientation
 
 * [[GitHub overview]] (our take in context of this project; very basic)
+* [[Edit source files with the web UI]]
+* [[Fork the master repository]]
 
 ### Desktop client use
 
