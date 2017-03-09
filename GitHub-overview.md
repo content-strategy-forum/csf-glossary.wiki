@@ -19,14 +19,6 @@ In this document we're going to:
 
 It will take you longer to read this document than it will to actually do the last 3 things in that list. But lecture before diploma.
 
-One last heads up before we dive in. 
-
-# Markdown
-
-In addition to using the GitHub client for working with the glossary repo, you'll need a text editor that supports the Markdown file format, `.md`. Mac users will have this covered, no doubt. Linux users too. Windows users may have to look into this. (Hey, any break from MS Word is a good thing.)
-
-You won't have to use a lot of Markdown, but you do need to be able to work with Markdown files, and a little Markdown formatting — very little — is expected in your definition copy. But that's as close as you'll ever get to code. See the [[Style guidelines for definition drafts]] for more idea of how much Markdown we're talking about (not much).
-
 # The mile-high look at GitHub ecology
 
 If you understand the concept of twin directories synced between a cloud server and your local machine (e.g. Google Drive, Dropbox, and so on), then feel free to drop to the next section on vocabulary. But there are a couple of differences in GitHub's case regarding the syncing process, which are helpful to know...
