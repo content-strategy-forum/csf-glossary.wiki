@@ -29,21 +29,28 @@ The suggested workflow:
   * If status is "term pending", add the corresponding label.
   * If status is "needs debate", add both the "needs debate" and "term pending" labels.
   * If status is blank, add both "term pending" and "needs debate" labels.
+1. Save the new issue.
 
-When an issue has been created for all existing terms in the **Dropped/pending terms** sheet of the terms register, the sheet should be deleted from the register clearly show that part is fully migrated to GitHub workflow. Any further discussions about those terms takes place using the associated issues created.
+Change labels if you made a mistake with them. No problem.
 
-### Target terms and associated draft files
+When issues exist for all **Dropped/pending terms** in the register, that sheet should be deleted from the register and all further workflow for new or existing terms takes place in GitHub [[using issues]].
+
+### Target terms
 
 After the dropped/pending terms, focus should go to the **Target terms**, and particularly for definition draft files that have already been started. 
 
 The suggested workflow:
 
-1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), look in the **Target terms** sheet, and check if there's a link under the **Issue** column of the **Exists in GitHub repository?** pair. (If yes, skip to the next step.)
-1. If no issue link, look in the **Google Doc status** column for any entry _except_ "Blank". (Admins will take care of "Blank" terms.)
-1. For all other entries beside "Blank", [create a new issue]().
-1. Copy the content in the old doc file, paste it into a text file,
+1. Go to the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k), look in the **Target terms** sheet, and check if there's a link under **Exists in GitHub repository?** > **Issue**. (If yes, skip to the next step.)
+1. If no link, look in the **Google Doc status** column for any entry _except_ "Blank". (Admins will take care of "Blank" terms.)
+1. For all other entries beside "Blank", [create a new issue](https://github.com/content-strategy-forum/csf-glossary/issues) for the term in GitHub using the titling convention described earlier.
+1. For the issue comment, say something like, "Creating initial target term issue."
+1. Add these 2 labels: **add to index** and **definition needs finished**.
+1. Save the new issue.
 
-Regarding step 2 above, repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working (https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).  
+Regarding step 2, repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).
+
+Regarding step 5, if you are a collaborating editor, you can update the [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) list yourself using the web interface editor. If you do this, remove the **add to index** label from the associated term issue.  
 
 Once we get that far, then collaborating writers and editors can't start working on the real meat and potatoes — the draft definitions.
 
