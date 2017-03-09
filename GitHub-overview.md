@@ -47,30 +47,6 @@ The next two GitHub terms make more sense if we distinguish another level of acc
 
 The term 'merge' is a little nuanced, in fact. It can mean other scenarios of data merging, such as between branches of the master repository, but that's out of scope for this project. The glossary represents one of the simplest kinds of GitHub projects you can work on. There's no code (outside of a little Markdown syntax), and there are no complex branches, milestones, and other advanced scenarios to worry about.
 
-Now let's _do_ something!
-
-# Cloning the glossary repository
-
-It will be easier to explain the GitHub client interface and features (next section) if you first use the client to clone the glossary repo. It takes 5 minutes or less. Here's what you do:
-
-1. [Create a GitHub account](https://github.com), if you don't already have one.
-1. [Download the Github client for Mac and Windows](https://desktop.github.com).
-1. Create a new folder called 'GitHub' in your local drive. You can put the folder wherever you want, but in your system's user directory is often a good place, but whatever your prefer. (The folder will be a container for the glossary clone. You can use it for other repos too when you become a Master Octocat Chief.)   
-1. Open the GitHub client you installed in step 2 and connect with your GitHub user account from step 1. The client will guide you through it. 
-1. Jump to a web browser and go to the [glossary repo main page](https://github.com/content-strategy-forum/csf-glossary). Look for the green **Clone or download** button on the right side. Click it! 
-1. A pop-up will appear with two button options at bottom. Click the one that reads, **Open in Desktop**. If you get some notice about opening a "null" page, just click 'yes' or 'okay' or whatever is needed to proceed with the action. 
-1. Your GitHub client will jump to front and show you a file manager window for saving your repo clone. Navigate to the 'GitHub' folder you created in step 3. (If you skipped step 3, like a naughty, you can use the file manager window to create the folder now. Just make sure you get in context of the 'GitHub' folder.)
-1. Click the **Clone** button.
-
-After a few seconds or less, the cloned repo will add to your GitHub client. You'll see the repo name — csf-glossary — appear in the left column, which is called the **Repositories list**. 
-
-Congrats! You just cloned the glossary repo to your local machine. Easy eh? At this very moment, your local repo is exactly the same as the master, and there's a kind of symbolic connection between the two that is made possible by the GitHub client you installed and used. 
-
-As explained earlier, your clone doesn't automatically sync with the master whenever changes are made -- whether at the master end or your local end. You'll have to manually do the syncing when you're ready to do it. In the meantime you don't have to worry about it. You could even make some local changes and go on vacation without committing them. 
-
-But, when you're ready to commit your changes, you _must_ sync the master repo to your local repo first, because other collaborators were probably busy while you were sipping piña coladas. If you don't do that sync down before pushing up, you could run into versioning 'conflicts'. Don't be scared by that. We all sometimes forget the sync downward and get a conflict. We'll cover handling conflicts in the last section.
-
-Next let's look around the GitHub client interface so you know where and how to sync and push things when the time comes. 
 
 # GitHub desktop client display and features
 
@@ -157,31 +133,3 @@ The display shows your file content highlighted in green only at this point, bec
 At this point you could add another file or more using the steps above. Each file would appear in the file list, and the context button would adjust to reflect the uncommitted file count. You could then uncheck the boxes by these files as you wish so that only checked files will be committed to the master repo.
 
 Now we divide by access rights. Contributing writers should move to the following section for pull requests, and editors should move to the section after about push commits.
-
-## Doing a pull request
-
-(forthcoming)
-
-## Doing a push commit
-
-For collaborators with rights to commit changes directory to the master repo, and have changes ready to commit, do the following:
-
-1. Click the **Sync** button in the top right of the client window to sync any new master changes to your local clone. (This avoids conflicts between clone and master.)
-1. Switch files view to clone context (uncommitted changes context).
-1. Check the box next to the file(s) to be committed.
-1. In the **Summary** field at bottom of the file list, add a short note (e.g. "{term} draft file added"). Skip the Description field.
-1. Click the **Commit and Sync master** button.
-
-It may take a moment or two, but if the commit works, the uncommitted file(s) will disappear from your files list, meaning they have successfully synced upward (committed) to the master. You just did a successful push to a repo!
-
-# Troubleshooting conflicts
-
-As we've been intentionally redundant about through this document, you must sync the master to your clone each time before committing changes back to master. This ensures your clone has the latest master changes from your collaborators, who committed their work before you did since last visit. If you don't sync first, you'll likely experience a 'conflict' when you try to commit your changes. If this happens, and you'll know when it does because the GitHub client will make it clear, don't panic. You won't have broken anything at the master end. 
-
-The first thing to try is undo the changes you made locally so you can sync with the master repo again. Fortunately, you don't have to remember what those changes were, only the files on which they happened. Make sure their check boxes are ticked, then use the **Discard Changes to Select Files...** option under **Repository** in the GitHub client menu. Each time you undo a change, try to sync the master to see if it works. When it does, you're back in business. You will have lost whatever changes you made and need to redo them, but that's the penalty for not having synced first like your were supposed to.
-
-If you struggle to get back to a synced state with the method above, there's always the brute force solution. You can delete your local clone directory entirely using your machine's file manager, then clone the repo again like the first time. A fresh start. Again, you'll lose whatever changes you originally wanted to push, but at least you'll be in operation again. 
-
-One last time... Such conflicts are easily avoided by remembering to always sync your local repo BEFORE trying to commit new changes you've made. You just get in the habit of doing that like breathing air. When you open the GitHub client, the first thing you do is hit the **Sync** button. This ensures any commits from other collaborators are synced down to your local clone. Click the **Sync** button _again_ just before you're ready to commit any changes. The time interval between first syncing then pushing should be short.
-
-Welcome to the club, Octocat!
