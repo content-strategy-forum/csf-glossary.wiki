@@ -31,7 +31,7 @@ For collective attentions, these important conventions:
 
 ## Git / GitHub
 
-[Sign up for a free GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/). Learn the tools. Build the things. (Command-line users keep on truckin'.)
+Learn the tools. Build the things.
 
 ### Platform orientation
 
