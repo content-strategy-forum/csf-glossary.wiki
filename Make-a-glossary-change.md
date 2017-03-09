@@ -48,9 +48,9 @@ The suggested workflow:
 1. Add these 2 labels: **add to index** and **definition needs finished**.
 1. Save the new issue.
 
-Regarding step 2, repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).
+Regarding step 2: repo administrators will create the necessary issues for "Blank" doc status terms, and add them in the working [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md).
 
-Regarding step 5, if you are a collaborating editor, you can update the [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) list yourself using the web interface editor. If you do this, remove the **add to index** label from the associated term issue.  
+Regarding step 5: if you are a collaborating editor, you can update the [glossary index](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) list yourself using the web interface editor. If you do this, remove the **add to index** label from the associated term issue.  
 
 Once we get that far, then collaborating writers and editors can't start working on the real meat and potatoes — the draft definitions.
 
