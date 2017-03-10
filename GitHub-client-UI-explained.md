@@ -39,7 +39,9 @@ The last button, **Pull Request**, we don't describe using. The only reason we p
 
 ## Repositories list
 
-The repositories list in the left side of the client window (as shown in the default screenshot at top) reflects the parent-child directories in your local file system where you [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository). The "GitHub" header is actually the parent _GitHub_ folder you created in the early steps of that cloning process, and _csf-glossary_ is the cloned repository directory within the _GitHub_ folder. If you clone more repositories into the _GitHub_ folder in the future, they would appear in the list (as depicted in the default image at top). You could then switch between repository contexts by clicking on the desired clone repository in the list.
+The repositories list in the left side of the client window (as shown in the default screenshot at top) reflects the parent-child directories in your local file system where you [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository). 
+
+What looks like a "GitHub" header is actually the parent _GitHub_ folder you created in the early steps of cloning the master repo, and _csf-glossary_ is the cloned directory under the _GitHub_ folder. If you clone more repositories into the _GitHub_ folder in the future, they would appear in the list (as depicted in the default image at top). You could then switch between repository contexts by clicking on the desired clone repository in the list.
 
 However, there's no need to keep the repositories list open while working in a given repository, and especially if you only have one cloned repository at all. By clicking the repositories list toggle icon in the button bar, you can hide the column list.
 
