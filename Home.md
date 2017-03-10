@@ -38,6 +38,7 @@ Learn the tools. Build the things.
 * [[GitHub overview]] (our take in context of this project; very basic)
 * [[Edit source files with the web UI]]
 * [[Fork the master repository]]
+* [[Web UI pull requests]] (for 'Writers' only)
 
 ### Desktop client use
 
@@ -45,7 +46,6 @@ Learn the tools. Build the things.
 * [[GitHub client UI explained]]
 * [[Clone the master repository]]
 * [[GitHub client push commits]] (for 'Editors' and up)
-* [[GitHub client pull requests]] (for 'Writers' only)
 * [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
 
 ## Markdown and templates
