@@ -30,7 +30,7 @@ There are 4 buttons in the button bar that are noteworthy (noted above in hot pi
 * At left is the toggle icon for the repositories list column.
 * At center are the 2 buttons for switching the file-viewing context between clone and master repositories:
   * **Uncommitted Changes** = clone repository files.
-  * **History** button = master repository files (this is the default context, as show here).
+  * **History** = master repository files (this is the default context, as shown here).
 * At right is a **Pull Request** button.
 
 The first 3 buttons we'll come back to shortly. 
