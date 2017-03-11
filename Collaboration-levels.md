@@ -64,12 +64,12 @@ To get started, writers must:
 1. Install the GitHub desktop client and connect it with their GitHub account.
 1. Use the client to: 
   * [[Clone the master repository]], and
-  * Create a local branch of the clone.
+  * [[Create a local branch from clone]] (name it "my-drafts").
 
 After that the regular routine is:
 
-1. Sync (down) master state to local clone.
-1. Sync (down) local clone to local branch ("my-drafts").  
+1. Sync the master state _down_ to local clone.
+1. Sync local clone _down_ to the "my-drafts" branch. (By this point your local branch is same as master.)
 1. Make file changes as desired in local branch.
 1. Make a _pull request_ to the master repo, when ready, to have local branch changes reviewed and merged.
 1. Repeat 1–4.
