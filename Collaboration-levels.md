@@ -70,7 +70,7 @@ After that the regular routine is:
 
 1. Sync (down) master state to local clone.
 1. Sync (down) local clone to local branch ("my-drafts").  
-1. Make file changes as desired in local branch. (See following list of possibilities.)
+1. Make file changes as desired in local branch.
 1. Make a _pull request_ to the master repo, when ready, to have local branch changes reviewed and merged.
 1. Repeat 1–4.
 
