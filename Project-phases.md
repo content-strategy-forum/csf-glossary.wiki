@@ -7,7 +7,7 @@ To get settled into GitHub, we need to get all prior work in Google Drive migrat
 * [[Migrating glossary terms]]
 * [[Migrating initial drafts]]
 
-# II) Repository development
+# II) Drafts development
 
 This phase is basically the ongoing collaboration routine; developing glossary entries from approving target terms to production ready status. Anyone can do this now, no matter your comfort zone with GitHub: 
 
@@ -20,7 +20,7 @@ The production glossary will be built as a flat-file, Jekyll website on GitHub. 
 
 This still enables using a custom domain, expected to be `glossary.csf.community`.
 
-When we have a majority of number of draft files production ready, the production site will be launched.
+This work will be taking place now around the phase II collaboration of writers and editors, but the site won't launch until a majority of the glossary's terms/definitions are production ready.
 
 # IV) Evolution
 
