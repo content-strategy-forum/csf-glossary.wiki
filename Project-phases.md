@@ -14,9 +14,11 @@ This phase is basically the ongoing collaboration routine; developing glossary e
 * [you have a GitHub account and know how to make pull requests](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration)
 * [you're new to using GitHub](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration)
 
-# III) Jekyll development
+# III) Production site development
 
-The production glossary will be built as a flat-file Jekyll website on GitHub that _live-updates_ directly from the collaborative draft files in the repository. This offers many advantages over an otherwise awkward workflow step of manually porting repository files to an offsite location build with a dynamic database system. This still enables using a custom domain, which is expected to be `glossary.csf.community`.
+The production glossary will be built as a flat-file, Jekyll website on GitHub. As such, the site will update automatically from the collaborative draft files in the repository. This offers many advantages over an otherwise awkward workflow step of manually porting repository files to an offsite location build with a dynamic database system. 
+
+This still enables using a custom domain, expected to be `glossary.csf.community`.
 
 When we have a majority of number of draft files production ready, the production site will be launched.
 
