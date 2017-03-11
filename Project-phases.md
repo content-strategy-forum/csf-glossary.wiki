@@ -26,4 +26,4 @@ This work will be taking place now around the phase II collaboration of writers 
 
 # IV) Evolution
 
-Basically this is phase II again on "continuous" mode. The glossary is _rolling_ — always growing, reducing, refining... — and the repository is the collaborative epicenter where all evolutionary changes are made. [[Using issues]] will be central to the ongoing collaboration process.
+Basically this is phase II again on "continuous" mode. The glossary is _rolling_, meaning it's always growing, reducing, refining... The repository is the collaborative epicenter where all evolutionary changes are made. [[Using issues]] will be central to the ongoing collaboration process.
