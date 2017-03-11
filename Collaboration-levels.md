@@ -31,7 +31,7 @@ Editors can edit master repo files in 2 ways, and we expect editors will use bot
 
 Working from a clone **strongly** recommended: First [[install the GitHub desktop client]], then [[clone the master repository]], and thereafter make repository changes via the local clone. The following diagram is a model of the editor relationship with the master repository.
 
-![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/editors-model.png)   
+   
 
 Editor collaboration duties include:
 
