@@ -48,11 +48,26 @@ Editors will be credited on the index page of the production glossary.
 
 Contributing writers are anyone else in an associated content field who wants to contribute to drafting and/or revising glossary definitions. 
 
-Writers don't have direct 'write' access to the master files. They must work independently of the master repo and make a _pull request_ to have their changes merged back into the master repository. It's not as hard as it may sound. 
+Writers don't have direct _push_ rights to the master repo. They must work independently of the master repo and make _pull requests_ to have their file changes merged by editors. 
+
+The process is not as hard as it may sound. The following diagram models the writer relationship with the master repository.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/writers-model.png)
 
-Writers first need to [[Clone the master and branch the clone]]. They then make all their changes in their branch directory and make pull requests to the master repository when ready.
+To get started, writers must:
+
+1. Install the GitHub desktop client and connect it with their GitHub account.
+1. Use the client to: 
+  * [[Clone the master repository]], and
+  * Create a local branch of the clone.
+
+After that the regular routine is:
+
+1. Sync (down) master state to local clone.
+1. Sync (down) local clone to local branch ("my-drafts").  
+1. Make file changes as desired in local branch. (See following list of possibilities.)
+1. Make a _pull request_ to the master repo, when ready, to have local branch changes reviewed and merged.
+1. Repeat 1–4.
 
 Scope of responsibilities as a collaborating writer:
 
@@ -63,7 +78,7 @@ Scope of responsibilities as a collaborating writer:
 
 [[Using issues]] is imperative to the collaboration process too, to propose changes, discuss/debate changes, indicate draft status changes, challenge editors (respectfully), and so forth.
 
-In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the individual definition pages if they contribute the initial copy towards a published version.
+In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the individual definition pages they contribute copy to.
 
 * [[Quickstart for writers]]
 
