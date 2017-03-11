@@ -17,9 +17,9 @@ The systematic process for to complete phase I:
 
 When that's completed we eliminate Google Drive from our glossary collaboration workflow.
 
-# Phase II: writing and editing in context of GitHub
+# Phase II (and IV): developing glossary definitions
 
-If you helped with [[Migrating initial drafts]] from Google Drive, then you may already feel up to speed with using your GitHub client and working with the repository. But we'll go over the mechanics again, this time without context to Google Drive, which is no longer relevant to us.
+If you helped with [[Migrating initial drafts]] in phase I, then you may already feel up to speed with using your GitHub client and working with the repository. But we'll go over the mechanics again, this time without context to Google Drive, which is no longer relevant to us.
 
 ## Document editing
 
