@@ -4,7 +4,7 @@ Then do the following, which should take about 5 minutes:
 
 1. Download and install the [Github Desktop Client](https://desktop.github.com).
 1. Open the client and connect to GitHub using your account credentials when prompted.
-1. [[Clone the glossary repository]]. (It helps to do this before the next step so there's something to see in context.)
+1. [[Clone the master repository]]. (It helps to do this before the next step so there's something to see in context.)
 1. [[Create a local branch from your clone]] (name it "my-drafts").
 
 Now you're all setup locally. You don't have to that part again. Now take some time to review the [[desktop client layout and features]] to get familiar with the application. By doing step 3 above, you'll have some context by which to look at things.
