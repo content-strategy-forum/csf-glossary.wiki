@@ -24,7 +24,7 @@ Some development steps for this include:
 
 1. Ensuring a sufficient number of definition drafts are advanced to production level. (Various little steps involved here with regard template construction first.)
 1. Setting up the repository as a [GitHub Page](https://pages.github.com).
-1. Making the site [`https` compatible with a custom domain](https://www.jonathan-petitcolas.com/2017/01/13/using-https-with-custom-domain-name-on-github-pages.html) (i.e. `glossary.csf.community`).
+1. Making the site [`https` compatible with a custom domain](https://www.jonathan-petitcolas.com/2017/01/13/using-https-with-custom-domain-name-on-github-pages.html) (i.e. `https://glossary.csf.community`).
 
 The result is a website that will update automatically from the collaborative draft files in the repository. This offers many advantages over an otherwise awkward workflow step of manually porting repository files to an offsite location, making the inevitable technical edits needed in such cases, etc. We avoid all that.
 
