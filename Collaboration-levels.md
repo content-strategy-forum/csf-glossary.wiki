@@ -48,9 +48,14 @@ Editors will be credited on the index page of the production glossary.
 
 Contributing writers are anyone else in an associated content field who wants to contribute to drafting and/or revising glossary definitions. 
 
-Writers don't have direct _push_ rights to the master repo. They must work independently of the master repo and make _pull requests_ to have their file changes merged by editors. 
+The scope of responsibilities as a collaborating writer:
 
-The process is not as hard as it may sound. The following diagram models the writer relationship with the master repository.
+* Add new draft files for target terms.
+* Write the initial draft definition copy, partially or entirely. 
+* Edit existing drafts that are not in a 'claimed' status.
+* Initially add any figure for a definition, where warranted.
+
+Writers don't have direct _push_ rights to the master repository. They must work independently of the master and make _pull requests_ to have their file changes merged by editors. The process is not as hard as it may sound. The following diagram models the writer relationship with the master repository.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/writers-model.png)
 
@@ -68,13 +73,6 @@ After that the regular routine is:
 1. Make file changes as desired in local branch. (See following list of possibilities.)
 1. Make a _pull request_ to the master repo, when ready, to have local branch changes reviewed and merged.
 1. Repeat 1–4.
-
-Scope of responsibilities as a collaborating writer:
-
-* Add new draft files for target terms.
-* Write the initial draft definition copy, partially or entirely. 
-* Edit existing drafts that are not in a 'claimed' status.
-* Initially add any figure for a definition, where warranted.
 
 [[Using issues]] is imperative to the collaboration process too, to propose changes, discuss/debate changes, indicate draft status changes, challenge editors (respectfully), and so forth.
 
