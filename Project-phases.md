@@ -9,10 +9,12 @@ To get settled into GitHub, we need to get all prior work in Google Drive migrat
 
 # II) Drafts development
 
-This phase is basically the ongoing collaboration routine; developing glossary entries from approving target terms to production ready status. Anyone can do this now, no matter your comfort zone with GitHub: 
+This phase is basically the ongoing collaboration routine; developing glossary entries from approving target terms to production ready status. 
 
-* [you have a GitHub account and know how to make pull requests](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration)
-* [you're new to using GitHub](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration)
+Anyone can do this now, no matter your comfort zone with GitHub: 
+
+* [You have a GitHub account and know how to make pull requests](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration).
+* [You're new to using GitHub](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration).
 
 # III) Production site development
 
