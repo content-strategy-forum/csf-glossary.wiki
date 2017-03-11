@@ -52,7 +52,7 @@ Writers don't have direct 'write' access to the master files. They must work ind
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/writers-model.png)
 
-Writers first need to [[Clone the master repository and branch the clone]]. They then make all their changes in their branch directory and make pull requests to the master repository when ready.
+Writers first need to [[Clone the master and branch the clone]]. They then make all their changes in their branch directory and make pull requests to the master repository when ready.
 
 Scope of responsibilities as a collaborating writer:
 
