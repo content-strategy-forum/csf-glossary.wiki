@@ -18,7 +18,7 @@ Anyone can do this now, no matter your comfort zone with GitHub:
 
 # III) Production site development
 
-The production glossary will be built as a flat-file, [Jekyll](http://jekyllrb.com) website on GitHub. This work will be done by CSF and anyone interested and having the required technical knowledge. It will take place around the phase II collaboration of glossary writers and editors. But the site won't launch until a majority of the glossary's terms/definitions are production ready.
+The production glossary will be built as a flat-file, [Jekyll](http://jekyllrb.com) website on GitHub. This work will be done by CSF crew, and anyone else with sufficient GitHub and front-end dev/design skills. It will take place around the phase II collaboration of glossary writers and editors. But the site won't launch until a majority of the glossary's terms/definitions are production ready.
 
 Some development steps for this include:
 
