@@ -1,14 +1,16 @@
-Glossary project collaboration levels are described below, highest to lowest, in terms of coordination and rights of access to the repository. Whichever level you operate in will have the rights and abilities of any lower levels too. The higher the level, the more we expect your interest and commitment to be.
+Glossary project collaboration levels are described below, highest to lowest, in terms of coordination and rights of access to the repository. Whichever level you operate in will have the technical abilities of any lower levels too. The higher the level, the more we expect your interest and commitment to be.
 
-# Administrators
+# Administrators (repository "owners")
 
-Administrators are the members of the [GitHub CSF organization](https://github.com/orgs/content-strategy-forum/people) (CSF sometimes refers to them as "crew"). "Organization" is a GitHub term meaning the owners/admins of the repositories under the CSF name. People at this level represent CSF steering "crew", which means you're interested in a lot more than just the glossary. Otherwise, this level is not for you.
+Administrators are the members of the [GitHub CSF organization](https://github.com/orgs/content-strategy-forum/people) (CSF sometimes refers to them as "crew") who manages the repository. "Organization" is a GitHub term meaning the owners/admins of the repositories under the CSF name. 
+
+People at this level represent CSF steering "crew", which deals with a lot more planning and decision-making than just what concerns the glossary project. If you're interested at this level, have a look around the [CSF website](https://csf.community) and get in touch with @[wion](https://twitter.com/wion).
 
 Administrator duties include:
 
 * Admin the glossary repository (merge pull requests, resolve conflicts, make technical decisions, manage collaborator access rights, etc.).
 * Write/edit wiki documentation.
-* Design/build the production platform.
+* Design/build the production platform. (See Phase III in [[project phases]].)
 * Make decisions about any glossary partnering relationships.
 * Serve as peacekeepers among other collaborators should there ever be a need.
 
