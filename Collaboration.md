@@ -1,4 +1,12 @@
-Glossary project collaboration levels are described below, highest to lowest, in terms of coordination and rights of access to the repository. Whichever level you operate in will have the technical abilities of any lower levels too. The higher the level, the more we expect your interest and commitment to be.
+Our collaboration on the glossary is a function of three things: 1) access rights to the repository, 2) the types of contributor roles we need, and 3) your familiarity using GitHub. We assume most collaborators don't have much GitHub experience, if any at all. Thus we design a collaboration routine in relation to GitHub functionality that lowers the bar to contributions as much as possible. 
+
+This means we have to make some compromises to how we divide roles in relation to how GitHub functions. Contrary to logic, people with little GitHub experience will nevertheless have quite a bit of technical power. This is necessary to lower the technical hurdles enough to make it worth getting contributor interest. 
+
+So instead of there being a step-wise workflow between writers, editors, and _publishers_ (repository administrators) regulated by technology (i.e. nobody will have to contribute via _pull requests_), all collaborators will have 'write' access to the repository. This means collaboration between writers and editors (whatever your preferences are) must be self-governed and diplomatic. To that end, we have specific collaboration protocols in place [[using issues]] and issue [labels](https://github.com/content-strategy-forum/csf-glossary/labels). The protocols help ensure collaboration is systematic and productive.
+
+The following sections describe the different collaboration roles and their respective duties. A collaborator can be both a writer and editor, but can not fulfil  both duties on the same document.
+
+**Note to advanced GitHub users:** Though you may work via a clone and push your changes, you may also work from a fork and do pull requests, if you so desire. Likewise, there's nothing stopping you from using `git` and the command-line instead of the GitHub desktop client, which is described in this wiki documentation.
 
 # Administrators (repository "owners")
 
