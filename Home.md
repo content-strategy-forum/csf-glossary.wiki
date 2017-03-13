@@ -8,6 +8,7 @@ Insightful reading before you jump in.
 
 * [[Audience and scope]]
 * [[Project phases]]
+* [[Collaboration]] (how we work together)
 * [[Glossary structure]]
 
 And there's more insightful reading at bottom for when after you jump. 
@@ -25,7 +26,6 @@ Facilitate your journey by GitHub familiarity:
 
 For collective attentions, these important conventions:
 
-* [[Collaboration levels]] (you will operate by one of these levels)
 * [[Using issues]] (important for tracking status and decision history for each term/definition).
 * [[Style guidelines]] (when you're ready to edit a definition draft).
 
