@@ -1,10 +1,16 @@
-To use these instructions you must have "outside collaborator" rights to the repository.
+To use these instructions you must have "outside collaborator" rights to the repository (see [[Collaboration]]).
 
-The assumption at this point is you made some clone repository changes (e.g. added one or more [migration files](https://github.com/content-strategy-forum/csf-glossary/wiki/Migrating-initial-drafts)) and you're ready to **push** them to the master repository using your GitHub client.
+The assumption at this point is you have:
+
+* the GitHub client installed, 
+* a clone of the master repository created on your local machine, and 
+* changes you made to one or more files are ready to be _pushed_ back to the master.
+
+Thus your conceptual setup is represented by the following diagram.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/editors-model.png) 
 
-Proceed as follows:
+Now proceed as follows to push your changes:
 
 1. Open your GitHub client application.
 1. **Important** — click the **Sync** button in the upper right of the window (it's in the dark region).
