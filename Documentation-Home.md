@@ -13,7 +13,7 @@ Begin by reading up on the big picture:
 
 If you're fired up to contribute after reading the overview stuff, then:
 
-1. Create a GitHub account (if you don't have one).
+1. Create a GitHub account (if you don't have one)
 1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues) using:
   * title: "Request to collaborate"
   * Comment: "@wion ..." then present yourself and interest. 
@@ -31,7 +31,7 @@ The facilitation paths above will mention these in context of priority, but expl
 
 ## Platform orientation
 
-* [[GitHub overview]] (our take in context of this project; very basic)
+* [[GitHub overview]] (in context of this project; basic)
 * [[Options for working with GitHub repositories]] (`git`, web UI, and client app)
 * [[Web UI pull requests]] (ignore, to be changed) 
 
