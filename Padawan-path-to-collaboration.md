@@ -1,9 +1,42 @@
-New to using GitHub, eh? Good! One of several reasons we use GitHub for this project is to give you a chance to learn the ropes — or wear the robes, as it were. Since you are new, we want to ensure you've read up sufficiently before doing anything. So, if you haven't already:
+New to using GitHub? Good! One of several reasons we use GitHub for this project is to give you a chance to learn the ropes and wear the robes. Presumably you've already read the project overview information, like [[audience and scope]], [[project phases]], [[collaboration]], and [[glossary structure]]. Now we're going to get you fast-tracked to _doing_ something.
 
-1. Read [project overview](https://github.com/content-strategy-forum/csf-glossary/wiki#project-overview) items. The doc on [[glossary structure]] might be particularly insightful.
-2. Read the [[GitHub overview]], which is written in context of this project. It will help frame GitHub's language and workflow in a way you probably already understand.
+# Account 
 
-Then you need to decide what [[collaboration levels]] to operate by. Since you are beginning, there's no harm starting at the 'Commenters' level. You can always self-promote to the 'Writers' level at any time. But if you want to actually work on files, the Writers path is what you want:
+You will need a GitHub account and be made a project collaborator to do anything at all, so if you haven't done it yet, do this first:
 
-* [[Quickstart for commenters]]
-* [[Quickstart for writers]]
+1. Create a GitHub account.
+1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues) using:
+  * title: "Request to collaborate"
+  * Comment: "@wion ..." then present yourself and interest.
+
+Your request will be addressed at first opportunity and a response given on the issue you start.
+
+# Setup your local clone
+
+As a collaborator, you'll be able to work directly on files via the GitHub web UI. That's fine to fix a typo or revise a sentence, but collaboration through the web UI is not recommended for actual draft development. It's better if you work remotely, without need for a web connection, then sync and commit your changes when you're ready and connected to the internet again. This arrangement of working is depicted in the following diagram.
+
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
+
+So, while you're waiting for a response to your collaboration request, you can set up your local workstation as needed, which should not take more than 5 minutes, probably much less. 
+
+Do the following: 
+
+1. Create a new folder called "GitHub" on your machine under your user directory:
+  * Mac: _/Users/<username>/GitHub_
+  * Windows: _\Users\<username>\GitHub_
+2. [Install the GitHub desktop client](https://desktop.github.com).
+3. Open the client and connect it to GitHub using your GitHub account credentials. Leave the app open.
+4. In your browser, go to the [glossary repository](https://github.com/content-strategy-forum/csf-glossary) main page and click the green **Clone or download** button on the right side of screen.
+5. In the resulting pop-up, click the **Open in Desktop** button. 
+6. The GitHub desktop client will come forward and prompt you for the location where you want the _clone_ installed. Navigate to the _GitHub_ folder you created in step 1 and install the clone there.
+7. Click the **Clone** button.
+
+**Notes:**
+
+Regarding step 1: You can name the folder anything you want, but "GitHub" is logical. If you ever clone other repositories in the future, you can clone them to this same folder to keep all your cloned repositories together.
+
+Regarding step 2: The download page will detect what operating system you have and download the correct version accordingly.
+
+Regarding step 5: If you get some notice about opening a "null" page, just click **Yes**, **Okay**, **Continue** or whatever the button is to proceed with the action.
+
+ 
