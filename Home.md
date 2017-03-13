@@ -20,8 +20,8 @@ You've read the overview stuff and are ready to dive in?
 
 Facilitation paths based on your GitHub experience.
 
-* [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration)
-* [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration)
+* [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-expert-path-to-collaboration)
+* [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-beginner-path-to-collaboration)
 
 # Everything else you need
 
