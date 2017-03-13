@@ -17,13 +17,13 @@ As a collaborator, you'll be able to work directly on files via the GitHub web U
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
 
-So, while you're waiting for a response to your collaboration request, you can set up your local workstation as needed, which should not take more than 5 minutes. 
+So, while you're waiting for a response to your collaboration request, you can set up your local workstation as needed, which should take less than 5 minutes. 
 
 Do the following: 
 
-1. Create a new folder called "GitHub" on your machine under your user directory:
-  * Mac: _/Users/<username>/GitHub_
-  * Windows: _\Users\<username>\GitHub_
+1. Create a new folder called "GitHub" on your machine under your user directory (where `username` is your actual username):
+  * Mac: `/Users/username/GitHub`
+  * Windows: `\Users\username\GitHub`
 2. [Install the GitHub desktop client](https://desktop.github.com).
 3. Open the client and connect it to GitHub using your GitHub account credentials. Leave the app open.
 4. In your browser, go to the [glossary repository](https://github.com/content-strategy-forum/csf-glossary) main page and click the green **Clone or download** button on the right side of screen.
