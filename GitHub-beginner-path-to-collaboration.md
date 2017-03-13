@@ -13,11 +13,11 @@ Your request will be addressed at first opportunity and a response given back to
 
 # Setup your local clone
 
-As a collaborator, you'll be able to work directly on files via the GitHub web UI. That's fine to fix a typo or revise a sentence, but collaboration through the web UI is not recommended for actual draft development. It's better if you work remotely, without need for a web connection, then sync and commit your changes when you're ready and connected to the internet again. This arrangement of working is depicted in the following diagram.
+As a collaborator, you'll be able to edit files directly via the GitHub web UI. That's fine to fix a typo, correct a link, or other minor adjustment, but it's not recommended for more significant changes like draft development. We recommend you work remotely, without need for a web connection, then sync and commit your changes when connected to the internet again. This arrangement of working is depicted in the following diagram.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
 
-So, while you're waiting for a response to your collaboration request, you can set up your local workstation as needed, which should take less than 5 minutes. 
+The first bit of action in that model is to set up your local workstation as needed, which should take less than 5 minutes. 
 
 Do the following: 
 
@@ -41,9 +41,7 @@ Regarding step 5: If you get some notice about opening a "null" page, just click
 
 # Get to know your client
 
-The GitHub client is probably not like anything you've used before, thus a little disorienting. But it's actually straightforward for what it's designed to do, and we walk you through the parts you need to be aware of. 
-
-See [[GitHub client UI explained]].
+The GitHub client is probably not like anything you've used before, thus a little disorienting. But it's actually straightforward for what it's designed to do, and we walk you through the parts you need to be aware of in [[GitHub client UI explained]].
 
 # Make some productive changes
 
