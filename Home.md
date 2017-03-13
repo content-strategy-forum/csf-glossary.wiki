@@ -11,7 +11,7 @@ Begin by reading up on the big picture:
 
 # First steps
 
-If you're fired up to contribute after reading the overview stuff, then:
+You've read the overview stuff and are ready to dive in?
 
 1. Create a GitHub account (if you don't have one)
 1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues) using:
