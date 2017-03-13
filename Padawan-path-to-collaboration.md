@@ -5,11 +5,11 @@ New to using GitHub? Good! One of several reasons we use GitHub for this project
 You will need a GitHub account and be made a project collaborator to do anything at all, so if you haven't done it yet, do this first:
 
 1. Create a GitHub account.
-1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues) using:
-  * title: "Request to collaborate"
-  * Comment: "@wion ..." then present yourself and interest.
+1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues):
+  * Use "Request to collaborate" as a title.
+  * Start comment with "@wion ..." then continue to present yourself and your collaboration interest.
 
-Your request will be addressed at first opportunity and a response given on the issue you start.
+Your request will be addressed at first opportunity and a response given back to you on the issue you start.
 
 # Setup your local clone
 
@@ -17,7 +17,7 @@ As a collaborator, you'll be able to work directly on files via the GitHub web U
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
 
-So, while you're waiting for a response to your collaboration request, you can set up your local workstation as needed, which should not take more than 5 minutes, probably much less. 
+So, while you're waiting for a response to your collaboration request, you can set up your local workstation as needed, which should not take more than 5 minutes. 
 
 Do the following: 
 
