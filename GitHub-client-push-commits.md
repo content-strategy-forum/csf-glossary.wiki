@@ -13,7 +13,7 @@ Thus your conceptual setup is represented by the following diagram.
 Now proceed as follows to push your changes:
 
 1. Open your GitHub client application.
-1. **Important** — click the **Sync** button in the upper right of the window (it's in the dark region).
+1. (Important!) Click the **Sync** button in the upper right of the window (it's in the dark region).
 1. Click the **n Uncommitted Changes** button to switch into clone files context.
 1. Check the box next to the file(s) you want to push/commit to the master repo. (Unchecked files will be ignored.)
 1. In the **Summary** field at bottom of the file list, add a short note; e.g. "{term} draft file added". (If you're pushing more than one file, the summary needs to be generic enough to reflect that; e.g. "new draft file added".) 
