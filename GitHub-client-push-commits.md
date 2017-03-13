@@ -8,7 +8,7 @@ The assumption at this point is you have:
 
 Thus your conceptual setup is represented by the following diagram.
 
-![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/editors-model.png) 
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png) 
 
 Now proceed as follows to push your changes:
 
