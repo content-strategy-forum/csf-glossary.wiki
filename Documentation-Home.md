@@ -32,24 +32,23 @@ The facilitation paths above will mention these in context of priority, but expl
 ## Platform orientation
 
 * [[GitHub overview]] (our take in context of this project; very basic)
-* [[Edit source files with the web UI]]
-* [[Web UI pull requests]] (for 'Writers' only)
+* [[Options for working with GitHub repositories]] (`git`, web UI, and client app)
+* [[Web UI pull requests]] (ignore, to be changed) 
 
-## Desktop client use
+## GitHub desktop client
 
-* [Install the GitHub Desktop Client](https://desktop.github.com). Take the extra minute to open the client and connect it with GitHub using your new (or existing) account credentials.
 * [[GitHub client UI explained]]
 * [[Clone the master repository]]
-* [[Branch your clone for pull requests]]
-* [[GitHub client push commits]] (for 'Editors' and up)
-* [[Troubleshooting repository conflicts]] (what to do when your cloned repo is not in sync with the master repo).
+* [[GitHub client push commits]]
+* [[Troubleshooting repository conflicts]]
 
 ## Collaboration protocols
 
-* [[Using issues]] (important for tracking status and decision history for each term/definition).
+* [[Global workflow]] (the collaboration journey map)
+* [[Using issues]] (protocols for using issues track decision histories, mark status of terms, etc)
 
 ## Editorial references
 
-* [[Definition template]] (not yet usable)
+* [[Definition template]]
 * [[Markdown scope for glossary]]
-* [[Style guidelines]] (when you're ready to edit a definition draft).
+* [[Style guidelines]] (when you're ready to edit a definition draft)
