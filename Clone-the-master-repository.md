@@ -1,8 +1,6 @@
-You would want to clone the master repository if you are collaborating on the glossary project at the 'Editors' level or higher, as described in [[collaboration levels]]. 
+We assume you've already installed the GitHub desktop client. If not, see [[Setting up]] and do that first.
 
-We also assume you've installed the [GitHub desktop client]() — as we recommend editors do — and bridged it with GitHub using your GitHub login details.  
-
-Now you're going to clone the master repository to your local machine using the client application. This enables editors to work on source files when not connected to the internet.
+You're going to clone the master repository to your local machine using the GitHub client application. This enables you to work on source files when not connected to the internet. It's also good practice for working with GitHub repositories if you're not comfortable with using the command-line, which we do not expect you to do on this project.
 
 Proceed as follows:
 
