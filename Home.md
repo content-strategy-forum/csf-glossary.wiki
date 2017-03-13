@@ -48,5 +48,5 @@ The facilitation paths above will mention these in context of priority, but expl
 ## Editorial references
 
 * [[Definition template]]
-* [[Markdown scope for glossary]]
+* [[Glossary Markdown cheatsheet]]
 * [[Style guidelines]] (when you're ready to edit a definition draft)
