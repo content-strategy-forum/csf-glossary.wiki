@@ -8,7 +8,7 @@ So instead of there being a step-wise workflow between writers, editors, and adm
 
 To that end, we have specific collaboration protocols in place — [[using issues]] and issue [labels](https://github.com/content-strategy-forum/csf-glossary/labels). The protocols help ensure collaboration is systematic and productive.
 
-**Note to advanced GitHub users:** Though you may work via a clone and push your changes, you may also work from a fork and do pull requests, if you so desire. Likewise, there's nothing stopping you from using `git` and the command-line instead of the GitHub desktop client, which is described in this wiki documentation.
+**Note to advanced GitHub users:** Though you may work via the desktop client and a clone to push your changes, as this wiki documentation will describe, you may also work from a fork and do pull requests. Likewise, there's nothing stopping you from using `git` and the command-line instead of the GitHub desktop client.
 
 The following sections describe the different collaboration roles and their respective duties. A collaborator can be both a writer and editor, but can not fulfil  both duties on the same document.
 
