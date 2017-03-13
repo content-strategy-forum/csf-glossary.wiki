@@ -1,5 +1,3 @@
-Documentation is presented below in the order to best inform you about the project and get you started as a collaborator.
-
 # Project overview
 
 Begin by reading up on the big picture:
