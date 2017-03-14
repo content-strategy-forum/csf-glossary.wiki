@@ -1,25 +1,23 @@
-We assume you've already installed the GitHub desktop client. If not, see [[Setting up]] and do that first.
+Unless you're an experienced GitHub user and familiar with the command-line, we recommend using the GitHub desktop client for making changes to the master glossary repository.
 
-You're going to clone the master repository to your local machine using the GitHub client application. This enables you to work on source files when not connected to the internet. It's also good practice for working with GitHub repositories if you're not comfortable with using the command-line, which we do not expect you to do on this project.
+This arrangement of working is depicted in the following diagram.
 
-Proceed as follows:
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
 
-1. On your computer, create a new folder called 'GitHub'. We recommend creating it under your user directory:
-  * On Mac: _/Users/{username}/GitHub_
-  * On Windows: _?_ 
-1. Jump to a web browser and go to the [glossary repo main page](https://github.com/content-strategy-forum/csf-glossary). Look for the green **Clone or download** button on the right side. Click it! 
-1. A pop-up will appear with two button options at bottom. Click the one that reads, **Open in Desktop**. If you get some notice about opening a "null" page, just click 'yes' or 'okay' or whatever is needed to proceed with the action. 
-1. Your GitHub client will jump to front and show you a file manager window for saving your repo clone. Navigate to the 'GitHub' folder you created in step 3. (If you skipped step 3, like a naughty, you can use the file manager window to create the folder now. Just make sure you get in context of the 'GitHub' folder.)
-1. Click the **Clone** button.
+The first bit of action in that model is to get set up locally and clone the master repository. This should all take less than 5 minutes. 
 
-Notes:
+Do the following: 
 
-Regarding step 1: The local _GitHub_ folder will be the parent folder into which the master glossary files will be cloned. You can use your _GitHub_ directory to clone other repositories in the future for different projects. This keeps them all  in one convenient parent folder.
+1. Create a new folder called "GitHub" on your machine under your user directory (where `username` is your actual username):
+  * Mac: `/Users/username/GitHub`
+  * Windows: `\Users\username\GitHub`
+2. [Install the GitHub desktop client](https://desktop.github.com).
+3. Open the client and connect it to GitHub using your GitHub account credentials. Leave the app open.
+4. In your browser, go to the [glossary repository](https://github.com/content-strategy-forum/csf-glossary) main page and click the green **Clone or download** button on the right side of screen.
+5. In the resulting pop-up, click the **Open in Desktop** button. 
+6. When the client application comes forward and prompts you, navigate to the _GitHub_ folder you created in step 1. That's where you want to clone the master.
+7. Click the **Clone** button.
 
-After a few seconds or less, the cloned repo will add to your GitHub client. You'll see the repo name — csf-glossary — appear in the left column, which is called the **Repositories list**. 
+Regarding step 1: You can name the folder anything you want, but "GitHub" is logical. If you ever clone other repositories in the future, you can clone them to this same folder to keep all your cloned repositories together.
 
-Congrats! You just cloned the glossary repo to your local machine. Easy eh? At this very moment, your local repo is exactly the same as the master, and there's a kind of symbolic connection between the two that is made possible by the GitHub client you installed and used. 
-
-As explained earlier, your clone doesn't automatically sync with the master whenever changes are made -- whether at the master end or your local end. You'll have to manually do the syncing when you're ready to do it. In the meantime you don't have to worry about it. You could even make some local changes and go on vacation without committing them. 
-
-But, when you're ready to commit your changes, you _must_ sync the master repo to your local repo first, because other collaborators were probably busy while you were sipping piña coladas. If you don't do that sync down before pushing up, you could run into versioning 'conflicts'. Don't be scared by that. We all sometimes forget the sync downward and get a conflict. We'll cover handling conflicts in the last section.
+Regarding step 5: If you get some notice about opening a "null" page, just click **Yes**, **Okay**, **Continue** or whatever the button is to proceed with the action.
