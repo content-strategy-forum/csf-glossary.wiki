@@ -1,4 +1,4 @@
-New to using GitHub? Good! One of several reasons we use GitHub for this project is to give you a chance to learn the ropes and wear the robes. Presumably you've read the project overview information, like [[audience and scope]], [[project phases]], [[project collaboration]], and [[glossary structure]]. Now we're going to get you fast-tracked to _doing_ something.
+New to using GitHub? Good! One of several reasons we use GitHub for this project is to give you a chance to learn the ropes and wear the robes. Presumably you've read the project overview information, like [[audience and scope]], [[project phases]], and [[project collaboration]]. Now we're going to get you fast-tracked to _doing_ something.
 
 # Account 
 
