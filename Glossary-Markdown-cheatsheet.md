@@ -18,7 +18,7 @@ To add a figure, use the same link pattern, but precede it with an exclamation m
 
 # All Markdown supported in GitHub
 
-In case you're curious, here is the [full scope of Markdown supported in the GitHub platform](https://guides.github.com/features/mastering-markdown/). This does not mean we will use all this in a definition, it's just to expand your horizons. Note you can use Markdown when writing issues too, and there are some helpful tips provide here with that in mind.
+We will not use all of this, but in case you want to expand your horizons, here is the [full scope of Markdown supported in the GitHub platform](https://guides.github.com/features/mastering-markdown/), including in the comments area of Issues (for which there are some useful tips listed), and in this wiki (untested).
 
 # Experiments (just ignore)
 
