@@ -29,8 +29,6 @@ The facilitation paths above will mention these in context of priority, but expl
 ## Platform orientation
 
 * [[GitHub overview]] (in context of this project; basic)
-* [[Options for working with GitHub repositories]] (`git`, web UI, and client app)
-* [[Web UI pull requests]] (ignore, to be changed) 
 
 ## GitHub desktop client
 
