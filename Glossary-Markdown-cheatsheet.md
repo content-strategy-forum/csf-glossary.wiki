@@ -1,4 +1,6 @@
-The [[production definition template]] provides a skeleton of how to structure a given definition article, and includes some of the Markdown syntax where it's consistent. This includes headers, for example. But you may need to add a few basic things yourself in the course of drafting paragraphs. This will probably not be more than the following fundamentals.
+The [[production definition template]] provides a skeleton of how to structure a given definition article, and includes some of the Markdown syntax where it's consistent. This includes headers, for example, and anywhere Markdown fails and HTML has to step in. 
+
+But you may need to add a few basic things yourself in the course of drafting paragraphs. This will probably not be more than the following fundamentals.
 
 # Fundamental Markdown used
 
