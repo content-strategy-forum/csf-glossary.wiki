@@ -1,8 +1,12 @@
+We assume here that you've already created a GitHub account and made a request to collaborate on the glossary, as explained in [[GitHub beginner path to collaboration]]. 
+
 Unless you're an experienced GitHub user and familiar with the command-line, we recommend using the GitHub desktop client for making changes to the master glossary repository. This arrangement of working is depicted in the following diagram.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
 
-The first bit of action in that model is to get set up locally and clone the master repository. This should all take less than 5 minutes. Do the following: 
+This doc is concerned with step 1 in that diagram, which is to get set up locally and clone the master repository. This should take less than 5 minutes. 
+
+Do the following: 
 
 1. On your computer, create a new folder called "GitHub" under your user directory, where `username` is your actual user name:
   * Mac: `/Users/username/GitHub`
