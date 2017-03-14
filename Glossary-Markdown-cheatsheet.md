@@ -20,21 +20,20 @@ In case you're curious, here is the [full scope of Markdown supported in the Git
 
 # Experiments (just ignore)
 
-### Footnotes test 1:
+### Footnotes test 1: No superscripts
 
 Here's a sentence with a reference number.[1]
 
 [1]: And here's the footnote for the reference. 
 
-### Footnotes test 2:
+### Footnotes test 2: Superscripts but no links
 
-Here's a sentence with a reference number.<sup>1</sup>
+Here's a sentence with a reference number.<sup>1</sup> (`<sup>1.</sup>`)
 
-<sup>1.</sup> And here's the footnote for the reference.
+<sup>1.</sup> And here's the footnote for the reference. (`<sup>1.</sup>`)
 
-### Footnotes test 3:
+### Footnotes test 3: Super scripts and links
 
-Here's a sentence with a reference number.<a href="#note1" id="note1ref"><sup>1</sup></a>
+Here's a sentence with a reference number.<a href="#note1" id="note1ref"><sup>1</sup></a> (`<a href="#note1" id="note1ref"><sup>1</sup></a>`)
 
-<a id="note1" href="#note1ref"><sup>1</sup></a>And here's the footnote for the reference.
-
+<a id="note1" href="#note1ref"><sup>1.</sup></a> And here's the footnote for the reference. (`<a id="note1" href="#note1ref"><sup>1</sup></a>`)
