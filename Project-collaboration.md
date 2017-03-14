@@ -2,19 +2,22 @@ Collaboration on the glossary is a function of access rights to the repository, 
 
 This means, contrary to logic, that people with little GitHub experience will nevertheless have full access rights to the master repository files. And instead of there being a step-wise workflow between writers, editors, and publishers (admins) regulated by technology, collaboration between everyone must be self-governed and diplomatic. To that end, we rely heavily on [[using issues]] and issue [labels](https://github.com/content-strategy-forum/csf-glossary/labels) to ensure collaboration is systematic and productive.
 
-The remaining sections describe the recognized positions of collaboration: **administrators**, **outside collaborators** (writers and editors), and **commenters**.
+The remaining sections describe the recognized positions of collaboration: **owner**, **managers**, **outside collaborators** (writers and editors), and **commenters**.
 
-# Administrators (repository "owners")
+# Owner
 
-[Administrators](https://github.com/orgs/content-strategy-forum/people) are members of the "organization" (a GitHub term) that owns the glossary repository. People at this level represent CSF, which deals with a lot more than just the glossary project.
+The owner is the creator of the [CSF organization](https://github.com/content-strategy-forum) ("organization" being a GitHub term) and the sole _owner_ among [organization members](https://github.com/orgs/content-strategy-forum/people). The owner serves as the acting editor-in-chief of the glossary and makes decisions about final production, technical development, partner relations and so forth. The owner also deals with high-level dispute resolution issues, should that ever be a problem.
 
-Administrator duties include:
+# Managers
 
-* Admin the glossary repository (merge pull requests, resolve conflicts, make technical decisions, manage collaborator access rights, etc.).
+[Managers](https://github.com/orgs/content-strategy-forum/people) are the other members of the "organization" besides the owner. Combined, they represent [CSF](https://csf.community), which deals with a lot more than just the glossary project.
+
+Manager responsibilities for the glossary project are:
+
 * Write/edit wiki documentation.
 * Design/build the production platform. (See Phase III in [[project phases]].)
 * Make decisions about any glossary partnering relationships.
-* Serve as peacekeepers among other collaborators should there ever be a need.
+* Help editors moderate/facilitate issues through collaboration.
 
 Administrators will be credited on the index page of the production glossary.
 
