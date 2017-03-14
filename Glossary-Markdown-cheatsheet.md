@@ -4,14 +4,22 @@ But you may need to add a few basic things yourself in the course of drafting pa
 
 # Fundamental Markdown used
 
+### Italic text
+
 To make text _italic_, surround it with underscores...<br>
 `_like this_`
+
+### Bold text
 
 To make text **bold**, surround it with double asterisks...<br>
 `**like this**`
 
+### Links
+
 To create a [link](/), put the link text in straight brackets, followed by the URL in parenthesis, all together...<br>
 `[link text](https://domain.tld)`
+
+### Figures
 
 To add a figure, use the same link pattern, but precede it with an exclamation mark, and treat the link text as a figure's alternative text instead (what readers will see if the image path was broken)...<br>
 `![Alt text](https://domain.tld/path/to/image.png)`
