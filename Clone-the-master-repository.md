@@ -12,12 +12,12 @@ Do the following:
   * Mac: `/Users/username/GitHub`
   * Windows: `\Users\username\GitHub`
 2. Then download and install the [GitHub Desktop Client](https://desktop.github.com).
-3. Open the client and connect it to when prompted using your GitHub login account credentials. Leave the app open.
-4. Jump to a web browser, go to the [glossary repository](https://github.com/content-strategy-forum/csf-glossary) main page, and click the green **Clone or download** button on the right side of screen.
+3. Open the client and connect to it using your GitHub login credentials when prompted. Leave the app open.
+4. Using web browser, go to the [glossary repository](https://github.com/content-strategy-forum/csf-glossary) main page and click the green **Clone or download** button on the right side of screen.
 5. In the resulting pop-up, click the **Open in Desktop** button. 
 6. When the client application comes forward and prompts you, navigate to the _GitHub_ folder you created in step 1. That's where you want to clone the master.
 7. Click the **Clone** button.
 
-Regarding step 1: You can name the folder anything you want, but "GitHub" is logical. "GitHub-clones" too. Whatever. If you ever work with other repositories in the future, you can clone them to the same folder to keep all your cloned repositories together.
+Regarding step 1: You can name the folder anything you want, but "GitHub" is logical. You can even rename the folder anytime after cloning a repository, the client will keep the path straight and it won't interfere with the sync to master source. If you ever work with other repositories in the future, you can clone them to the same folder to keep all your cloned repositories together.
 
 Regarding step 5: If after clicking the **Open in Desktop** button you get some notice about opening a "null" page, just click **Yes**, **Okay**, **Continue** or whatever is required to proceed with the action. It won't hurt anything.
