@@ -52,5 +52,3 @@ You'll use the text editor to add, remove, or edit files and/or change file name
 Last but not least, you need to commit (push) your changes to the master repository so everyone else can see and benefit from what you've contributed. Do this using the client application. See [[GitHub client push commits]] for explanation.
 
 Let us congratulate you in advance... Once you make your first commit, you're an official GitHub **Octocat**!
-
-From hereon region "2" in the diagram above is the routine as we work through the [[project phases]] — make changes, sync master down, push your changes up.  
