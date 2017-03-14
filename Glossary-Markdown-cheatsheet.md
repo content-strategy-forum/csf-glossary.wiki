@@ -1,0 +1,40 @@
+The [[production definition template]] provides a skeleton of how to structure a given definition article, and includes some of the Markdown syntax where it's consistent. This includes headers, for example. But you may need to add a few basic things yourself in the course of drafting paragraphs. This will probably not be more than the following fundamentals.
+
+# Fundamental Markdown used
+
+To make text _italic_, surround it with underscores...<br>
+`_like this_`
+
+To make text **bold**, surround it with double asterisks...<br>
+`**like this**`
+
+To create a [link](/), put the link text in straight brackets, followed by the URL in parenthesis, all together...<br>
+`[link text](https://domain.tld)`
+
+To add a figure, use the same link pattern, but precede it with an exclamation mark, and treat the link text as a figure's alternative text instead (what readers will see if the image path was broken)...<br>
+`![Alt text](https://domain.tld/path/to/image.png)`
+
+# All Markdown supported in GitHub
+
+In case you're curious, here is the [full scope of Markdown supported in the GitHub platform](https://guides.github.com/features/mastering-markdown/). This does not mean we will use all this in a definition, it's just to expand your horizons. Note you can use Markdown when writing issues too, and there are some helpful tips provide here with that in mind.
+
+# Experiments (just ignore)
+
+### Footnotes test 1:
+
+Here's a sentence with a reference number.[1]
+
+[1]: And here's the footnote for the reference. 
+
+### Footnotes test 2:
+
+Here's a sentence with a reference number.<sup>1</sup>
+
+<sup>1.</sup> And here's the footnote for the reference.
+
+### Footnotes test 3:
+
+Here's a sentence with a reference number.<a href="#note1" id="note1ref"><sup>1</sup></a>
+
+<a id="note1" href="#note1ref"><sup>1</sup></a>And here's the footnote for the reference.
+
