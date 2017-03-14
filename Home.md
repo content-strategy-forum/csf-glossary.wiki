@@ -3,8 +3,8 @@
 Begin by reading up on the big picture:
 
 * [[Audience and scope]]
-* [[Project phases]]
-* [[Collaboration]] (how we work together)
+* [[Project phases]] (from now to post-production)
+* [[Project collaboration]] (how we work together)
 * [[Glossary structure]]
 
 # First steps
