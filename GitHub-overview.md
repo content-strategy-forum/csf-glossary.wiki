@@ -16,7 +16,9 @@ A GitHub repository is basically a directory in the cloud where a given project 
 
 If you're a command-line jockey and know `git`, go for it. But we don't prescribe that approach for beginners. We describe working with the glossary using the [GitHub desktop client application](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained). You can also use the web UI, but it's better suited to small changes like typos, fixing links, and whatnot that are in the editor's realm of fixing anyway. The web UI is not ideal when you're making a lot of copy changes and/or you're working offline. That's where the desktop client in combination with a plain text editor is better.
 
-A key difference between GitHub and Google Drive, for example, is that Drive syncs changes between the two directories automatically (and regularly) whenever you're connected to the internet. With GitHub, the syncing process isn't made until you're ready to make it happen — a manual process — which is first down from the master to local, then up from local to master. Here's a mode of the idea, which you'll see again in context of other wiki pages...
+A key difference between GitHub and Google Drive, for example, is that Drive syncs changes between the two directories automatically (and regularly) whenever you're connected to the internet. With GitHub, the syncing process isn't made until you're ready to make it happen — a manual process — which is first down from the master to local, then up from local to master. 
+
+Here's a mode of the idea, which you'll see again in context of other wiki pages...
 
 ![Collaboration model by cloning the master repository](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/push-rights-diagram.png)
 
