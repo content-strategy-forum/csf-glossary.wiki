@@ -25,7 +25,9 @@ Managers will be credited on the index page of the production glossary in standa
 
 "[Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators)" (another GitHub term) are people who work in content-as-service fields (typically) and contribute to writing and editing glossary definitions. 
 
-These people have 'write' access to the master repository, meaning they _clone_ the repository to their local machines, make changes there, then _push_ (commit) changes back to the master repository without interference. The setup and repository workflow for writers and editors is depicted in the following diagram.
+These people have 'write' access to the master repository, meaning they _clone_ the repository to their local machines, make changes there, then _push_ (commit) changes back to the master repository without interference.
+
+Setup and repository workflow for writers and editors is depicted in the following diagram.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
 
