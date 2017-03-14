@@ -4,7 +4,7 @@ New to using GitHub? Good! One of several reasons we use GitHub for this project
 
 You will need a GitHub account and be made a project collaborator to do anything at all, so if you haven't done it yet, do this first:
 
-1. Create a GitHub account.
+1. [Create a free GitHub account](https://github.com/join).
 1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues):
   * Use "Request to collaborate" as a title.
   * Start comment with "@wion ..." then continue to present yourself and your collaboration interest.
