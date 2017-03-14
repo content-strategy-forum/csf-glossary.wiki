@@ -28,7 +28,7 @@ Here's a sentence with a reference number.[1]
 
 ### Footnotes test 2: Superscripts but no links
 
-Here's a sentence with a reference number.<sup>1</sup> (`<sup>1.</sup>`)
+Here's a sentence with a reference number.<sup>1</sup> (`<sup>1</sup>`)
 
 <sup>1.</sup> And here's the footnote for the reference. (`<sup>1.</sup>`)
 
