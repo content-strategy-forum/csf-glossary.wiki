@@ -14,10 +14,12 @@ Target users of this glossary are:
 
 ## Glossary collaborators
 
-We assume [glossary collaborators](https://github.com/content-strategy-forum/csf-glossary/wiki/Collaboration-levels) work in content-realted situations across UX fields, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return.
+We assume [[project collaborators]] work in content-realted situations across UX fields, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return. See [[GitHub beginner path to collaboration]] for a facilitated path to getting started.
+
+Experienced GitHub users are welcome too, of course, and feel free to use `git` on the command-line, if you prefer.
 
 # Scope
 
 The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
 
-Collaborators should work out any further questions regarding scope as part of glossary development. This should be done following [collaboration protocols](https://github.com/content-strategy-forum/csf-glossary/wiki#collaboration-protocols).
+Collaborators should work out any further questions regarding scope as part of glossary development and [[using issues]].
