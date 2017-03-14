@@ -16,7 +16,7 @@ To make text **bold**, surround it with double asterisks...<br>
 
 ### Links
 
-To create a [link](/), put the link text in straight brackets, followed by the URL in parenthesis, all together...<br>
+To create a [link](/), put the link text in straight brackets, followed by the URL in parentheses, all together...<br>
 `[link text](https://domain.tld)`
 
 ### Figures
