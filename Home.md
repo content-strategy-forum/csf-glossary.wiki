@@ -5,7 +5,6 @@ Begin by reading up on the big picture:
 * [[Audience and scope]]
 * [[Project phases]] (from now to post-production)
 * [[Project collaboration]] (how we work together)
-* [[Glossary structure]]
 
 # First steps
 
@@ -50,3 +49,7 @@ The facilitation paths above will mention these in context of priority, but expl
 * [[Definition template]]
 * [[Glossary Markdown cheatsheet]]
 * [[Style guidelines]] (when you're ready to edit a definition draft)
+
+## Design / Development
+
+* [[Production glossary structure]]
