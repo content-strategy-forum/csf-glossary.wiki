@@ -31,7 +31,9 @@ These people have 'write' access to the master repository, meaning they _clone_ 
 
 **Note:** Due to how GitHub is designed, not everyone in the [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators) list may be associated to the glossary repository, thus would not be glossary collaborators. You have to check which repository a given person is associated with by clicking their name and seeing what repository matches up.
 
-People in the list who _are_ associated with the glossary repository can wear both writer and editor hats in glossary collaboration, but can not serve both roles on the same draft files. In other words, if you write a definition, someone else must serve as an editor before the definition goes to production. Further, editors have more final-decision power than writers as far as draft development goes. Collaboration scenarios are detailed in [[Using issues]].
+Collaborators who _are_ associated with the 'csf-glossary' repository can contribute as both writers and editors, respective to responsibilities, **but can not serve both roles on the same draft files**. In other words, if you write a definition, someone else must review it with the editor hat on. 
+
+Editors have more final-decision power than writers as far as draft development goes. Collaboration scenarios are detailed in [[Using issues]].
 
 ## Editor role and responsibilities
 
