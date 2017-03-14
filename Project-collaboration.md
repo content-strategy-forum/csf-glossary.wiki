@@ -19,7 +19,7 @@ Manager responsibilities for the glossary project are:
 * Make decisions about any glossary partnering relationships.
 * Help editors moderate/facilitate issues through collaboration.
 
-Administrators will be credited on the index page of the production glossary.
+Managers will be credited on the index page of the production glossary in standard order.
 
 # Outside collaborators
 
@@ -41,7 +41,7 @@ The scope of editor responsibilities are:
 * Fix typos, broken links, and Markdown formatting in draft articles without need for commenting about it in the term's respective Issue history.
 * Make near-final to final draft changes based on existing [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) raised from everyone else.
 
-Editors will be credited on the index page of the production glossary.
+Editors will be credited on the index page of the production glossary in standard order.
 
 ## Writer role and responsibilities
 
@@ -52,7 +52,7 @@ The scope of writer responsibilities are:
 * Edit existing drafts that are not in a 'claimed' status.
 * Initially add any figure for a definition, where warranted.
 
-In addition to having their names included on the production glossary index (homepage), writers will also have their names added to the individual definition pages they contribute copy to.
+Writers will be credited on the index page of the glossary in standard order, but will also have their names added to the individual definition pages they contribute copy to as co-authors.
 
 # Commenters
 
