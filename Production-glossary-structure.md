@@ -2,7 +2,17 @@ Keep this top-to-bottom structure in mind as we work to production development l
 
 # Production glossary site
 
-The production glossary will function as a standalone web product at `glossary.csf.community`. The site will be built as an HTML5 document type, semantically structured with RDFa against [schema.org](https://schema.org), have sufficient metadata for search ranking, and so forth.  
+The production glossary will function as a standalone web product at `glossary.csf.community`. The site will be built as an HTML5 document type, semantically structured with RDFa against [schema.org](https://schema.org), have sufficient metadata for search ranking, and so forth. The production site will be powered by the master repository itself as a flat-file website using GitHub Pages and Jekyll. The concept is shown in the following diagram.
+
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/fig-production-model.png)
+
+As the diagram shows:
+
+1. Collaborators work with master files via local clones of the repository.
+2. The master evolves from the collaboration and serves as a kind of flat-file database that live-feeds the website.
+3. The glossary is rendered as a fully interactive website at `https:glossary.csf.community`.
+
+The website must be setup using [GitHub Pages](https://pages.github.com/), [Jekyll](http://jekyllrb.com/), and a [subdomain name](https://help.github.com/articles/setting-up-a-custom-subdomain/) with [https setup](https://www.jonathan-petitcolas.com/2017/01/13/using-https-with-custom-domain-name-on-github-pages.html). 
 
 # Glossary index
 
