@@ -15,8 +15,9 @@ The owner is the creator of the [CSF organization](https://github.com/content-st
 Manager responsibilities for the glossary project are:
 
 * Write/edit wiki documentation.
-* Design/build the production platform. (See Phase III in [[project phases]].)
-* Make decisions about any glossary partnering relationships.
+* Design/build the production platform. See also:
+  * [[Project phases]] (Phase III)
+  * [[Production glossary structure]]
 * Help editors moderate/facilitate issues through collaboration.
 
 Managers will be credited on the index page of the production glossary in standard order.
