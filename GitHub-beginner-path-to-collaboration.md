@@ -18,7 +18,7 @@ You must also have **outside collaborator** rights (see [[project collaboration]
 
 The '@wion' part will ensure the repository owner is notified of your request, which will be addressed at first opportunity and a response made back to you on the issue you start.
 
-# 3) Install the GitHub Desktop Client application
+# 3) Install the GitHub Desktop Client
 
 As a collaborator, you'll be able to edit files directly via the GitHub web UI. That's fine to fix a typo, correct a link, or other minor adjustment, but it's not recommended for more significant changes like writing draft copy (writers) or editing markup, metadata and so on (e.g. technical editors) — the kinds of things you must do to get credit for your contributions. 
 
@@ -27,8 +27,8 @@ So, as part of the learning process, we encourage you to install the GitHub Desk
 To get set up with the client and be ready to clone the master repository, do the following:
 
 1. On your computer, create a new folder called "GitHub" under your user directory, where `username` is your actual user name:
-  * If on Mac, using Finder, this would be at: `/Users/username/GitHub`
-  * On Windows it should be at a similar location: `\Users\username\GitHub`
+    * If on Mac, using Finder, this would be at: `/Users/username/GitHub`
+    * On Windows it should be at a similar location: `\Users\username\GitHub`
 1. Then download and install the [GitHub Desktop Client](https://desktop.github.com).
 1. Open the client and connect to it using your GitHub login credentials when prompted.
 
@@ -90,7 +90,7 @@ If an issue hasn't been touched in a while, thus sank down out of site, it can b
 Besides issues in relation to glossary terms and their definitions, these kinds of issues might be created too:
 
 * **Requests to collaborate** on the glossary project.
-* **Design and/or development related issues, mainly targeted to managers, but not exclusively. 
+* **Design and/or development** related issues, mainly targeted to managers, but not exclusively. 
 
 We prefer you avoid using issues for any other reason beyond discussion terms and the items above. General discussion  is ideally made in the glossary category of the [discussion boards](https:discussion.csf.glossary). 
 
