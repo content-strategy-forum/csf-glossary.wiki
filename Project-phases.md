@@ -18,15 +18,13 @@ Anyone can do this now, no matter your comfort zone with GitHub:
 
 # III) Production site development
 
-The production glossary will be built as a flat-file, [Jekyll](http://jekyllrb.com) website on GitHub. This work will be done by CSF crew, and anyone else with sufficient GitHub and front-end dev/design skills. It will take place around the phase II collaboration of glossary writers and editors. But the site won't launch until a majority of the glossary's terms/definitions are production ready.
+As outside collaborators (writers and editors) continue to develop glossary definitions in phase II, project managers will begin adding the production resources to the master repository. This effectively turns the master repository into a kind of flat-file database that powers a live glossary website, as depicted in the following figure.
 
-Some development steps for this include:
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/fig-production-model.png) 
 
-1. Ensuring a sufficient number of definition drafts are advanced to production level. (Various little steps involved here with regard template construction first.)
-1. Setting up the repository as a [GitHub Page](https://pages.github.com).
-1. Making the site [`https` compatible with a custom domain](https://www.jonathan-petitcolas.com/2017/01/13/using-https-with-custom-domain-name-on-github-pages.html) (i.e. `https://glossary.csf.community`).
+Anyone with [Jekyll](http://jekyllrb.com) website design/development experience is welcome to help with this phase, if it doesn't get done sooner. 
 
-The result is a website that will update automatically from the collaborative draft files in the repository. This offers many advantages over an otherwise awkward workflow step of manually porting repository files to an offsite location, making the inevitable technical edits needed in such cases, etc. We avoid all that.
+See [[Production glossary structure]] for more specifics about production development and design.
 
 # IV) Evolution
 
