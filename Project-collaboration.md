@@ -29,7 +29,7 @@ These people have 'write' access to the master repository, meaning they _clone_ 
 
 Setup and repository workflow for writers and editors is depicted in the following diagram.
 
-![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png)
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/fig-clone-model.png)
 
 **Note:** Due to how GitHub is designed, not everyone in the [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators) list may be associated to the glossary repository, thus would not be glossary collaborators. You have to check which repository a given person is associated with by clicking their name and seeing what repository matches up.
 
