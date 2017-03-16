@@ -35,13 +35,13 @@ Explorers will explore.
 * [[GitHub client push commits]]
 * [[Troubleshooting repository conflicts]]
 
-## Editorial references
+# Editorial references
 
 * [[Style guidelines]]
 * [[Glossary Markdown cheatsheet]]
 * [[Production definition template]]
 
-## Design / Development
+# Design / Development
 
 * [[Production glossary structure]]
 * [[Production definition template]]
