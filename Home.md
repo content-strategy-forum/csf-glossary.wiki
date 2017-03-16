@@ -11,7 +11,8 @@ Get the big picture perspective:
 You can't do anything until you do this first:
 
 1. Create a [free GitHub account](https://github.com/join), if you don't have one.
-1. [[Request to collaborate]]. 
+1. [[Request to collaborate]].
+1. [[Install the GitHub desktop client]]
 
 #  Get up to speed with contributions
 
