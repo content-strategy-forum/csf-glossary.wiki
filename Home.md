@@ -22,11 +22,11 @@ You can't do anything until you do this first, in order:
 Tools are one thing. Collaboration workflow and protocols are another.
 
 * [[Communication channels]]
+* [[Routine contributions]]
 * [[Using issues]]
 
-To ax...
+Temporary...
 
-* [I'm a GitHub jedi](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-expert-path-to-collaboration)
 * [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-beginner-path-to-collaboration)
 
 # Everything else you need
