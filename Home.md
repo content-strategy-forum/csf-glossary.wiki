@@ -8,7 +8,7 @@ Get the big picture perspective:
 
 # Get involved and set up
 
-You can't do anything until you do this first:
+You can't do anything until you do this first, in order:
 
 1. Create a [free GitHub account](https://github.com/join), if you don't have one.
 1. [[Request to collaborate]].
