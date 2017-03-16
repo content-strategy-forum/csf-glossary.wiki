@@ -1,19 +1,17 @@
 # Project overview
 
-Begin by reading up on the big picture:
+Get the big picture perspective:
 
 * [[Audience and scope]]
 * [[Project phases]] (from now to post-production)
 * [[Project collaboration]] (how we work together)
 
-# First steps
+# Get involved and set up
 
-You've read the overview stuff and are ready to dive in?
+You can't do anything until you do this first:
 
-1. Create a GitHub account (if you don't have one)
-1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues) using:
-  * title: "Request to collaborate"
-  * Comment: "@wion ..." then present yourself and interest. 
+1. Create a [free GitHub account](https://github.com/join), if you don't have one.
+1. [[Request to collaborate]]. 
 
 #  Get up to speed with contributions
 
