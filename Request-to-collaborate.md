@@ -13,6 +13,6 @@ After creating your GitHub account, do this:
 
 The '@wion' part in the comment will ensure the repository owner is notified of your request. You're request will be addressed at first opportunity and a response made back to you on the issue you start.
 
-When your rights are granted, you'll be added to the list of [Outside Collaborators]() with associated rights of access to the "csf-glossary" repository.
+When your rights are granted, you'll be added to the list of [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators) with associated rights of access to the "csf-glossary" repository.
 
 Now you need to [[Install the GitHub desktop client]].
