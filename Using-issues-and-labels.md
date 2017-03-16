@@ -42,7 +42,7 @@ When comments are made to an issue, it bumps the issue back to the top of the is
 
 [Labels](https://github.com/content-strategy-forum/csf-glossary/labels) are colored flags that can be customized for use on issues. They help communicate the status of terms and definitions at any given time, as well make it easy to see what those statuses are when looking at issues in list form. 
 
-We currently have 16 custom labels. Labels are named in order to group them alphabetically by relatedness (mainly "term" and "definition" labels), which makes it easier to find them when working with issues. Some labels can be used alone, while other require being used in combination with other labels to more clearly indicate what the situation is, or what action is needed.
+Labels are named in order to group them alphabetically by relatedness (mainly "term" and "definition" labels), which makes it easier to find them when working with issues. Some labels can be used alone, while other require being used in combination with other labels to more clearly indicate what the situation is, or what action is needed.
 
 ### Term labels 
 
