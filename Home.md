@@ -17,44 +17,31 @@ You can't do anything until you do this first, in order:
 1. [[Clone the master repository]]
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
-#  Collaboration and workflow
+#  Workflow and protocols
 
-Tools are one thing. Collaboration workflow and protocols are another.
+The policy of truth.
 
 * [[Communication channels]]
 * [[Routine contributions]]
-* [[Using issues]]
+* [[Using issues and labels]]
 
-Temporary...
+# The world of GitHub
 
-* [I'm a GitHub padawan](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-beginner-path-to-collaboration)
-
-# Everything else you need
-
-The facilitation paths above will mention these in context of priority, but explorers will explore.
-
-## Platform orientation
+Explorers will explore.
 
 * [[GitHub overview]] (in context of this project; basic)
-
-## GitHub desktop client
-
 * [[GitHub client UI explained]]
 * [[Clone the master repository]]
 * [[GitHub client push commits]]
 * [[Troubleshooting repository conflicts]]
 
-## Collaboration protocols
-
-* [[Global workflow]] (the collaboration journey map)
-* [[Using issues]] (protocols for using issues track decision histories, mark status of terms, etc)
-
 ## Editorial references
 
-* [[Production definition template]]
+* [[Style guidelines]]
 * [[Glossary Markdown cheatsheet]]
-* [[Style guidelines]] (when you're ready to edit a definition draft)
+* [[Production definition template]]
 
 ## Design / Development
 
 * [[Production glossary structure]]
+* [[Production definition template]]
