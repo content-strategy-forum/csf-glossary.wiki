@@ -1,6 +1,4 @@
-This is where you come in as a collaborating writer/editor, working on terms and definitions — business as usual. By this point you're familiar with the project objectives and protocols, have your local clone set up and synced, and now you're ready to make a contribution as a collaborator. 
-
-Now let's put it all together by walking through some scenarios you will likely operate by. Making your first commit is like sailing over the equator for the first time... We give you a friendly hazing, pierce your ear, or something, and endearingly call you **Octocat**!
+This is it, Octocat! This is your business-as-usual routine as a collaborator. By this point you're familiar with the project objectives and protocols, have your local clone set up and synced, and you're ready to make a contribution as a collaborator. Let's put it all together by walking through some likely scenarios.
 
 On this page:
 
