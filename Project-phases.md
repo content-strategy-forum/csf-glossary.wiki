@@ -2,7 +2,7 @@ We'll remain a little flexible on this, but following are the high-level stages 
 
 # I) Migration from Google Drive
 
-To get settled into GitHub, we need to get all prior work in Google Drive migrated over, including decision history of respective terms. For purposes of this stage, and because [[using issues]] will be central to our collaborative communication, we'll start with all terms considered so far. See instructions for:
+To get settled into GitHub, we need to get all prior work in Google Drive migrated over, including decision history of respective terms. For purposes of this stage, and because [[using issues and labels]] will be central to our collaborative communication, we'll start with all terms considered so far. See instructions for:
 
 * [[Migrating glossary terms]]
 * [[Migrating initial drafts]]
@@ -32,4 +32,4 @@ Basically this is phase II in "continuous" mode.
 
 The glossary is _rolling_, meaning it's always growing, reducing, refining... The repository is the collaborative epicenter where all evolutionary changes are made. And when phase III is complete, such changes are automatically reflected in the production site.
 
-[[Using issues]] will be central to the ongoing collaboration process.
+[[Using issues and labels]] will be central to the ongoing collaboration process.
