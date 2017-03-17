@@ -17,31 +17,36 @@ You can't do anything until you do this first, in order:
 1. [[Clone the master repository]]
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
-#  Workflow and protocols
+#  Now, collaborate
 
-The policy of truth.
+These will have you doing something productive:
+
+* [[Routine contributions]] (workflow scenarios)
+* [[Using issues and labels]] (how and when to use _labels_)
+
+This is a gentle reminder:
 
 * [[Communication channels]]
-* [[Routine contributions]]
-* [[Using issues and labels]]
 
-# The world of GitHub
+# Collaborators' world
 
-Explorers will explore.
-
-* [[GitHub overview]] (in context of this project; basic)
-* [[GitHub client UI explained]]
-* [[Clone the master repository]]
-* [[GitHub client push commits]]
-* [[Troubleshooting repository conflicts]]
-
-# Editorial references
+For the words people:
 
 * [[Style guidelines]]
 * [[Glossary Markdown cheatsheet]]
 * [[Production definition template]]
 
-# Design / Development
+For the code and colors people:
 
 * [[Production glossary structure]]
 * [[Production definition template]]
+
+# GitHub's world
+
+Explorers will explore.
+
+* [[GitHub overview]] (basic, in context of this project)
+* [[GitHub client UI explained]]
+* [[Clone the master repository]]
+* [[GitHub client push commits]]
+* [[Troubleshooting repository conflicts]]
