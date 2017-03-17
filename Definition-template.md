@@ -28,7 +28,7 @@ To use the template, do the following:
 2. Paste it into your new draft definition file.
 3. Save the file in your clone repository.
 4. Make necessary file edits as explained after the code block.
-5. Make the necessary [issue label updates](#issue-label-updates) section at bottom of page about updating the term's issue. 
+5. Make the necessary [issue label updates](#issue-label-updates) described at bottom of page. 
 
 ```
 ---
