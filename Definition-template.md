@@ -1,4 +1,4 @@
-Use this template to start new glossary definition files. Technical structure will likely change (improve) as we get closer to setting up the production resources, but don't wait. Use what is available here now. Technical editors will fix the files you create later.
+Use this template to start new glossary definition files. It will be updated whenever adjustment are made in relation to production objectives. Using the template assumes you've already [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository), [found your text editor](https://github.com/content-strategy-forum/csf-glossary/wiki/Find-a-good-text-editor), have read about [[routine contributions]], know what is meant by [[using issues and labels]], and have made sure that an term issue exists for the definition file you're starting (if not create the issue first).
 
 **On this page:**
 
@@ -15,20 +15,20 @@ Use this template to start new glossary definition files. Technical structure wi
         * [Examples](#examples)
         * [Figure](#figure)
         * [Synonymous terms](#synonymous-terms)
-        * [Footnotes](#footnotes)
+        * [Footnote references](#footnote-references)
+            * [References per region](#references-per-definition-region)
+            * [](#)
 * [Issue label updates](#issue-label-updates)
 
 # Template code
-
-All of the HTML and most of the Markdown is already in place. You only have to fill in the content areas, and use whatever little bit of Markdown you need in your own paragraphs, which will probably be nothing more than _italic_, **bold**, and links. (See [[Glossary Markdown cheatsheet]], if needed.)
 
 To use the template, do the following: 
 
 1. Copy everything in the following code block.
 2. Paste it into your new draft definition file.
-3. Save file in your clone repository (as explained in [[Routine contributions]]).
-4. See [Template change explanations](#template-change-explanations) after the code block for where to focus.
-5. See the [Collaboration labels] section at bottom of page about updating the term's issue. 
+3. Save the file in your clone repository.
+4. Make necessary file edits as explained after the code block.
+5. Make the necessary [issue label updates](#issue-label-updates) section at bottom of page about updating the term's issue. 
 
 ```
 ---
@@ -85,7 +85,7 @@ First para for first synonymous term explanation. Key sentence for adding the se
 
 ***
 
-[^1]: First Last, _Title of Work_, Source, Publisher, Issue, Date of publication. Access on DD Month YYYY.
+[^1]: F. Last, _[Title of article](url)_, Name of site, Blog, DD Month YYYY, (accessed Month DD, YYYY).
 
 [^2]: Et cetera
 
@@ -93,6 +93,10 @@ First para for first synonymous term explanation. Key sentence for adding the se
 ```
 
 # Change explanations
+
+All of the YAML top matter, HTML, and most of the Markdown is already in place. You only have to edit the content areas, and use whatever little bit of Markdown you want in your own paragraphs, which will probably be nothing more than _italic_, **bold**, and links. (See [[Glossary Markdown cheatsheet]], if needed.)
+
+Everywhere you need to edit something, top to bottom, is detailed in the following sections.
 
 ## Top matter
 
@@ -201,27 +205,93 @@ Managers have the responsibility to create custom figures for all definitions th
 3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
 4. It reduces the collaborative steps needed to otherwise make decisions about figures and keep issues updated in the process.
 
-This means you need to make an initial call about whether the definition could benefit from a figure or not. Some can benefit, and figure ideas are easily imagined. Others don't really need figures at all.
+This means you need to make an initial call about whether the definition could benefit from a figure or not. Some definitions can benefit, and figure ideas are easily imagined. Others don't really need figures at all.
 
-If you think no figure is needed, simply remove the entire block of figure markup from the file, from opening to closing `<figure>` tags. The markup can always be added back later if ever needed.
+If you think a figure is NOT needed, simply remove the entire block of figure markup from the file, from opening to closing `<figure>` tags:
 
-On the other hand, if you think the definition could benefit from a figure of some sort, then leave the figure markup in place and make the additional status changes on the term's issue, as explained in the last section below about committing your new file.
+```
+<figure>
+...
+</figure>
+```
+
+But if you think the definition could benefit from a figure of some sort, leave the figure markup in place and skip doing anything else with it for now. Move to the synonymous terms and footnotes areas, then see the important issue label updates as mentioned at bottom.
 
 ### Synonymous terms
 
-This part would obviously require expertise in the area or some effort spent researching and reading online, in which case you should provide a footnote reference for each synonymous term you talk about. But if there are none of these, simply ignore this section. If there are only one or two and there's not much to say about them, say what you can in a single paragraph. If there are 3 or more and/or a bit more can be said about each one, use a separate paragraph for each one. It doesn't have to be a lot. Don't force it if you don't know. This is what collaboration is for.
+Synonymous terms refers to the terms that are similar in meaning to the primary term, but which did not win out (via collaborator debate and majority vote) as having the primary spot in the glossary. In this case, the terms are still added in the index, but redirects are provided to the primary term definition.
 
-## Footnotes
+To give those terms some lip service, without adding redundant definition files in the glossary, we explain them a bit in this final region of the primary term's body, according to the following "ifs":
 
-Remember that every definition must have at least 2 references to be production ready. You don't have to provide them if you don't edit the draft file, but you do need to provide references for whatever you may say. See more on this in the Footnotes section at bottom.
+* If there are no synonymous terms, skip this part of the defintion. 
+* If there are only one or two and there's not much to say about them, then say what you can in a single paragraph. 
+* If there are 3 or more and/or a bit more can be said about each one, use a separate paragraph for each one.
 
-Add the footnote reference numbers to the most applicable sentences in your copy for which the references apply.
+It doesn't have to be a lot. Don't add what isn't insightful or educational. Others might have their own insights. This is what collaboration is for.
 
+Replace the following text with your own copy (again, footnote number is arbitrary here). 
 
-<!-- SYNONYMOUS TERMS REGION: What they are, subtle distinctions or conditions of use versus primary term, their histories...) -->
-
+```
 First para for first synonymous term explanation. Key sentence for adding the second footnote reference number.[^3]
+```
+
+This part would obviously require some effort spent researching and reading about synonymous terms, in which case you should provide a footnote reference for each synonymous term you talk about. 
+
+### Footnote references
+
+Every definition must have at least 2 footnote references to be production ready. 
+
+#### References per definition region 
+
+The more references the better per definition, and especially for the primary region. But their _minimum_ application to the definition should be gauged as follows:
+
+* 2 references applied to primary region
+* 1 reference for each real-world example
+* 1 reference for each synonymous term explained
+
+Real-life examples: It's expected you'll have only 1 reference for each real-life example, since such examples are typically unique instances. 
+
+Synonymous terms: It's quite feasible that multiple references exist for a given term. In that case, judge it this way: 2 refs are better than 1, but 4 refs are probably too many.
+
+#### Choosing references 
+
+When selecting references to use, pick the most reputable and recognized sources from what's available. Sources from standards bodies and industry associations are better than something from an ad-laden blog article in the dark web, for example.
+
+Also, regardless of what the source is or how reputable the author, if the source has no publish date on it, it cannot be used. This rule exists because without a publish date, there's no way to gauge the information's temporal relevance.
+
+#### Applying references
+
+References will be handled as footnotes using Markdown syntax. The inline reference numbers follow this notation, `[^n]`, where `n` is the number in sequence. The footnotes themselves begin with this notation, `[n]:`, where `n` matches the inline number, followed by the source reference information.
+
+Add the inline numbers to the most applicable sentences in your copy for which the source information applies. If source information applies the entire paragraph, then add the number to the end of the last sentence.
+
+#### Reference system and format
+
+We use a version of the Oxford Referencing System. We say "version" because unlike a true ORS, which uses both footnotes on a page and a complete bibliography at the end of the work, we're only going to use the footnotes per definition, no glossary-wide bibliography. 
+
+We also have to settle on a given format, because even within Oxford there are different ways to construct a reference. We think this [Oxford Referencing](http://www.essay.uk.com/guides/essay/oxford-referencing.php) resource is easy enough to use. Give your attention to the sections _Part 2 Footnotes_ and _Repeat citations_.
+
+When a resource is available online — the actual source, not just the container (e.g. book site) — put the source URL on the _title of article_ and make it italic instead of wrapped in single-quotes. This is likely common in our case for web articles, as accounted for in the template:
+
+```
+[n]: F. Last, _[Title of article](url)_, Name of site, Blog, DD Month YYYY, (accessed Month DD, YYYY).
+```
+
+Sometimes a website has a name for its blog column too (e.g. 'The Diviner'). In that case, use:
+
+```
+[n]: F. Last, _[Title of article](url)_, Name of site, Name of blog, DD Month YYYY, (accessed Month DD, YYYY).
+```
 
 # Issue label updates
+
+When you finally commit your new file to the master repository, make sure you update the term's issue with the appropriate information and status labels. How you need to do that depends on how for you went with the initial draft.
+
+If you think you actually completed the entire definition as described, including the provision of all needed references, then the issues needs the **editor review needed** label. And you may need remove any previous labels that are not longer relevant, such as the **definition claimed (7 days)** label if you had added that prior to working on the draft.
+
+Alternatively, if you didn't finish the initial draft (and that's perfectly fine), make a comment in the issue about how far you think you got and what needs done, then add the **definition needs finished** label. Again, removing any previous labels that would now be irrelevant.
+
+Finally, if you think the definition could benefit from a figure, as described earlier, make a comment about that too and add the **discussion needed** label. This would be in addition to either of the above situations.
+
 
 
