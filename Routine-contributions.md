@@ -11,7 +11,7 @@ On this page:
 * [Other collaboration scenarios](#other-collaboration-scenarios)
   * [Progressive contribution](#progressive-contribution)
   * [A challenge](#a-challenge)
-* [Commit your changes to the master, again](#commit-your-changes-to-master-again)
+* [Commit your changes to the master, again](#commit-your-changes-to-the-master-again)
 
 # Propose a new term
 
