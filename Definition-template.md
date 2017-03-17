@@ -19,7 +19,7 @@ description: A short meta-description here (255 characters max).
 
 # Term name
 
-<!-- HEAD SECTION: summary, contributors, and contributor affiliations -->
+<!-- SUMMARY REGION: summary, contributors, and contributor affiliations -->
 <section class="summary">
 
 **_A one-paragraph summery of the definition. Keep it short and high-level._**
