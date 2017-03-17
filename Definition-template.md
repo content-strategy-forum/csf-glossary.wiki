@@ -1,12 +1,12 @@
 Use this template to start new glossary definition files. Technical structure will likely change (improve) as we get closer to setting up the production resources, but don't wait. Use what is available here now. Technical editors will fix the files you create later.
 
-To use: 
+All of the HTML and most of the Markdown is already in place. You only have to fill in the content areas, and use whatever little bit of Markdown you need in your own paragraphs, which will probably be nothing more than _italic_, **bold**, and links. (See [[Glossary Markdown cheatsheet]], if needed.)
+
+To use the template (as explained in [[Routine contributions]]): 
 
 1. Copy everything in the following code block.
 2. Paste it into your new draft definition file.
-3. Save file in your clone repository (as explained in [[Routine contributions]]).
-
-All of the HTML and most of the Markdown is already in place. You only have to fill in the content areas, and use whatever little bit of Markdown you need in your own paragraphs, which will probably be nothing more than _italic_, **bold**, and links. (See [[Glossary Markdown cheatsheet]], if needed.) 
+3. Save file in your clone repository. 
 
 ```
 ---
