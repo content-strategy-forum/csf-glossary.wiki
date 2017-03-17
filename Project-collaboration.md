@@ -1,6 +1,6 @@
 Collaboration on the glossary is a function of access rights to the repository, the types of contributor roles we need, and your familiarity using GitHub. We assume most collaborators won't have much GitHub experience, if any at all. Thus we aim for using GitHub in a way that lowers the bar to contributions as much as possible while still providing technical regulation to our collaborative workflow.
 
-This means, contrary to logic, that people with little GitHub experience will nevertheless have full access rights to the master repository files. And instead of there being a step-wise workflow between writers, editors, and publishers (admins) regulated by technology, collaboration between everyone must be self-governed and diplomatic. To that end, we rely heavily on [[using issues]] and issue [labels](https://github.com/content-strategy-forum/csf-glossary/labels) to ensure collaboration is systematic and productive.
+This means, contrary to logic, that people with little GitHub experience will nevertheless have full access rights to the master repository files. And instead of there being a step-wise workflow between writers, editors, and publishers (admins) regulated by technology, collaboration between everyone must be self-governed and diplomatic. To that end, we rely heavily on [[using issues and labels]] to ensure collaboration is systematic and productive.
 
 The remaining sections describe the recognized positions of collaboration: **owner**, **managers**, **outside collaborators** (writers and editors), and **commenters**.
 
@@ -36,7 +36,7 @@ Setup and repository workflow for writers and editors is depicted in the followi
 
 Collaborators who _are_ associated with the 'csf-glossary' repository can contribute as both writers and editors, respective to responsibilities, **but can not serve both roles on the same draft files**. In other words, if you write a definition, someone else must review it with the editor hat on. 
 
-Editors have more final-decision power than writers as far as draft development goes. Collaboration scenarios are detailed in [[Using issues]].
+Editors have more final-decision power than writers as far as draft development goes. Collaboration scenarios are detailed in [[Using issues and labels]].
 
 ## Editor role and responsibilities
 
