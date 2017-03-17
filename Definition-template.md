@@ -140,6 +140,8 @@ For the actual summary, simply change the temporary text as indicated (leave the
 **_A one-paragraph summery of the definition. Keep it short and high-level._**
 ```
 
+The summary should be relatively short. It can be longer than the meta-description, but not more than 3–5 concise sentences.
+
 ## Contributing authors and affiliations
 
 You will add your name and affiliation only. The name order is dictated by the order contributions are made to the draft. If you're starting the draft and the definition, your name is first in the contributions list. The next contributor is second, and so on. 
