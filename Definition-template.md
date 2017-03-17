@@ -287,9 +287,9 @@ Sometimes a website has a name for its blog column too (e.g. 'The Diviner'). In 
 
 When you finally commit your new file to the master repository, make sure you update the term's issue with the appropriate information and status labels. How you need to do that depends on how for you went with the initial draft.
 
-If you think you actually completed the entire definition as described, including the provision of all needed references, then the issues needs the **editor review needed** label. And you may need remove any previous labels that are not longer relevant, such as the **definition claimed (7 days)** label if you had added that prior to working on the draft.
+If you think you actually completed the entire definition as described in this page, including the provision of all needed references, then the issue needs the **editor review needed** label added. And you may need remove any previous labels that are not longer relevant, such as the **definition claimed (7 days)** label if you had added that prior to working on the draft.
 
-Alternatively, if you didn't finish the initial draft (and that's perfectly fine), make a comment in the issue about how far you think you got and what needs done, then add the **definition needs finished** label. Again, removing any previous labels that would now be irrelevant.
+Alternatively, if you didn't finish the initial draft (and that's perfectly fine), make a comment in the issue about how far you think you got and what still needs done, then add the **definition needs finished** label. Again, removing any previous labels that would now be irrelevant.
 
 Finally, if you think the definition could benefit from a figure, as described earlier, make a comment about that too and add the **discussion needed** label. This would be in addition to either of the above situations.
 
