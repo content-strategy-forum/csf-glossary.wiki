@@ -6,6 +6,8 @@ To use:
 2. Paste it into your new draft definition file.
 3. Save file in your clone repository (as explained in [[Routine contributions]]).
 
+All of the HTML and most of the Markdown is already in place. You only have to fill in the content areas, and use whatever little bit of Markdown you need in your own paragraphs, which will probably be nothing more than _italic_, **bold**, and links. (See [[Glossary Markdown cheatsheet]], if needed.) 
+
 ```
 ---
 layout: definition
@@ -67,11 +69,9 @@ First para for first synonymous term explanation. Key sentence for adding the se
 [^3]: Et cetera
 ```
 
-# Template structure explained
+Each region of the template is explained in the following sections.
 
-All of the HTML and most of the Markdown is already in place. You only have to fill in the content areas. Each region of the template explained in the following sections.
-
-## YAML top matter
+# YAML top matter
 
 At the top of the template is the YAML "top matter". This is short notation for things that are necessary at the production end. 
 
