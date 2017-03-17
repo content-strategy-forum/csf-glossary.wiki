@@ -102,9 +102,14 @@ Everywhere you need to edit something, top to bottom, is detailed in the followi
 
 ## Top matter
 
-At the top of the template is the YAML "top matter". This is short notation for things that are necessary at the production end. 
+At the top of the template is the YAML "top matter". This is short notation for things that are necessary at the production end.
 
-What they all mean:
+Writers (and/or copy editors) only need to edit the **title** and **description** pieces, as follows:
+
+* `title:` Replace `Term name` with the actual term name you're starting the draft for.
+* `description:` Add a short meta-description as indicated. 
+
+In case you want to know what they all mean:
 
 1. `layout:` = The design layout used for the given page, as determined by design team. For definition articles, this will _always_ be "definition". (The main index will use "index".)
 1. `category:` = The name for whatever category the term belongs to. But we may not actually use this, so editors should ignore it for now. If we ever think to structure glossary terms by different category types of whatever nature, this is where that would be relevant.
@@ -113,11 +118,6 @@ What they all mean:
     * `false` anytime before being production ready, which is not a writer's determination to make. 
 1. `title:` = The value for the `<title>` tag.
 1. `description:` = The value for the `content=""` attribute in the  <meta name="description"> tag.
-
-Writers (and/or copy editors) only need to edit the **title** and **description** pieces, as follows:
-
-* For `title:`, replace `Term name` with the actual term name you're starting the draft for.
-* For `description:`, add short meta-description as indicated.
   
 ## Human-readable title
 
