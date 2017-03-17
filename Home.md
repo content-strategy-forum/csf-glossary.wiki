@@ -14,7 +14,7 @@ You can't do anything until you do this first, in order:
 1. [[Request to collaborate]].
 1. [[Find a good text editor]]
 1. [[Install the GitHub desktop client]]
-1. [[Clone the master repository]]
+1. [[Clone the master repository]] (a cool ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png))
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
 #  Now, collaborate
@@ -38,7 +38,7 @@ For the words people:
 
 For the code and colors people:
 
-* [[Production glossary structure]]
+* [[Production glossary structure]] (a cool ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png))
 * [[Production definition template]]
 
 # GitHub's world
