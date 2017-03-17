@@ -1,6 +1,17 @@
-[Issues](https://github.com/content-strategy-forum/csf-glossary/issues) are one of two main ways people communicate around GitHub projects. (The other being the summaries and descriptions that you make when committing changes to a repository.) In application development projects, issues are where collaborators report bugs, make feature request, assign tasks, and so on. 
+[Issues](https://github.com/content-strategy-forum/csf-glossary/issues) are one of two main ways people communicate around GitHub projects. (The other being the summaries and descriptions that you make when committing changes to a repository.) In application development projects, issues are where collaborators report bugs, make feature request, assign tasks, and so on. We rely on issues (and associated [Labels]) too, _heavily_, but we use them differently than developers do. We mostly use them to track decision histories and current statuses for _every_ term (and associated definition) that comes up in the course of our collaboration.
 
-We rely on issues and associated [Labels] too, heavily, but use them much differently than developers do. We mostly use them to track decision histories and current statuses for _every_ term (and associated definition) that comes up in the course of collaboration.
+On this page:
+
+* [Using issues in this project](#using-issues-in-the-project)
+  * [Term issues](#term-issues)
+  * [Creating issues](#creating-issues)
+  * [Updating issues](#updating-issues)
+* [Labels](#labels)
+  * [Using labels](#using-labels)
+  * [Term labels](#term-labels)
+  * [Definition labels](#definition-labels)
+  * [Collaborator support labels](#collaborator-labels)
+  * [Manager labels](#manager-labels)
 
 # Using issues in this project
 
@@ -19,7 +30,7 @@ Each term considered in our project (favorably or unfavorably) should have one �
 
 Since our project is rolling (continually evolving), we never "close" term issues. They're like perpetually open case files. Even if a term is dropped or a definition is production ready, they can be challenged and discussed at any point in time, which might lead to a different status on them, thus a change to the glossary. Change situations depend on a number of factors, of course, and we'll let time and trial of our protocols work that out. But we keep term issues open and use status labels to communicate their current states.
 
-### Creating issues
+## Creating issues
 
 Create term issues as follows:   
 
@@ -30,7 +41,7 @@ Create term issues as follows:
 
 And ignore the other two options for 'projects' and 'milestones', we don't use them for the glossary.  
 
-### Updating issues
+## Updating issues
 
 More often than not you will update an existing term issue more than you will create a new one. Updating means changing the labels to reflect current term or definition status against repository changes you made (or want to make), adding a new comment, or both (usually).
 
@@ -40,11 +51,17 @@ When comments are made to an issue, it bumps the issue back to the top of the is
 
 # Labels
 
-[Labels](https://github.com/content-strategy-forum/csf-glossary/labels) are colored flags that can be customized for use on issues. They help communicate the status of terms and definitions at any given time, as well make it easy to see what those statuses are when looking at issues in list form. 
+[Labels](https://github.com/content-strategy-forum/csf-glossary/labels) are colored flags that can be customized for use on issues. They help communicate the status of terms and definitions at any given time, as well make it easy to see what those statuses are when looking at issues in list form.
 
-Labels are named in order to group them alphabetically by relatedness (mainly "term" and "definition" labels), which makes it easier to find them when working with issues. Some labels can be used alone, while other require being used in combination with other labels to more clearly indicate what the situation is, or what action is needed.
+Also, we name labels a bit funny in order to group them alphabetically by relatedness — mainly "term" and "definition" labels — which makes it easier to find them when selecting labels in context of an issue thread.
 
-### Term labels 
+## Using labels  
+
+Some labels can be used alone, while other require being used in combination with other labels to more clearly indicate what the situation is, or what action is needed.
+
+The status of a given term must be made through reasonable discussion, sometimes even friendly debate. But typically it's majority vote that wins out. Thus, the more collaborators taking interest in term issues having the **needs discussion** label, the better.
+
+## Term labels 
 
 A given term is either primary, synonymous, or dropped from the glossary entirely, and will have a corresponding label to make that clear in the issues lists:
 
@@ -59,7 +76,7 @@ The other term-related labels are:
 * **term to be indexed** = Means the term has been proposed and favorably discussed for inclusion in the glossary. This label must be combined with the **term primary** or **term synonymous** label to indicate specific status. When term has been added to glossary, this label should be removed from issue to reflect new status, leaving the primary or synonymous term in place. 
 * **term LoCS** = A special label that flags any term that is also a term used in the book, _Language of Content Strategy_. We keep track of these to avoid duplicating them agains the book effort. These terms are a low priority until it's decided how best to treat them in relation to the book's terms. For some background on this situation, see [this discussion](https://discussion.csf.community/d/20), notably the section "An historical detail" in the head post.
 
-### Definition labels
+## Definition labels
 
 There are 3 definition labels:
 
@@ -68,7 +85,7 @@ There are 3 definition labels:
 * **definition claimed (7 days)** = This means a writer has made a claim to work on the draft definition file without anyone else doing so. This prevents stepping on toes, while also limiting the writers ownership over a given draft. The writer has 7 days from the time of claim to make whatever changes they want. After 7 days, they must commit their changes and remove the label, whether finished or not. The writer can repeat the process, renewing for 7 more days, if desired. 
 * **definition needs finished** = Different from the **definition blank** label. This one means the definition copy was started but not completed, or it lacks anything else (figure, references, metadata...) that would otherwise warrant the draft for editor review or be production ready. 
 
-### Collaborator support labels
+## Collaborator support labels
 
 These labels are for use on term issues only, but can be in relation to either the term or it's associated definition.
 
@@ -81,8 +98,3 @@ These labels are for use on term issues only, but can be in relation to either t
 These labels are for use in all other situations that do _not_ concern term issues (whether the term or associated definition). These typically involve managers for some reason.
  
 * **general question** = Should be used when any collaborator is asking managers a general question about the project that's not already detailed somewhere else (such as this wiki).
-
-### Using labels
-
-The status of a given term must be made through reasonable discussion, sometimes even friendly debate. But typically it's majority vote that wins out. Thus, the more collaborators taking interest in term issues having the **needs discussion** label, the better. 
-
