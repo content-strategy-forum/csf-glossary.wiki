@@ -1,4 +1,4 @@
-We assume here that you've already created a GitHub account and made a request to collaborate on the glossary. 
+We assume here that you've already created a GitHub account and made a [[request to collaborate]] on the glossary. 
 
 Unless you're an experienced GitHub user and familiar with the command-line, we recommend using the GitHub desktop client for making changes to the master glossary repository. This arrangement of working is depicted in the following diagram.
 
