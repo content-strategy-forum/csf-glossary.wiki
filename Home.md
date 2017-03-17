@@ -35,13 +35,13 @@ For the words people:
 
 * [[Style guidelines]]
 * [[Glossary Markdown cheatsheet]]
-* [[Production definition template]]
+* [[Definition template]]
 
 For the code and colors people:
 
 * [[Production glossary structure]]
     * _Psst!_ Check this sweet ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
-* [[Production definition template]]
+* [[Definition template]]
 
 # GitHub's world
 
