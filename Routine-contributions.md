@@ -2,6 +2,17 @@ This is where you come in as a collaborating writer/editor, working on terms and
 
 Now let's put it all together by walking through some scenarios you will likely operate by. Making your first commit is like sailing over the equator for the first time... We give you a friendly hazing, pierce your ear, or something, and endearingly call you **Octocat**!
 
+On this page:
+
+* [Propose a new term](#propose-a-new-term)
+* [Begin new draft](#begin-new-draft)
+* [Commit your changes to master](#commit-your-changes-to-master)
+* [Update term issue](#update-the-term)
+* [Other collaboration scenarios](#other-collaboration-scenarios)
+  * [Progressive contribution](#progressive-contribution)
+  * [A challenge](#a-challenge)
+* [Commit your changes to the master, again](#commit-your-changes-to-master-again)
+
 # Propose a new term
 
 As covered in [[Audience and scope]], there's no specific limit to the glossary, but neither are we aiming to create a dictionary of every conceivable content-related term. There will be a point where proposing new terms becomes very challenging, and especially if you're joining us after this project has a matured a bit. But we'll worry about that bridge when we get to it. In the meantime, it's quite possible a few terms can be proposed yet.
@@ -19,7 +30,7 @@ If the term is favored, labels on the issue should be adjusted to reflect the ne
 
 We'll continue with the assumption you want to write the initial definition draft — in part or in whole — and get credit for it in the production glossary.
 
-## Begin new draft
+# Begin new draft
 
 Assuming you decide to work on the initial draft copy for the term's definition (and you do not have to finish it all at once), do the following:
 
@@ -29,7 +40,7 @@ Assuming you decide to work on the initial draft copy for the term's definition 
 1. Save the file in your clone repository alongside the other glossary definition files. (This stages the file in your clone. You can commit it now and return working on your local version, or just keep working on it and commit all changes when you're ready.)
 1. Make any additional changes to the definition draft you have time and desire to make (use the [[style guidelines]]) and save the file again. (Repeat until you're ready to commit your new work back to the master repository.)
 
-## Commit your changes to master
+# Commit your changes to master
 
 When ready to commit your new file and associated changes, open the GitHub client application and do the following:
 
@@ -39,7 +50,7 @@ When ready to commit your new file and associated changes, open the GitHub clien
 1. At bottom of file list column, add a brief summary for the commit (e.g. "new term and draft file added"), and use the description only if needed to elaborate a detail).
 1. Click the **Commit and Sync changes** button. (Give the sync a couple moments to run.)
 
-## Update term issue
+# Update term issue
 
 To see your contribution all the way through, you need to update the issue for the term. This basically means changing labels to more accurately reflect the definition's new status, and providing a comment to help make it clear what action is needed next.
 
@@ -47,25 +58,23 @@ For example, if you think you finished the initial definition, you would add the
 
 Adding a clarifying comment to the issue is always a good idea. You can always edit your comment at any time after submitting it.
 
-If you want to bring the comment to a particular collaborators attention, you can at-mention them (e.g. @wion) and they will be notified of your comment.
+If you want to bring the comment to a particular collaborators attention, you can at-mention them (i.e. @username) and they will be notified of your comment.
 
-# 8) Other collaboration scenarios
+# Other collaboration scenarios
 
-You should have a good sense of how the collaboration process works now, and how to sync repositories before and after your own changes. But let's briefly consider a couple more situations.
+You don't always have to think of a new term in order to work on a definition. This wouldn't last long anyway, because, as mentioned in [[Audience and scope]], we're not trying to define every possible content-related term. Instead, you could opt to work on the draft of an existing definition based on it's active status, which is detailed in [[Using issues and labels]]. The nature of a given status would dictate how you proceed with any changes or not.
 
-## Definitions 
+Following are just a couple of several possibilities. 
 
-You don't always have to think of a new term in order to work on a definition. This wouldn't last long anyway, because, as mentioned in [[Audience and scope]], we're not trying to define every possible content-related term. Instead, you could opt to work on the draft of an existing definition based on it's active status. The nature of a given status would dictate how you proceed with any changes or not.  
+## Progressive contribution
 
-### Progressive contribution
-
-A progressive contribution is a situation where you can proceed with making changes without having to discuss or approve the changes first. This is generally in relation to any draft this is not already labelled as **production ready**.
+A _progressive contribution_ is where you can proceed with making changes to a draft file without need or discussion or approval from other collaborators. This generally relates draft files not already labelled as **production ready**.
 
 For example, if the issue for any definition is labeled as **definition needs finished**, you are free to start revising it without delay. But you must first replace that label with the **claimed for 1 week** label, and proceed to edit the file accordingly. This lets others know not to touch that file for a full 7 days from when you made the claim. At the end of the 7 days, you commit whatever changes you made, remove the **claimed for 1 week** label, and comment, if necessary. If you need more time, reclaim the definition by adding the label again, which resets the clock.
 
 Keep in mind that managers and editors monitor all issues to keep them accurate and productive.   
 
-### A challenge
+## A challenge
 
 Contrary to a progressive contribution, a challenge must be made when you want to improve a definition draft that is labeled as **production ready**. 
 
@@ -75,6 +84,6 @@ Do this by opening the respective term issue and adding the labels, **definition
 
 You then have to wait for your fellow collaborators to respond. The more collaborators there are, the sooner conversation will happen and the more robust the decision will be.
 
-# 8) Commit your changes to the master repository
+# Commit your changes to the master, again
 
 The hypothetical situation above danced over the process of committing (pushing) your file changes back to the master, but we do have a full doc on that if you'd like more detail. See [[GitHub client push commits]].
