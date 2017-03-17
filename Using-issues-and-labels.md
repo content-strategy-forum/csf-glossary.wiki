@@ -1,8 +1,8 @@
 [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) are one of two main ways people communicate around GitHub projects. (The other being the summaries and descriptions that you make when committing changes to a repository.) In application development projects, issues are where collaborators report bugs, make feature request, assign tasks, and so on. We rely on issues (and associated [Labels]) too, _heavily_, but we use them differently than developers do. We mostly use them to track decision histories and current statuses for _every_ term (and associated definition) that comes up in the course of our collaboration.
 
-On this page:
+**On this page:**
 
-* [Using issues in this project](#using-issues-in-the-project)
+* [Using issues in this project](#using-issues-in-this-project)
   * [Term issues](#term-issues)
   * [Creating issues](#creating-issues)
   * [Updating issues](#updating-issues)
@@ -10,7 +10,7 @@ On this page:
   * [Using labels](#using-labels)
   * [Term labels](#term-labels)
   * [Definition labels](#definition-labels)
-  * [Collaborator support labels](#collaborator-labels)
+  * [Collaborator support labels](#collaborator-support-labels)
   * [Manager labels](#manager-labels)
 
 # Using issues in this project
@@ -93,7 +93,7 @@ These labels are for use on term issues only, but can be in relation to either t
 * **editor review needed** = Indicates that a writer has committed changes and is awaiting editorial review by a second collaborator. The writer should make a comment in the issue to help editor understand the scope of what needs reviewed.
 * **production ready** = This means the definition draft is sufficiently ready in all respects for live site use. This does not mean the definition is thereafter untouchable. The glossary is rolling and always subject to improvement.  
 
-### Manager labels
+## Manager labels
 
 These labels are for use in all other situations that do _not_ concern term issues (whether the term or associated definition). These typically involve managers for some reason.
  
