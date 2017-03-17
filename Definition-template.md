@@ -4,7 +4,7 @@ To use:
 
 1. Copy everything in the following code block.
 2. Paste it into your new draft definition file.
-3. Save file in your clone repository (as explained in [[Routine contributions]]
+3. Save file in your clone repository (as explained in [[Routine contributions]]).
 
 ```
 ---
