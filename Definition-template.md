@@ -14,9 +14,9 @@ Use this template to start new glossary definition files. Technical structure wi
         * [Primary explanation](#primary-explanation)
         * [Examples](#examples)
         * [Figure](#figure)
-        * [Synonymous terms](#synonymous terms)
+        * [Synonymous terms](#synonymous-terms)
         * [Footnotes](#footnotes)
-* [Collaboration labels](#collaboration-labels)
+* [Issue label updates](#issue-label-updates)
 
 # Template code
 
@@ -222,7 +222,6 @@ Add the footnote reference numbers to the most applicable sentences in your copy
 
 First para for first synonymous term explanation. Key sentence for adding the second footnote reference number.[^3]
 
-# Collaboration labels
-
+# Issue label updates
 
 
