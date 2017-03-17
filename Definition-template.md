@@ -17,7 +17,9 @@ Use this template to start new glossary definition files. It will be updated whe
         * [Synonymous terms](#synonymous-terms)
         * [Footnote references](#footnote-references)
             * [References per region](#references-per-definition-region)
-            * [](#)
+            * [Choosing references](#)
+            * [Applying references](#)
+            * [Reference system and format](#reference-system-and-format)
 * [Issue label updates](#issue-label-updates)
 
 # Template code
@@ -292,6 +294,3 @@ If you think you actually completed the entire definition as described in this p
 Alternatively, if you didn't finish the initial draft (and that's perfectly fine), make a comment in the issue about how far you think you got and what still needs done, then add the **definition needs finished** label. Again, removing any previous labels that would now be irrelevant.
 
 Finally, if you think the definition could benefit from a figure, as described earlier, make a comment about that too and add the **discussion needed** label. This would be in addition to either of the above situations.
-
-
-
