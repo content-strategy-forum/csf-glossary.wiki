@@ -14,7 +14,7 @@ Target users of this glossary are:
 
 ## Glossary collaborators
 
-We assume people interested in collaborating on the glossary will work in content-as-service fields across the UX domain, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return. See [[project collaboration]] about different collaborating roles, then see [[GitHub beginner path to collaboration]] for a facilitated path to getting started.
+We assume people interested in collaborating on the glossary will work in content-as-service fields across the UX domain, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return. See [[project collaboration]] about different collaborating roles.
 
 Experienced GitHub users are welcome too, of course, and feel free to use `git` on the command-line, if you prefer.
 
@@ -22,4 +22,4 @@ Experienced GitHub users are welcome too, of course, and feel free to use `git` 
 
 The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
 
-Collaborators should work out any further questions regarding scope as part of glossary development and [[using issues]].
+Collaborators should work out any further questions regarding scope as part of glossary development and [[Using issues and labels]].
