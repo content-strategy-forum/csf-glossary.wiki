@@ -121,13 +121,13 @@ In case you want to know what they all mean:
   
 ## Human-readable title
 
-Right after top matter is the web page's human-readable title, which provides the web file's `<h1>` header. Replace `Term name` with the term you're starting:
+Right after top matter is the web page's human-readable title, which provides the web file's `<h1>` header:
 
 ```
 # Term name
 ```
 
-Notes:
+Replace `Term name` with the term you're starting. Additional notes:
 
 * Use sentence-case only! If we ever want to use capital-case, we'll force the appearance using CSS.
 * The term name used here should exactly match the value added in the `title:` of top matter above.
