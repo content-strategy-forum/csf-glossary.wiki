@@ -89,8 +89,8 @@ Writers must only worry about the `title` and `description` parts. Glossary tech
 
 What they all mean:
 
-1. `layout:` = the design layout used for the given page, as determined by design team. For definition articles, this will _always_ be "definition". (The main index will use "index".)
-1. `category:` = This we may not actually use; ignore it for now. If we ever think to structure the glossary terms by different categories of whatever nature, this is where that would be used. Whatever category the glossary term belonged to would be added here.
+1. `layout:` = The design layout used for the given page, as determined by design team. For definition articles, this will _always_ be "definition". (The main index will use "index".)
+1. `category:` = The name for whatever category the term belongs to. But we may not actually use this, so editors should ignore it for now. If we ever think to structure glossary terms by different category types of whatever nature, this is where that would be relevant.
 1. `published:` = A `true` or `false` switch (not a date value), used as follows:
     * `true` when the file's associated issue has the **production ready** label. (See [[Using issues and labels]].)
     * `false` anytime before being production ready, which is not a writer's determination to make. 
