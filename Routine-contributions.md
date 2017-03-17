@@ -24,7 +24,7 @@ We'll continue with the assumption you want to write the initial definition draf
 Assuming you decide to work on the initial draft copy for the term's definition (and you do not have to finish it all at once), do the following:
 
 1. Open your text editor and start a new file. 
-1. Copy the contents of the [[production glossary template]] into your new file. (This saves you a lot of formatting effort and time.)
+1. Copy the contents of the [[Definition template]] into your new file. (This saves you a lot of formatting effort and time.)
 1. Name the file as `term-name.md`, where `term-name` is the term in question. The hyphen is used in place of blank space between words, if any.
 1. Save the file in your clone repository alongside the other glossary definition files. (This stages the file in your clone. You can commit it now and return working on your local version, or just keep working on it and commit all changes when you're ready.)
 1. Make any additional changes to the definition draft you have time and desire to make (use the [[style guidelines]]) and save the file again. (Repeat until you're ready to commit your new work back to the master repository.)
