@@ -203,7 +203,7 @@ Examples will definitely require a source reference in the footnotes; one per ea
 Managers have the responsibility to create custom figures for all definitions that are suited to using a figure at all. There are several reasons we choose this direction on this project:
 
 1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. By creating our own, we remove that task, and the figures adopt the licensing rights of the glossary (see [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md)).
-2. It give a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
+2. It gives a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
 3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
 4. It reduces the collaborative steps needed to otherwise make decisions about figures and keep issues updated in the process.
 
