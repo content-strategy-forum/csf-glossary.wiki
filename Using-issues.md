@@ -2,14 +2,13 @@
 
 **On this page:**
 
-* [Issues](#Issues)
+* [Issues types](#issue-types)
 * [Term issues](#term-issues)
   * [Creating term issues](#creating-term-issues)
   * [Updating term issues](#updating-term-issues)
 * [Requests to collaborate issues](#requests-to-collaborate-issues)
 * [General question issues](#general-question-issues)
-* [Design/development issues](#design-development-issues)
-
+* [Design/development issues](#designdevelopment-issues)
 # Issue types
 
 Issues are one of two main ways people communicate around GitHub projects. The other being the summaries and descriptions that you make when committing changes to a repository. While issues can be used for any number of reasons, we focus on using them in 4 ways:
