@@ -1,4 +1,4 @@
-Use this template to start new glossary definition files. It will be updated whenever adjustment are made in relation to production objectives. Using the template assumes you've already [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository), [found your text editor](https://github.com/content-strategy-forum/csf-glossary/wiki/Find-a-good-text-editor), have read about [[routine contributions]], know what is meant by [[using issues and labels]], and have made sure that an term issue exists for the definition file you're starting (if not create the issue first).
+Use this template to start new glossary definition files. It will be updated whenever adjustment are made in relation to production objectives. Using the template assumes you've already [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository), [found your text editor](https://github.com/content-strategy-forum/csf-glossary/wiki/Find-a-good-text-editor), have read about [[routine contributions]], know what is meant by [[Using issues]] and [[Using issue labels]], and have made sure that an term issue exists for the definition file you're starting (if not create the issue first).
 
 **On this page:**
 
@@ -114,7 +114,7 @@ In case you want to know what they all mean:
 1. `layout:` = The design layout used for the given page, as determined by design team. For definition articles, this will _always_ be "definition". (The main index will use "index".)
 1. `category:` = The name for whatever category the term belongs to. But we may not actually use this, so editors should ignore it for now. If we ever think to structure glossary terms by different category types of whatever nature, this is where that would be relevant.
 1. `published:` = A `true` or `false` switch (not a date value), used as follows:
-    * `true` when the file's associated issue has the **production ready** label. (See [[Using issues and labels]].)
+    * `true` when the file's associated issue has the **production ready** label. (See [[Using issues]] and [[Using issue labels]].)
     * `false` anytime before being production ready, which is not a writer's determination to make. 
 1. `title:` = The value for the `<title>` tag.
 1. `description:` = The value for the `content=""` attribute in the  <meta name="description"> tag.
