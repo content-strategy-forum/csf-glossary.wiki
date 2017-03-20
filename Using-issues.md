@@ -49,7 +49,7 @@ When comments are made to an issue, it bumps the issue back to the top of the is
 
 # Requests to collaborate issues
 
-Requests to collaborate are one-off types of issues you may be aware of already if you requested to collaborate on the project. You create one of these in order to get 'write' access to the master repository. 
+A [[Request to collaborate]] is one-off types of issue per person you may be aware of already if you requested to collaborate on the project. You create one of these in order to get 'write' access to the master repository. 
 
 These are easily distinguished by their titles, "Request to collaborate", which is convention. When requests to collaborate are granted, these issues are closed. No labels are used with this type of issue.
 
