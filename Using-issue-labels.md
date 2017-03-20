@@ -9,7 +9,7 @@
       * [term synonymous](#term-synonymous)
       * [term dropped](#term-dropped)
   * [Action state labels](#action-state-labels)
-    * [Collaborate-action state labels](#collaborator-action-state-labels)
+    * [Collaborative-action state labels](#collaborative-action-state-labels)
       * [term proposed](#term-proposed)
       * [term challenged](#term-challenged)
       * [defintion challenged](#definition-challenged)
@@ -152,23 +152,17 @@ The editor review needed label indicates that a writer has committed changes and
 
 Secondary labels are those used in support of primary labels in some way. Secondary labels can not be used alone or they would not make any sense. (This is true for most primary labels too, but you have start with a primary label — appropriate to an objective — to know what additional labels are needed.)
 
-Secondary labels include:
+Secondary labels include: term pending, seconded, and production ready. The first two are labels that support collaborative action leading to a resting state decision. The latter specifically supports the resting state label, **term primary**, and indicates the ultimate status desired.
 
-* term pending
-* seconded
-* production ready
-
-The first two are labels that support collaborative action leading to a resting state decision. The latter specifically supports the resting state label, **term primary**, and indicates the ultimate status desired.
-
-#### [term pending](https://github.com/content-strategy-forum/csf-glossary/labels/term%20pending)
+### [term pending](https://github.com/content-strategy-forum/csf-glossary/labels/term%20pending)
 
 This term must be added to an issue whenever the **term proposed** or **term challenged** labels are used.
 
-#### [seconded](https://github.com/content-strategy-forum/csf-glossary/labels/seconded)
+### [seconded](https://github.com/content-strategy-forum/csf-glossary/labels/seconded)
 
 The seconded label is only used in situations where the collaborative decision-making is done by a 3-motion process. See explanation in [[Collaborative decision-making]]. In that case, this label would be added when a second collaborator favored the proposal of someone making a proposal or challenge.
 
-#### [production ready](https://github.com/content-strategy-forum/csf-glossary/labels/production%20ready)
+### [production ready](https://github.com/content-strategy-forum/csf-glossary/labels/production%20ready)
 
 This label indicates the definition draft is sufficiently ready in all respects for live site use. The `publishing` status in the definition file's top matter can be changed from `false` to `true`. 
 
@@ -178,7 +172,7 @@ This does not mean the definition is thereafter untouchable. The glossary is rol
 
 As the header implies, this is a special case category for labels. 
 
-#### [term LoCS](https://github.com/content-strategy-forum/csf-glossary/labels/term%20LoCS)
+### [term LoCS](https://github.com/content-strategy-forum/csf-glossary/labels/term%20LoCS)
 
 Use this label to flag any term that is also a term used in the book, _Language of Content Strategy_. These terms are a low priority until it's decided how best to treat them in relation to the book. 
 
