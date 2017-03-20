@@ -170,9 +170,9 @@ This does not mean the definition is thereafter untouchable. The glossary is rol
 
 # Special case labels
 
-As the header implies, this is a special case category for labels. 
+As the header implies.
 
-### [term LoCS](https://github.com/content-strategy-forum/csf-glossary/labels/term%20LoCS)
+#### [term LoCS](https://github.com/content-strategy-forum/csf-glossary/labels/term%20LoCS)
 
 Use this label to flag any term that is also a term used in the book, _Language of Content Strategy_. These terms are a low priority until it's decided how best to treat them in relation to the book. 
 
