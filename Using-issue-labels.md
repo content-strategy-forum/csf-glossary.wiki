@@ -24,7 +24,7 @@
     * [seconded](#seconded)
     * [production ready](#production-ready)
 * [Special case labels](#special-case-labels)
-      * [LoCS labels](#locs-labels)
+    * [term LoCS](#term-locs)
 
 # Types of labels
 
@@ -154,15 +154,15 @@ Secondary labels are those used in support of primary labels in some way. Second
 
 Secondary labels include: term pending, seconded, and production ready. The first two are labels that support collaborative action leading to a resting state decision. The latter specifically supports the resting state label, **term primary**, and indicates the ultimate status desired.
 
-### [term pending](https://github.com/content-strategy-forum/csf-glossary/labels/term%20pending)
+## [term pending](https://github.com/content-strategy-forum/csf-glossary/labels/term%20pending)
 
 This term must be added to an issue whenever the **term proposed** or **term challenged** labels are used.
 
-### [seconded](https://github.com/content-strategy-forum/csf-glossary/labels/seconded)
+## [seconded](https://github.com/content-strategy-forum/csf-glossary/labels/seconded)
 
 The seconded label is only used in situations where the collaborative decision-making is done by a 3-motion process. See explanation in [[Collaborative decision-making]]. In that case, this label would be added when a second collaborator favored the proposal of someone making a proposal or challenge.
 
-### [production ready](https://github.com/content-strategy-forum/csf-glossary/labels/production%20ready)
+## [production ready](https://github.com/content-strategy-forum/csf-glossary/labels/production%20ready)
 
 This label indicates the definition draft is sufficiently ready in all respects for live site use. The `publishing` status in the definition file's top matter can be changed from `false` to `true`. 
 
@@ -170,7 +170,7 @@ This does not mean the definition is thereafter untouchable. The glossary is rol
 
 # Special case labels
 
-As the header implies.
+We only have one label here, which is what required this category to begin with. We'll treat it conditionally for now.
 
 ## [term LoCS](https://github.com/content-strategy-forum/csf-glossary/labels/term%20LoCS)
 
