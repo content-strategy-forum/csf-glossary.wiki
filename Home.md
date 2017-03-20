@@ -22,7 +22,8 @@ You can't do anything until you do this first, in order:
 
 * [[Routine contributions]] (workflow scenarios)
 * [[Collaborative decision-making]]
-* [[Using issues and labels]]
+* [[Using issues]]
+* [[Using issue labels]]
 * [[Communication channels]] (merge into decision-making?)
 
 # Collaborator resources
