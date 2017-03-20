@@ -22,4 +22,4 @@ Experienced GitHub users are welcome too, of course, and feel free to use `git` 
 
 The scope of the glossary is an undefined number of terms suitable for describing any number of contemporary and forward-looking scenarios of content handling, collaboration, and use. That does not mean creating a dictionary of every conceivable word. Nor should the glossary be biased to a given discipline, like technical communication or content marketing. 
 
-Collaborators should work out any further questions regarding scope as part of glossary development and [[Using issues and labels]].
+Collaborators should work out any further questions regarding scope as part of glossary development and [[Using issues]] and [[Using issue labels]].
