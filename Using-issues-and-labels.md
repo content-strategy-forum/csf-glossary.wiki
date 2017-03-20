@@ -73,7 +73,7 @@ The other term-related labels are:
 
 * **term challenged** = Means a collaborator didn't agree with the current status in some way and is awaiting discussion about their proposed change(s). This label must be used in combination with the **discussion needed** label. 
 * **term pending** = Could be in relation to 'term challenged', or for a different reason. Either way, recent comments in the issue would indicate what the situation was.
-* **term to be indexed** = Means the term has been proposed and favorably discussed for inclusion in the glossary. This label must be combined with the **term primary** or **term synonymous** label to indicate specific status. When term has been added to glossary, this label should be removed from issue to reflect new status, leaving the primary or synonymous term in place. 
+* **term added** = Means the term has been proposed and favorably discussed (with second and third motions) for inclusion in the glossary. This label must be combined with the **term primary** or **term synonymous** label to indicate specific status. When term has been added to glossary, this label should be removed from issue to reflect new status, leaving the primary or synonymous term in place. 
 * **term LoCS** = A special label that flags any term that is also a term used in the book, _Language of Content Strategy_. We keep track of these to avoid duplicating them agains the book effort. These terms are a low priority until it's decided how best to treat them in relation to the book's terms. For some background on this situation, see [this discussion](https://discussion.csf.community/d/20), notably the section "An historical detail" in the head post.
 
 ## Definition labels
@@ -89,6 +89,7 @@ There are 3 definition labels:
 
 These labels are for use on term issues only, but can be in relation to either the term or it's associated definition.
 
+* **motion proposed** = Indicates that someone has a proposed a new action on a given term (e.g. a new term), or in relation to a term's definition. Before the proposed action can be taken on the motion, it must get a 'second' and 'third' from two additional collaborators, both of whom should way on the arguments in favor of the proposed motion.
 * **discussion needed** = Indicates there's a problem or gripe of some sort and the person wants to discuss it for a specific change. This could be used alone for some unforeseen reason, but it's usually used in combination with one or more other labels (e.g. **term challenged** and/or **definition challenged**).
 * **editor review needed** = Indicates that a writer has committed changes and is awaiting editorial review by a second collaborator. The writer should make a comment in the issue to help editor understand the scope of what needs reviewed.
 * **production ready** = This means the definition draft is sufficiently ready in all respects for live site use. This does not mean the definition is thereafter untouchable. The glossary is rolling and always subject to improvement.  
