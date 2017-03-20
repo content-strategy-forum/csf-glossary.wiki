@@ -18,18 +18,14 @@ You can't do anything until you do this first, in order:
     * _Psst!_ Check this cool ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
-#  Now, collaborate
-
-These will have you doing something productive:
+#  Do something together
 
 * [[Routine contributions]] (workflow scenarios)
-* [[Using issues and labels]] (how and when to use _labels_)
+* [[Collaborative decision-making]]
+* [[Using issues and labels]]
+* [[Communication channels]] (merge into decision-making?)
 
-This is a gentle reminder:
-
-* [[Communication channels]]
-
-# Collaborators' world
+# Collaborator resources
 
 For the words people:
 
@@ -43,7 +39,7 @@ For the code and colors people:
     * _Psst!_ Check this sweet ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
 * [[Definition template]]
 
-# GitHub's world
+# World of GitHub
 
 Explorers will explore.
 
