@@ -20,7 +20,7 @@ Let's say, by whatever source or reason, you find a new term that you think woul
 1. Ensure the term hasn't already been considered before by searching [Issues](https://github.com/content-strategy-forum/csf-glossary/issues).
     * If it has been considered, abandon the term or choose to challenge its status.
     * If it has _not_ been considered, continue...
-1. Start a new issue, as described in [[Using issues and labels]]. (You then have to wait for collaborator comments to see if the hive mind agrees with the term — friendly debate is sometimes needed.)
+1. Create a new term issue, as described in [[Using issues]] and [[Using issue labels]]. (You then have to wait for collaborator comments to see if the hive mind agrees with the term — friendly debate is sometimes needed.)
 
 Regarding step 1: If the term you want to propose has already been considered before, an issue should exist for it and the comment history will indicate what decision had been made to not include it. You can argue to have the term reconsidered and make a strong case, or you abandon the term.
 
@@ -60,7 +60,7 @@ If you want to bring the comment to a particular collaborators attention, you ca
 
 # Other collaboration scenarios
 
-You don't always have to think of a new term in order to work on a definition. This wouldn't last long anyway, because, as mentioned in [[Audience and scope]], we're not trying to define every possible content-related term. Instead, you could opt to work on the draft of an existing definition based on it's active status, which is detailed in [[Using issues and labels]]. The nature of a given status would dictate how you proceed with any changes or not.
+You don't always have to think of a new term in order to work on a definition. This wouldn't last long anyway, because, as mentioned in [[Audience and scope]], we're not trying to define every possible content-related term. Instead, you could opt to work on the draft of an existing definition based on it's active status, which is detailed in [[Using issues]] and [[Using issue labels]]. The nature of a given status would dictate how you proceed with any changes or not.
 
 Following are just a couple of several possibilities. 
 
