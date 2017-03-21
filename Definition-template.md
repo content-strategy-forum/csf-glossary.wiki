@@ -136,12 +136,18 @@ title: Pair writing
 
 ### Description
 
-The description should be 1–3 sentences, but not more than a 160 characters in total length ([155 characters is recommended](https://moz.com/learn/seo/meta-description)). The description is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+The description should be 1–3 sentences, but not more than a 160 characters in total length ([155 characters is recommended](https://moz.com/learn/seo/meta-description) to avoid any truncation of text). The description is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
 
-For example, this description has 131 characters, so it's within an ideal size:
+For example, the following description has 130 characters, so it's well within an ideal size:
 
 ```
-description:` A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
+description: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
+```
+
+And here's another example with 156 characters, also ideal:
+
+```
+description: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
 ```
 
 ## Summary
