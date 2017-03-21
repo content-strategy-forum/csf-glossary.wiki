@@ -5,12 +5,14 @@ Use this template to start new glossary definition files. It will be updated whe
 * [Template code](#template-code)
 * [Change explanations](#change-explanations)
     * [Top matter](#top-matter)
-    * [Human-readable title](#human-readable-title)
+        * [Category](#category)
+        * [Title](#title)
+        * [Description](#description)
     * [Summary](#summary)
     * [Contributing authors and affiliations](#contributing-author-affiliations)
-        * [Author names](#author-names)
-        * [Author affiliations](#author-affilations)
-    * [Main definition](#main-defintion)
+        * [Names](#names)
+        * [Affiliations](#affiliations)
+    * [Main definition](#main-definition)
         * [Primary explanation](#primary-explanation)
         * [Examples](#examples)
         * [Figure](#figure)
@@ -35,24 +37,26 @@ To use the template, do the following:
 ```
 ---
 layout: definition
-category: ignore
-published: false
-title: Term name
-description: A short meta-description here (255 characters max).
+category: 
+title: 
+description:
+published: false 
 ---
 
-# Term name
+<!-- SUMMARY -->
 
 <section class="summary">
 
-## Summary
+A one-paragraph summery of the definition. Keep it short and high-level.
 
-**_A one-paragraph summery of the definition. Keep it short and high-level._**
-
+<!-- CONTRIBUTING AUTHORS -->
 <span class="authors">
+
 Contributing authors: First Last<sup id="#affil-1">1</sup>, First Last<sup id="#affil-2">1</sup>, etc.
+
 </span>
 
+<!-- CONTRIBUTING AUTHOR AFFILIATIONS -->
 <span class="affiliations">
 
 * <sup id="affil-1">1</sup> Entity Name
@@ -62,24 +66,26 @@ Contributing authors: First Last<sup id="#affil-1">1</sup>, First Last<sup id="#
 </span>
 </section>
 
-<!-- primary explanation -->
+<!-- PRIMARY PARAGRAPH(S) OF DEFINITION -->
 
 First para for primary term explanation. Expand as needed.[^1] Create new paras as needed. Key sentence for adding the first footnote reference number.
 
-<!-- examples -->
+<!-- EXAMPLE PARAGRAPH(S) -->
 
 First para for term examples.[^2] 
 
-<!-- figure -->
+<!-- FIGURE -->
 
 <figure>
 
-![Alt text](/images/file-name.png)
+![Alt text](/assets/images/placeholder.png)
 
-<figcaption>Caption for figure. (Source: xxx)</figcaption>
+<figcaption>
+A placeholder diagram having a mysterious nature. (Source: CSF, for use with UX Content Glossary project.)
+</figcaption>
 </figure>
 
-<!-- synonymous terms -->
+<!-- SYSNONYMOUS TERMS PARAGRAPH(S), IF ANY -->
 
 First para for first synonymous term explanation. Key sentence for adding the second footnote reference number.[^3]
 
@@ -96,51 +102,57 @@ First para for first synonymous term explanation. Key sentence for adding the se
 
 # Change explanations
 
-All of the YAML top matter, HTML, and most of the Markdown is already in place. You only have to edit the content areas, and use whatever little bit of Markdown you want in your own paragraphs, which will probably be nothing more than _italic_, **bold**, and links. (See [[Glossary Markdown cheatsheet]], if needed.)
+Everywhere you need to edit something in your file is describe in the following sections, from top to bottom of file. You only have to edit the content areas as decribed, and use whatever little bit of Markdown you want in your own paragraphs, which is probably not much, if anything. (Refer to the [[Glossary Markdown cheatsheet]], if needed.)
 
-Everywhere you need to edit something, top to bottom, is detailed in the following sections.
+The template structure demarcated with HTML comments in all-caps to guide you along (`<!-- SUMMARY -->`, `<!-- CONTRIBUTING AUTHORS -->`, etc.). Remove all of these comment lines from your draft _after_ (and only if) you provide initial definition copy, as they are not needed or desired in the file in order to be **production ready**. If you do not add your own copy right away, leave them in place to help guide the next person.
 
-## Top matter
+## YAML Front Matter
 
-At the top of the template is the YAML "top matter". This is short notation for things that are necessary at the production end.
+At the top of the template is the [YAML](http://yaml.org/) Front Matter. YAML is "a human friendly data serialization standard for all programming languages." In our case, it's part of templating system of GitHub Pages and Jekyll to make the repository function as a flat-file backend to the production frontend.
 
-Writers (and/or copy editors) only need to edit the **title** and **description** pieces, as follows:
+You don't have to know YAML, you just have to fill in the blanks for the **category**, **title**, and **description** lines.
 
-* `title:` Replace `Term name` with the actual term name you're starting the draft for.
-* `description:` Add a short meta-description as indicated. 
+### Category
 
-In case you want to know what they all mean:
+Refer to the [[Glossary taxonomy]] for the available category options, and add the most appropriate one. 
 
-1. `layout:` = The design layout used for the given page, as determined by design team. For definition articles, this will _always_ be "definition". (The main index will use "index".)
-1. `category:` = The name for whatever category the term belongs to. But we may not actually use this, so editors should ignore it for now. If we ever think to structure glossary terms by different category types of whatever nature, this is where that would be relevant.
-1. `published:` = A `true` or `false` switch (not a date value), used as follows:
-    * `true` when the file's associated issue has the **production ready** label. (See [[Using issues]] and [[Using issue labels]].)
-    * `false` anytime before being production ready, which is not a writer's determination to make. 
-1. `title:` = The value for the `<title>` tag.
-1. `description:` = The value for the `content=""` attribute in the  <meta name="description"> tag.
-  
-## Human-readable title
-
-Right after top matter is the web page's human-readable title, which provides the web file's `<h1>` header:
+For example:
 
 ```
-# Term name
+category: backend strategy
 ```
 
-Replace `Term name` with the term you're starting. Additional notes:
+If you're not sure on this one, just leave the category blank. A technical editor will get it later when the `published` value is changed.
 
-* Use sentence-case only! If we ever want to use capital-case, we'll force the appearance using CSS.
-* The term name used here should exactly match the value added in the `title:` of top matter above.
+### Title
+
+The title is the name of the term your staring the definition file for. The  value is used in various output locations, including the page `<title>` for machine reasons, the `<h1>` header for human reasons, and so forth. 
+
+Use sentence-case, and no punctuation. For example:
+
+```
+title: Pair writing
+``` 
+
+### Description
+
+The description should be 1–3 sentences, but not more than a 160 characters in total length ([155 characters is recommended](https://moz.com/learn/seo/meta-description)). The description is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+
+For example, this description has 131 characters, so it's within an ideal size:
+
+```
+description:` A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
+```
 
 ## Summary
 
-For the actual summary, simply change the temporary text as indicated (leave the surrounding Markdown syntax):
+The summary is a short (single paragraph) version of the full definition, without examples, figures, or mention of synonymous terms. Nor should there be any footnote references or numbers added here. Generic and concise. It should be slightly more explanatory than the meta-description above, but not more than 3-5 sentences.
+
+Replace the placeholder text with your own copy:
 
 ```
-**_A one-paragraph summery of the definition. Keep it short and high-level._**
+A one-paragraph summery of the definition. Keep it short and high-level.
 ```
-
-The summary should be relatively short. It can be longer than the meta-description, but not more than 3–5 concise sentences.
 
 ## Contributing authors and affiliations
 
@@ -148,15 +160,15 @@ You will add your name and affiliation only. The name order is dictated by the o
 
 Do not add your name and affiliation if you do not contribute any copy to the definition. Just creating a blank draft file does not count for getting author credit.
 
-### Author names
+### Names
 
-In the following line, replace `First Last` with your own name:
+For the following line, replace _only_ the `First Last` piece with your own name. Be careful not to remove any of the HTML markup that follows it, including the first `<`:
 
 ```
 Contributing authors: First Last<sup id="#affil-1">1</sup>
 ```
 
-### Author affiliation
+### Affiliations
 
 In the associated affiliation line, edit the `Entity Name` and `url` parts of the Markdown link:
 
@@ -171,16 +183,14 @@ Notes:
 
 ## Main definition
 
-The body of the definition should be written a particular linear structure in mind. Not every definition has to have every element in the structure, but elements should be in this described order when available and appropriate. 
-
-The structure is noted in the template by HTML comment lines (e.g. `<!-- primary explanation -->). Remove all of these comment lines from your draft **if/when** you provide initial definition copy, as they are not needed or desired in the file in order to be **production ready**.
-
-The structure is:
+The body of the definition should be written with a particular linear order, as follows:
 
 1. Primary term explanation.
 2. One or two real-world examples of term topic exhibited (references should be provided).
 3. [optional] A figure (diagram, chart, model...) that corresponds with the general definition or one of the examples. A figure should only be added if appropriate for the given definition. Some definitions won't need one.
 4. Explanation of synonymous terms (i.e. the related terms in the index that redirect to the current primary definition); subtle distinctions or conditions of use versus primary term, their histories/contexts of use, and/or whatever else might be relevant and educational.
+
+Not every definition has to have every element in the structure, but elements should be in this order when available and appropriate.
 
 ### Primary explanation
 
@@ -204,14 +214,14 @@ Examples will definitely require a source reference in the footnotes; one per ea
 
 Managers have the responsibility to create custom figures for all definitions that are suited to using a figure at all. There are several reasons we choose this direction on this project:
 
-1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. By creating our own, we remove that task, and the figures adopt the licensing rights of the glossary (see [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md)).
+1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. We skip that seek-and-ask step by creating our own, and thus all figures adopt the licensing rights of the glossary automatically. (See [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md).)
 2. It gives a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
 3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
-4. It reduces the collaborative steps needed to otherwise make decisions about figures and keep issues updated in the process.
+4. It simplifies the collaborative process around figure decisions, and keep issues updated in the process.
 
 This means you need to make an initial call about whether the definition could benefit from a figure or not. Some definitions can benefit, and figure ideas are easily imagined. Others don't really need figures at all.
 
-If you think a figure is NOT needed, simply remove the entire block of figure markup from the file, from opening to closing `<figure>` tags:
+If you think a figure is NOT needed, simply remove the entire block of figure markup from opening to closing `<figure>` tags:
 
 ```
 <figure>
