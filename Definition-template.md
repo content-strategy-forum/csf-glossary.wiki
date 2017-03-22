@@ -197,7 +197,7 @@ Do not mention examples, figures, or synonymous terms in the summary. Nor should
 For example:
 
 ```
-summary-50words: Your own summary text goes here.
+summary: Your own summary text goes here.
 ```
 
 ### figname, figalt and figcaption
