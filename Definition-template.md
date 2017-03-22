@@ -11,10 +11,11 @@ This template and explanatory information will be updated whenever improvements 
 * [Template markup](#template-markup)
 * [Change explanations](#change-explanations)
     * [YAML Front Matter](#yaml-front-matter)
-        * [category](#category)
         * [title](#title)
-        * [description-155chars](#description-155chars)
-        * [summary-50words](#summary-50words)
+        * [category](#category)
+        * [tags](#tags)
+        * [description](#description)
+        * [summary](#summary)
         * [figname, figalt and figcaption](#figname-figalt-and-figcaption)
     * [Contributing authors and affiliations](#contributing-author-affiliations)
         * [Names](#names)
@@ -43,15 +44,25 @@ To use the template, do the following:
 
 ```
 ---
-published: false
+published: true
 layout: definition
-category: 
-title:
- 
-description-155chars:
 
-summary-50words:
+##The term name.
+title: User story
 
+##Can term be categorized? If so, add it. 
+category: frontend strategy 
+
+##Use tags to indicate lateral relationships.
+tags: [writing, planning]
+
+##Descriptions must be 160 characters (ideally 155) max. 
+description: A user story is a content planning technique that helps writers produce copy in relation to user needs.
+
+##Summary should be 50 words (give or take a few) max.
+summary: 
+
+##Figure elements needed when figure is used (managers use only).
 figname: 
 figalt:
 figcaption: 
@@ -127,11 +138,7 @@ You don't have to know YAML, you just have to add content values where Front Mat
 
 The Front Matter elements you need to provide content for are describe next.
 
-### Category
-
-Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
-
-### Title
+### title
 
 The `title` is the name of the term your starting the definition file for. The value is used in various output locations, including the page `<title>` for machines, the `<h1>` header for humans, and so forth. 
 
@@ -139,29 +146,49 @@ Use sentence-case, and no punctuation. For example:
 
 ```
 title: Pair writing
-``` 
+```
 
-### description-155chars
+### category
 
-The `description-155chars` value is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
 
-The description should be 1–3 sentences, but not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation of text in search results (which is why we label the tag as such to remind you).
+### tags
+
+Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
+
+But, when adding tags, add a single tag like this:
+
+```
+tags: tag
+```
+
+And add multiple tags like this:
+
+```
+tags: [tag1, tag2, tag3, etc]
+```
+
+### description
+
+The `description` value is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+
+The description should be 1–3 sentences, but not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation of text in search results.
 
 For example, the following description has 130 characters, so it's well within an ideal size:
 
 ```
-description-155chars: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
+description: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
 ```
 
 And here's another example with 156 characters, also ideal (remember, 160 chars max):
 
 ```
-description-155chars: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
+description: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
 ```
 
-### summary-50words
+### summary
 
-The `summary-50words` value is used at the top of the definition pages, and may also be used later when filtering definition articles by categories and/or tags as title/summary lists.
+The `summary` value is used at the top of the definition pages, and may also be used later when filtering definition articles by categories and/or tags as title/summary lists.
 
 The summary should be a single paragraph not more than about 50 words, give or take. The summary should be slightly more explanatory than the description above, but much less detailed than the full definition. 
 
