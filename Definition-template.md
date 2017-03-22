@@ -133,7 +133,7 @@ Skip this one for now. Leave it blank. We'll come back to grouping and tagging t
 
 ### Title
 
-The `title:` is the name of the term your starting the definition file for. The value is used in various output locations, including the page `<title>` for machines, the `<h1>` header for humans, and so forth. 
+The `title` is the name of the term your starting the definition file for. The value is used in various output locations, including the page `<title>` for machines, the `<h1>` header for humans, and so forth. 
 
 Use sentence-case, and no punctuation. For example:
 
@@ -143,9 +143,9 @@ title: Pair writing
 
 ### description-155chars
 
-The `description-155chars:` should be 1–3 sentences, but not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation of text in search results (which is why we label the tag as such to remind you). 
+The `description-155chars` value is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
 
-The description is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+The description should be 1–3 sentences, but not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation of text in search results (which is why we label the tag as such to remind you).
 
 For example, the following description has 130 characters, so it's well within an ideal size:
 
@@ -161,7 +161,11 @@ description-155chars: Short strings of text (1-5 words) used in digital interfac
 
 ### summary-50words
 
-The `summary-50words:` a single paragraph about 3-5 sentences, or about 50 words, give or take. It should be slightly more explanatory than the description above, but much less detailed than the full definition. Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any footnote references or numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS. 
+The `summary-50words` value is used at the top of the definition pages, and may also be used later when filtering definition articles by categories and/or tags as title/summary lists.
+
+The summary should be a single paragraph not more than about 50 words, give or take. The summary should be slightly more explanatory than the description above, but much less detailed than the full definition. 
+
+Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any footnote references or numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS.
 
 For example:
 
