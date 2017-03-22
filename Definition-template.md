@@ -129,7 +129,7 @@ The Front Matter elements you need to provide content for are describe next.
 
 ### Category
 
-Skip this one for now — leave it blank. [[Term categories and tags]] are a later development. This information will update when functionally ready.
+Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
 
 ### Title
 
