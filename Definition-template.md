@@ -234,6 +234,8 @@ Either way, leave the 3 YAML Front Matter items blank.
 
 ## Contributing authors and affiliations
 
+[See this article in Nature](http://www.nature.com/nature/journal/v453/n7193/abs/nature06937.html), as an example of the author/affiliation structure we're aiming for.
+
 Add your name and affiliation only. The name order is dictated by the order contributions are made to the draft. If you're starting the draft and the definition, your name is first in the contributions list. The next contributor is second, and so on. 
 
 Do not add your name and affiliation if you do not contribute any copy to the definition. Just creating a blank draft file does not count for getting author credit.
