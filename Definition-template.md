@@ -1,14 +1,21 @@
-Use this template to start new glossary definition files. It will be updated whenever adjustment are made in relation to production objectives. Using the template assumes you've already [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository), [found your text editor](https://github.com/content-strategy-forum/csf-glossary/wiki/Find-a-good-text-editor), have read about [[routine contributions]], know what is meant by [[Using issues]] and [[Using issue labels]], and have made sure that an term issue exists for the definition file you're starting (if not create the issue first).
+Use this template to start a new glossary definition file. Make sure a term issue exists for the definition before starting. If no issue exists, start one first [[Using issues]] and [[Using issue labels]]. 
+
+You do not have to finish an entire definition. You don't even have to write any copy at first, just starting the draft file, if it's missing, is enough. Or you can start the definition copy and leave some work for others to do. This will likely be necessary for some things, like examples, references, and figures. Remember this is a collaborative project. Others might have their own insights. This is what collaboration is for.
+
+Using the template assumes you've already [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository), [found a trusty text editor](https://github.com/content-strategy-forum/csf-glossary/wiki/Find-a-good-text-editor), and have read about [[routine contributions]]. By wading through that information you're better equipped to dive in.   
+
+This template and explanatory information will be updated whenever improvements are made to it. 
 
 **On this page:**
 
-* [Template code](#template-code)
+* [Template markup](#template-markup)
 * [Change explanations](#change-explanations)
-    * [Top matter](#top-matter)
-        * [Category](#category)
-        * [Title](#title)
-        * [Description](#description)
-    * [Summary](#summary)
+    * [YAML Front Matter](#yaml-front-matter)
+        * [category](#category)
+        * [title](#title)
+        * [description-155chars](#description-155chars)
+        * [summary-50words](#summary-50words)
+        * [figname, figalt and figcaption](#figname-figalt-and-figcaption)
     * [Contributing authors and affiliations](#contributing-author-affiliations)
         * [Names](#names)
         * [Affiliations](#affiliations)
@@ -24,7 +31,7 @@ Use this template to start new glossary definition files. It will be updated whe
             * [Reference system and format](#reference-system-and-format)
 * [Issue label updates](#issue-label-updates)
 
-# Template code
+# Template markup
 
 To use the template, do the following: 
 
@@ -36,64 +43,70 @@ To use the template, do the following:
 
 ```
 ---
+published: false
 layout: definition
 category: 
-title: 
-description:
-published: false 
+title:
+ 
+description-155chars:
+
+summary-50words:
+
+figname: 
+figalt:
+figcaption: 
 ---
 
-<!-- SUMMARY -->
+# {{page.title}}
 
-<section class="summary">
+<p class="summary">{{page.summary-50words}}</p>
 
-A one-paragraph summery of the definition. Keep it short and high-level.
-
-<!-- CONTRIBUTING AUTHORS -->
-<span class="authors">
-
-Contributing authors: First Last<sup id="#affil-1">1</sup>, First Last<sup id="#affil-2">1</sup>, etc.
-
-</span>
-
-<!-- CONTRIBUTING AUTHOR AFFILIATIONS -->
-<span class="affiliations">
-
-* <sup id="affil-1">1</sup> Entity Name
-* <sup id="affil-2">2</sup> Entity Name
-* etc
-
-</span>
+<section class="contributors">
+	<ul class="authors nomark">
+		<li>First Last<sup id="#affil-1">1</sup></li>
+		<li>First Last<sup id="#affil-2">1</sup></li>
+		<li>Et Cetera<sup id="#affil-2">1</sup></li>
+	</ul>
+	<ol class="affiliations nomark">
+		<li id="affil-1"><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
+		<li id="affil-2"><sup>2</sup> <a href="https://domain.tld">Affiliation Name</a></li>
+		<li id="affil-2"><sup>2</sup> <a href="https://domain.tld">Et Cetera</a></li>
+	</ol>
 </section>
 
 <!-- PRIMARY PARAGRAPH(S) OF DEFINITION -->
 
-First para for primary term explanation. Expand as needed.[^1] Create new paras as needed. Key sentence for adding the first footnote reference number.
+First para for primary term's explanation. Add the footnote reference number 
+on the most applicable sentence related to referenced source.[^1] 
 
-<!-- EXAMPLE PARAGRAPH(S) -->
+Or simply use the reference number at the end of a full paragraph, if appropriate.[^2]
 
-First para for term examples.[^2] 
+Use multiple paragraphs if needed.[^3]
 
-<!-- FIGURE -->
+<!-- REAL-WORLD EXAMPLE(S) -->
 
+Use a new paragraph for each real-world example. Each example must reference a source.[^4] 
+
+A given example can have more than one paragraph, of course.  
+
+<!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
 <figure>
-
-![Alt text](/assets/images/placeholder.png)
-
-<figcaption>
-A placeholder diagram having a mysterious nature. (Source: CSF, for use with UX Content Glossary project.)
-</figcaption>
+	<img alt="{{page.figalt}}" src="https://content-strategy-forum.github.io/csf-glossary/assets/images/{{page.figname}}.png">
+	<figcaption>
+		{{page.figcaption}} (Source: CSF, specifically for use with UX Content Glossary project.)
+	</figcaption>
 </figure>
 
 <!-- SYSNONYMOUS TERMS PARAGRAPH(S), IF ANY -->
 
-First para for first synonymous term explanation. Key sentence for adding the second footnote reference number.[^3]
+Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.[^5] 
 
-<!-- FOOTNOTES -->
+A given example can have more than one paragraph, of course.[^6]
 
-***
+<!-- FOOTNOTES REFERENCES -->
+<hr class="footnotes">
 
-[^1]: F. Last, _[Title of article](url)_, Name of site, Blog, DD Month YYYY, (accessed Month DD, YYYY).
+[^1]: F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
 
 [^2]: Et cetera
 
@@ -108,25 +121,19 @@ The template structure demarcated with HTML comments in all-caps to guide you al
 
 ## YAML Front Matter
 
-At the top of the template is the [YAML](http://yaml.org/) Front Matter. YAML is "a human friendly data serialization standard for all programming languages." In our case, it's part of templating system of GitHub Pages and Jekyll to make the repository function as a flat-file backend to the production frontend.
+At the top of the template is the [YAML](http://yaml.org/) Front Matter. YAML is "a human friendly data serialization standard for all programming languages." In our case, it's part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the production frontend. 
 
-You don't have to know YAML, you just have to fill in the blanks for the **category**, **title**, and **description** lines.
+You don't have to know YAML, you just have to add content values where Front Matter elements are blank, when appropriate. The values you add are dynamically inserted in templates when pages are built at the production end. This makes it very easy to work on glossary definition files without wading through HTML unnecessarily.
+
+The Front Matter elements you need to provide content for are describe next.
 
 ### Category
 
-Refer to the [[Glossary taxonomy]] for the available category options, and add the most appropriate one. 
-
-For example:
-
-```
-category: backend strategy
-```
-
-If you're not sure on this one, just leave the category blank. A technical editor will get it later when the `published` value is changed.
+Skip this one for now — leave it blank. [[Term categories and tags]] are a later development. This information will update when functionally ready.
 
 ### Title
 
-The title is the name of the term your staring the definition file for. The  value is used in various output locations, including the page `<title>` for machine reasons, the `<h1>` header for human reasons, and so forth. 
+The `title:` is the name of the term your starting the definition file for. The value is used in various output locations, including the page `<title>` for machines, the `<h1>` header for humans, and so forth. 
 
 Use sentence-case, and no punctuation. For example:
 
@@ -134,62 +141,93 @@ Use sentence-case, and no punctuation. For example:
 title: Pair writing
 ``` 
 
-### Description
+### description-155chars
 
-The description should be 1–3 sentences, but not more than a 160 characters in total length ([155 characters is recommended](https://moz.com/learn/seo/meta-description) to avoid any truncation of text). The description is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+The `description-155chars:` should be 1–3 sentences, but not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation of text in search results (which is why we label the tag as such to remind you). 
+
+The description is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
 
 For example, the following description has 130 characters, so it's well within an ideal size:
 
 ```
-description: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
+description-155chars: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
 ```
 
-And here's another example with 156 characters, also ideal:
+And here's another example with 156 characters, also ideal (remember, 160 chars max):
 
 ```
-description: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
+description-155chars: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
 ```
 
-## Summary
+### summary-50words
 
-The summary is a short (single paragraph) version of the full definition, without examples, figures, or mention of synonymous terms. Nor should there be any footnote references or numbers added here. Generic and concise. It should be slightly more explanatory than the meta-description above, but not more than 3-5 sentences.
+The `summary-50words:` a single paragraph about 3-5 sentences, or about 50 words, give or take. It should be slightly more explanatory than the description above, but much less detailed than the full definition. Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any footnote references or numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS. 
 
-Replace the placeholder text with your own copy:
+For example:
 
 ```
-A one-paragraph summery of the definition. Keep it short and high-level.
+summary-50words: Your own summary text goes here.
 ```
+
+### figname, figalt and figcaption
+
+When a figure is used in a definition, it must be done in conjunction with `figname`, `figalt`, and `figcaption` elements in the Front Matter. However, figures are a special situation in the collaborative workflow. Managers have the responsibility to create custom figures for all glossary definitions, if/when a figure is needed at all. At that time, managers will also add the necessary figure Front Matter values too. 
+
+We follow this process for several reasons:
+
+1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. We skip that seek-and-ask step by creating our own, and thus all figures adopt the licensing rights of the glossary automatically. (See [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md).)
+2. It gives a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
+3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
+4. It simplifies the collaborative process around figure decisions, and keep issues updated in the process.
+
+Some definitions can benefit from figures, and figure concept ideas are easily imagined. Others definitions don't need figures at all, or at least they are not critical to understanding (though they could be a nice finishing touch). 
+
+You can help make the initial call about whether the definition could benefit from a figure or not...
+
+If you think a figure _is_ needed, or could benefit from having one, then:
+
+1. Leave the figure markup in place, 
+2. move to the synonymous terms and footnotes areas, and 
+3. address the figure in the term's issue as explained in the last section of this page.
+
+If you think a figure is _not_ needed, then remove the entire block of figure markup from your file, from the related HTML comment to closing `</figure>` tag, as indicated here:
+
+```
+<!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
+<figure>
+...
+</figure>
+```
+
+Either way, leave the 3 YAML Front Matter items blank.
 
 ## Contributing authors and affiliations
 
-You will add your name and affiliation only. The name order is dictated by the order contributions are made to the draft. If you're starting the draft and the definition, your name is first in the contributions list. The next contributor is second, and so on. 
+Add your name and affiliation only. The name order is dictated by the order contributions are made to the draft. If you're starting the draft and the definition, your name is first in the contributions list. The next contributor is second, and so on. 
 
 Do not add your name and affiliation if you do not contribute any copy to the definition. Just creating a blank draft file does not count for getting author credit.
 
 ### Names
 
-For the following line, replace _only_ the `First Last` piece with your own name. Be careful not to remove any of the HTML markup that follows it, including the first `<`:
+To add your name, replace `First Last` in the following line with your own first and last name. Be careful not to remove any of the surrounding HTML markup:
 
 ```
-Contributing authors: First Last<sup id="#affil-1">1</sup>
+<li>First Last<sup id="#affil-1">1</sup></li>
 ```
 
 ### Affiliations
 
-In the associated affiliation line, edit the `Entity Name` and `url` parts of the Markdown link:
+In the associated affiliation line, replace `https://domain.tld` with your affiliation website link, and replace `Affiliation Name` with the name of your affiliation:
 
 ```
-* <sup id="affil-1">1</sup> [Entity Name](url)
+<li id="affil-1"><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
 ```
 
-Notes:
-
-* Change the entity name to whatever the most prestigious entity is you have (company, university, personal website...). NO EMAILS OR SOCIAL MEDIA PROFILE LINKS. 
-* If you don't have an affiliation (a dubious sign of your credentials), skip this part and remove the superscript markup, `<sup id="#affil-1">1</sup>`, from next to your name in the contributing authors list.
+Use the most prestigious affiliation you can: 1) association, 2) company, 3) university, 4) personal website...). NO EMAILS OR SOCIAL MEDIA PROFILE LINKS.
 
 ## Main definition
 
-The body of the definition should be written with a particular linear order, as follows:
+The body of the definition should be written with a particular linear order:
 
 1. Primary term explanation.
 2. One or two real-world examples of term topic exhibited (references should be provided).
@@ -198,64 +236,51 @@ The body of the definition should be written with a particular linear order, as 
 
 Not every definition has to have every element in the structure, but elements should be in this order when available and appropriate.
 
+The footnote numbers in the template are arbitrary. You would change footnotes as copywriting requires. See Footnotes section later for more about required sources and using footnotes.
+
 ### Primary explanation
 
-Replace the following paragraph with your own copy. Note the the footnote number shown is arbitrary, as well in the other regions of the template definition body. You would change footnotes as copywriting requires. (See Footnotes section at bottom for more about required sources and using footnotes.)
+Replace the following paragraphs with your own copy.
 
 ```
-First para for primary term explanation. Expand as needed.[^1] Create new paras as needed. Key sentence for adding the first footnote reference number.
+First para for primary term's explanation. Add the footnote reference number on the most applicable sentence related to referenced source.[^1] 
+
+Or simply use the reference number at the end of a full paragraph, if appropriate.[^2]
+
+Use multiple paragraphs if needed.[^3]
 ```
 
 ### Examples
 
-Replace the following with your own copy. One paragraph my be enough for multiple examples, depending on how much you elaborate. Feel free to use a para per example if you like. (Again, the footnote number is arbitrary here.) 
+Replace the following paragraphs with your own copy for real-life examples, if you can. One paragraph my be enough for multiple examples, depending on how much you elaborate. Feel free to use a para per example if you like. (Again, the footnote number is arbitrary here.) 
 
 ```
-First para for term examples.[^2] 
+Use a new paragraph for each real-world example. Each example must reference a source.[^4] 
+
+A given example can have more than one paragraph, of course.
 ```
 
 Examples will definitely require a source reference in the footnotes; one per each different real-world example you mention. Please don't add examples but not an associated source of reference.
-
-### Figure
-
-Managers have the responsibility to create custom figures for all definitions that are suited to using a figure at all. There are several reasons we choose this direction on this project:
-
-1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. We skip that seek-and-ask step by creating our own, and thus all figures adopt the licensing rights of the glossary automatically. (See [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md).)
-2. It gives a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
-3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
-4. It simplifies the collaborative process around figure decisions, and keep issues updated in the process.
-
-This means you need to make an initial call about whether the definition could benefit from a figure or not. Some definitions can benefit, and figure ideas are easily imagined. Others don't really need figures at all.
-
-If you think a figure is NOT needed, simply remove the entire block of figure markup from opening to closing `<figure>` tags:
-
-```
-<figure>
-...
-</figure>
-```
-
-But if you think the definition could benefit from a figure of some sort, leave the figure markup in place and skip doing anything else with it for now. Move to the synonymous terms and footnotes areas, then see the important issue label updates as mentioned at bottom.
 
 ### Synonymous terms
 
 Synonymous terms refers to the terms that are similar in meaning to the primary term, but which did not win out (via collaborator debate and majority vote) as having the primary spot in the glossary. In this case, the terms are still added in the index, but redirects are provided to the primary term definition.
 
-To give those terms some lip service, without adding redundant definition files in the glossary, we explain them a bit in this final region of the primary term's body, according to the following "ifs":
+To give those terms some lip service, without adding redundant definition files in the glossary, we explain them a bit in this final region of the primary term's body. This part would obviously require some effort spent researching and reading about synonymous terms, in which case you should provide a footnote reference for each synonymous term you talk about.
+
+Develop this section according to the following "ifs":
 
 * If there are no synonymous terms, skip this part of the defintion. 
-* If there are only one or two and there's not much to say about them, then say what you can in a single paragraph. 
-* If there are 3 or more and/or a bit more can be said about each one, use a separate paragraph for each one.
+* If there are only one or two and there's not much to say about them, then say what you can in a single paragraph, and be sure to add source numbers for footnote references. 
+* If there are 3 or more and/or a bit more can be said about each one, use a separate paragraph for each one, again using references as expected.
 
-It doesn't have to be a lot. Don't add what isn't insightful or educational. Others might have their own insights. This is what collaboration is for.
-
-Replace the following text with your own copy (again, footnote number is arbitrary here). 
+Replace the following text with your own copy: 
 
 ```
-First para for first synonymous term explanation. Key sentence for adding the second footnote reference number.[^3]
-```
+Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.[^5] 
 
-This part would obviously require some effort spent researching and reading about synonymous terms, in which case you should provide a footnote reference for each synonymous term you talk about. 
+A given example can have more than one paragraph, of course.[^6]
+```
 
 ### Footnote references
 
