@@ -38,8 +38,8 @@ To use the template, do the following:
 1. Copy everything in the following code block.
 2. Paste it into your new draft definition file.
 3. Save the file in your clone repository.
-4. Make necessary file edits as explained after the code block.
-5. Make the necessary [issue label updates](#issue-label-updates) described at bottom of page. 
+4. Make whatever copy contributions you want, as explained further down in [Change explanations](#change-explanations).
+5. Make the necessary [Issue label updates](#issue-label-updates), as described at bottom of page. 
 
 ```
 ---
