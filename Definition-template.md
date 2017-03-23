@@ -12,7 +12,8 @@ This template and explanatory information will be updated whenever improvements 
 * [Change explanations](#change-explanations)
     * [YAML Front Matter](#yaml-front-matter)
         * [title](#title)
-        * [category](#category)
+        * [file-name](#file-name)
+        * [categories](#categories)
         * [tags](#tags)
         * [description](#description)
         * [summary](#summary)
@@ -47,17 +48,18 @@ To use the template, do the following:
 published: true
 layout: definition
 
-##The term name.
-title: User story
+##The term as title and file slug.
+title: 
+file-name:
 
 ##Can term be categorized? If so, add it. 
-category: frontend strategy 
+categories: 
 
 ##Use tags to indicate lateral relationships.
-tags: [writing, planning]
+tags:
 
 ##Descriptions must be 160 characters (ideally 155) max. 
-description: A user story is a content planning technique that helps writers produce copy in relation to user needs.
+description: 
 
 ##Summary should be 50 words (give or take a few) max.
 summary: 
@@ -148,7 +150,17 @@ Use sentence-case, and no punctuation. For example:
 title: Pair writing
 ```
 
-### category
+### file-name
+
+This is also the term name, but written as an hyphenated slug. This is used in the "draft" permlink back to the source file for the definition, which is in the footer of a given definition page.
+
+No capitalization and hyphens in place of spaces. For example:
+
+```
+file-name: pair-writing
+```
+
+### categories
 
 Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
 
