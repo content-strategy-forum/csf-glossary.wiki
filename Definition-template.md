@@ -73,7 +73,7 @@ figcaption:
 <p class="summary">{{page.summary-50words}}</p>
 
 <section class="contributors">
-	<ul class="authors nomark">
+	<ul class="authors wrap nomark">
 		<li>First Last<sup id="#affil-1">1</sup></li>
 		<li>First Last<sup id="#affil-2">1</sup></li>
 		<li>Et Cetera<sup id="#affil-2">1</sup></li>
