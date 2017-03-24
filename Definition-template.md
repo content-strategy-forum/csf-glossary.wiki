@@ -58,10 +58,10 @@ categories:
 ##Use tags to indicate lateral relationships.
 tags:
 
-##Descriptions must be 160 characters (ideally 155) max. 
+##Must be 160 characters max (ideally 155). 
 description: 
 
-##Summary should be 50 words (give or take a few) max.
+##Should be 50 words max, give or take a few.
 summary: 
 
 ##Figure elements needed when figure is used (managers use only).
@@ -72,33 +72,33 @@ figcaption:
 
 # {{page.title}}
 
-<p class="summary">{{page.summary-50words}}</p>
+<p class="summary">{{page.summary}}</p>
 
 <section class="contributors">
 	<ul class="authors wrap nomark">
-		<li>First Last<sup id="#affil-1">1</sup></li>
-		<li>First Last<sup id="#affil-2">1</sup></li>
-		<li>Et Cetera<sup id="#affil-2">1</sup></li>
+		<li>First Last<sup>1</sup></li>
+		<li>First Last<sup>2</sup></li>
+		<li>Et Cetera<sup>3</sup></li>
 	</ul>
 	<ol class="affiliations nomark">
-		<li id="affil-1"><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
-		<li id="affil-2"><sup>2</sup> <a href="https://domain.tld">Affiliation Name</a></li>
-		<li id="affil-2"><sup>2</sup> <a href="https://domain.tld">Et Cetera</a></li>
+		<li><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
+		<li><sup>2</sup> <a href="https://domain.tld">Affiliation Name</a></li>
+		<li><sup>3</sup> <a href="https://domain.tld">Et Cetera</a></li>
 	</ol>
 </section>
 
 <!-- PRIMARY PARAGRAPH(S) OF DEFINITION -->
 
 First para for primary term's explanation. Add the footnote reference number 
-on the most applicable sentence related to referenced source.[^1] 
+on the most applicable sentence related to referenced source.<sup class="ref">1</sup> 
 
-Or simply use the reference number at the end of a full paragraph, if appropriate.[^2]
+Or simply use the reference number at the end of a full paragraph, if appropriate.<sup class="ref">2</sup>
 
-Use multiple paragraphs if needed.[^3]
+Use multiple paragraphs if needed.<sup class="ref">3</sup>
 
 <!-- REAL-WORLD EXAMPLE(S) -->
 
-Use a new paragraph for each real-world example. Each example must reference a source.[^4] 
+Use a new paragraph for each real-world example. Each example must reference a source.<sup class="ref">4</sup> 
 
 A given example can have more than one paragraph, of course.  
 
@@ -112,18 +112,24 @@ A given example can have more than one paragraph, of course.
 
 <!-- SYSNONYMOUS TERMS PARAGRAPH(S), IF ANY -->
 
-Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.[^5] 
+Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.<sup class="ref">5</sup> 
 
-A given example can have more than one paragraph, of course.[^6]
+A given example can have more than one paragraph, of course.<sup class="ref">6</sup>
 
 <!-- FOOTNOTES REFERENCES -->
 <hr class="footnotes">
 
-[^1]: F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
-
-[^2]: Et cetera
-
-[^3]: Et cetera
+<ol class="references nomark">
+	<li><sup>1</sup>
+		F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
+	</li>
+	<li><sup>2</sup>
+		F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
+	</li>
+	<li><sup>3</sup>
+		Et cetera
+	</li>
+</ol>
 ```
 
 # Change explanations
@@ -257,7 +263,7 @@ Do not add your name and affiliation if you do not contribute any copy to the de
 To add your name, replace `First Last` in the following line with your own first and last name. Be careful not to remove any of the surrounding HTML markup:
 
 ```
-<li>First Last<sup id="#affil-1">1</sup></li>
+<li>First Last<sup>1</sup></li>
 ```
 
 ### Affiliations
@@ -265,7 +271,7 @@ To add your name, replace `First Last` in the following line with your own first
 In the associated affiliation line, replace `https://domain.tld` with your affiliation website link, and replace `Affiliation Name` with the name of your affiliation:
 
 ```
-<li id="affil-1"><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
+<li><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
 ```
 
 Use the most prestigious affiliation you can: 1) association, 2) company, 3) university, 4) personal website...). NO EMAILS OR SOCIAL MEDIA PROFILE LINKS.
@@ -275,24 +281,25 @@ Use the most prestigious affiliation you can: 1) association, 2) company, 3) uni
 The body of the definition should be written with a particular linear order:
 
 1. Primary term explanation.
-2. One or two real-world examples of term topic exhibited (references should be provided).
-3. [optional] A figure (diagram, chart, model...) that corresponds with the general definition or one of the examples. A figure should only be added if appropriate for the given definition. Some definitions won't need one.
-4. Explanation of synonymous terms (i.e. the related terms in the index that redirect to the current primary definition); subtle distinctions or conditions of use versus primary term, their histories/contexts of use, and/or whatever else might be relevant and educational.
+2. [If possible] One or two real-world examples of term topic exhibited (references should be provided).
+3. [If appropriate] A figure (diagram, chart, model...) that corresponds with the general definition or one of the examples. A figure should only be added if appropriate for the given definition. Some definitions won't need one.
+4. [If appropriate] Explanation of synonymous terms (i.e. the related terms in the index that redirect to the current primary definition); subtle distinctions or conditions of use versus primary term, their histories/contexts of use, and/or whatever else might be relevant and educational.
 
 Not every definition has to have every element in the structure, but elements should be in this order when available and appropriate.
 
-The footnote numbers in the template are arbitrary. You would change footnotes as copywriting requires. See Footnotes section later for more about required sources and using footnotes.
+The HTML `<sup>...</sup>` are necessary for adding inline reference numbers for footnots, but the numbers you see in the  following examples are arbitrary. You would change footnotes as copywriting requires. See Footnotes section later for full details about required sources and using footnotes.
 
 ### Primary explanation
 
 Replace the following paragraphs with your own copy.
 
 ```
-First para for primary term's explanation. Add the footnote reference number on the most applicable sentence related to referenced source.[^1] 
+First para for primary term's explanation. Add the footnote reference number 
+on the most applicable sentence related to referenced source.<sup class="ref">1</sup> 
 
-Or simply use the reference number at the end of a full paragraph, if appropriate.[^2]
+Or simply use the reference number at the end of a full paragraph, if appropriate.<sup class="ref">2</sup>
 
-Use multiple paragraphs if needed.[^3]
+Use multiple paragraphs if needed.<sup class="ref">3</sup>
 ```
 
 ### Examples
@@ -300,7 +307,7 @@ Use multiple paragraphs if needed.[^3]
 Replace the following paragraphs with your own copy for real-life examples, if you can. One paragraph my be enough for multiple examples, depending on how much you elaborate. Feel free to use a para per example if you like. (Again, the footnote number is arbitrary here.) 
 
 ```
-Use a new paragraph for each real-world example. Each example must reference a source.[^4] 
+Use a new paragraph for each real-world example. Each example must reference a source.<sup class="ref">4</sup> 
 
 A given example can have more than one paragraph, of course.
 ```
@@ -322,9 +329,9 @@ Develop this section according to the following "ifs":
 Replace the following text with your own copy: 
 
 ```
-Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.[^5] 
+Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.<sup class="ref">5</sup> 
 
-A given example can have more than one paragraph, of course.[^6]
+A given example can have more than one paragraph, of course.<sup class="ref">6</sup>
 ```
 
 ### Footnote references
@@ -341,7 +348,7 @@ The more references the better per definition, and especially for the primary re
 
 Real-life examples: It's expected you'll have only 1 reference for each real-life example, since such examples are typically unique instances. 
 
-Synonymous terms: It's quite feasible that multiple references exist for a given term. In that case, judge it this way: 2 refs are better than 1, but 4 refs are probably too many.
+Synonymous terms: It's quite feasible that multiple references exist for a given term. In that case, judge it this way: 2 refs are better than 1, but 4 refs are probably too many. Pick the best sources.
 
 #### Choosing references 
 
@@ -351,7 +358,9 @@ Also, regardless of what the source is or how reputable the author, if the sourc
 
 #### Applying references
 
-References will be handled as footnotes using Markdown syntax. The inline reference numbers follow this notation, `[^n]`, where `n` is the number in sequence. The footnotes themselves begin with this notation, `[n]:`, where `n` matches the inline number, followed by the source reference information.
+References will be handled using regular HTML, which is necessary for adding semantic attributes. The inline reference numbers follow this notation, `<sup class="ref">n</sup>`. You only have to change `n`, which is the number in sequence as you add sources. 
+
+The footnotes themselves begin with this notation, `<sup>n</sup>`, where `n` matches the inline number, followed by the source reference information.
 
 Add the inline numbers to the most applicable sentences in your copy for which the source information applies. If source information applies the entire paragraph, then add the number to the end of the last sentence.
 
@@ -364,13 +373,17 @@ We also have to settle on a given format, because even within Oxford there are d
 When a resource is available online — the actual source, not just the container (e.g. book site) — put the source URL on the _title of article_ and make it italic instead of wrapped in single-quotes. This is likely common in our case for web articles, as accounted for in the template:
 
 ```
-[n]: F. Last, _[Title of article](url)_, Name of site, Blog, DD Month YYYY, (accessed Month DD, YYYY).
+<li><sup>1</sup>
+	F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
+</li>
 ```
 
 Sometimes a website has a name for its blog column too (e.g. 'The Diviner'). In that case, use:
 
 ```
-[n]: F. Last, _[Title of article](url)_, Name of site, Name of blog, DD Month YYYY, (accessed Month DD, YYYY).
+<li><sup>1</sup>
+	F. Last, _[Title of article](url)_, Name of site, Name of blog, DD Month YYYY, (accessed Month DD, YYYY).
+</li>
 ```
 
 # Issue label updates
