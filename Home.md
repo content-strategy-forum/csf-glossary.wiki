@@ -1,6 +1,6 @@
 # UX Content Glossary Collaboration Documentation
 
-This wiki aims to describe everything you need to know about the glossary project. (_A-hem!_ Usable wiki docs can be a challenge to construct, especially when navigation features are limited, as they are here. If you have suggestions, please speak up. Or, feel free to help move it to perfection.
+This wiki aims to describe everything you need to know about the glossary project. (_A-hem!_ Usable wiki docs can be a challenge to construct, especially when navigation features are limited, as they are here. If you have suggestions, please speak up. Or, feel free to help move it to perfection.)
 
 ## Project overview
 
