@@ -1,4 +1,4 @@
-# Project overview
+# UX Content Glossary Collaboration Documentation
 
 Get the big picture perspective:
 
@@ -6,7 +6,7 @@ Get the big picture perspective:
 * [[Project phases]] (from now to post-production)
 * [[Project collaboration]] (how we work together)
 
-# Get involved and set up
+## Get involved and set up
 
 You can't do anything until you do this first, in order:
 
@@ -18,7 +18,7 @@ You can't do anything until you do this first, in order:
     * _Psst!_ A cool ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
-#  Do something together
+##  Do something together
 
 * [[Routine contributions]] (workflow scenarios)
 * [[Collaborative decision-making]]
@@ -26,7 +26,7 @@ You can't do anything until you do this first, in order:
 * [[Using issue labels]] (status flags)
 * [[Communication channels]] (merge into decision-making?)
 
-# Collaborator resources
+## Collaborator resources
 
 For the words people:
 
@@ -40,7 +40,7 @@ For the code and colors people:
     * _Psst!_ A sweet ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
 * [[Definition template]]
 
-# World of GitHub
+## World of GitHub
 
 Explorers will explore.
 
