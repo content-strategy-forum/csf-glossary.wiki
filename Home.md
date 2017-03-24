@@ -10,7 +10,7 @@ Get the big picture perspective of the glossary project:
 * [[Project phases]] (from now to post-production)
 * [[Project collaboration]] (how we work together)
 
-## Get involved and set up
+## Sign up and set up
 
 You can't do anything until you do this first, in order:
 
@@ -22,7 +22,7 @@ You can't do anything until you do this first, in order:
     * _Psst!_ A cool ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
-##  Do something together
+##  Collaborate
 
 * [[Routine contributions]] (workflow scenarios)
 * [[Collaborative decision-making]]
@@ -44,7 +44,7 @@ For the code and colors people:
     * _Psst!_ A sweet ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
 * [[Definition template]]
 
-## World of GitHub
+## GitHub explained
 
 Explorers will explore.
 
