@@ -103,11 +103,8 @@ Use a new paragraph for each real-world example. Each example must reference a s
 A given example can have more than one paragraph, of course.  
 
 <!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
-<figure>
-	<img alt="{{page.figalt}}" src="https://content-strategy-forum.github.io/csf-glossary/assets/images/{{page.figname}}.png">
-	<figcaption>
-		{{page.figcaption}} (Source: CSF, specifically for use with UX Content Glossary project.)
-	</figcaption>
+<figure><img alt="{{page.figalt}}" src="https://content-strategy-forum.github.io/csf-glossary/assets/images/{{page.figname}}.png">
+	<figcaption>{{page.figcaption}}</figcaption>
 </figure>
 
 <!-- SYSNONYMOUS TERMS PARAGRAPH(S), IF ANY -->
