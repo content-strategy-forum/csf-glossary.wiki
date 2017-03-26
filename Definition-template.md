@@ -8,7 +8,7 @@ This template and explanatory information will be updated whenever improvements 
 
 **On this page:**
 
-* [Template markup](#template-markup)
+* [Template](#template)
 * [Change explanations](#change-explanations)
     * [YAML Front Matter](#yaml-front-matter)
         * [title](#title)
@@ -33,107 +33,22 @@ This template and explanatory information will be updated whenever improvements 
             * [Reference system and format](#reference-system-and-format)
 * [Issue label updates](#issue-label-updates)
 
-# Template markup
+# Template
 
-To use the template, do the following: 
+The [definition template file](https://github.com/content-strategy-forum/csf-glossary/blob/master/definition-template.md) is in the root of the repository. When you [[clone the master repository]], you'll have the template in your local directory.
 
-1. Copy everything in the following code block.
-2. Paste it into your new draft definition file.
-3. Save the file in your clone repository.
-4. Make whatever copy contributions you want, as explained further down in [Change explanations](#change-explanations).
-5. Make the necessary [Issue label updates](#issue-label-updates), as described at bottom of page. 
+Here's how to start using it: 
 
-```
----
-published: true
-layout: definition
-
-##The term as title and file slug.
-title: 
-file-name:
-
-##Can term be categorized? If so, add it. 
-categories: 
-
-##Use tags to indicate lateral relationships.
-tags:
-
-##Must be 160 characters max (ideally 155). 
-description: 
-
-##Should be 50 words max, give or take a few.
-summary: 
-
-##Figure elements needed when figure is used (managers use only).
-figname: 
-figalt:
-figcaption: 
----
-
-# {{page.title}}
-
-<p class="summary">{{page.summary}}</p>
-
-<section class="contributors">
-	<ul class="authors wrap nomark">
-		<li>First Last<sup>1</sup></li>
-		<li>First Last<sup>2</sup></li>
-		<li>Et Cetera<sup>3</sup></li>
-	</ul>
-	<ol class="affiliations nomark">
-		<li><sup>1</sup> <a href="https://domain.tld">Affiliation Name</a></li>
-		<li><sup>2</sup> <a href="https://domain.tld">Affiliation Name</a></li>
-		<li><sup>3</sup> <a href="https://domain.tld">Et Cetera</a></li>
-	</ol>
-</section>
-
-<!-- PRIMARY PARAGRAPH(S) OF DEFINITION -->
-
-First para for primary term's explanation. Add the footnote reference number 
-on the most applicable sentence related to referenced source.<sup class="ref">1</sup> 
-
-Or simply use the reference number at the end of a full paragraph, if appropriate.<sup class="ref">2</sup>
-
-Use multiple paragraphs if needed.<sup class="ref">3</sup>
-
-<!-- REAL-WORLD EXAMPLE(S) -->
-
-Use a new paragraph for each real-world example. Each example must reference a source.<sup class="ref">4</sup> 
-
-A given example can have more than one paragraph, of course.  
-
-<!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
-<figure><img alt="{{page.figalt}}" src="https://content-strategy-forum.github.io/csf-glossary/assets/images/{{page.figname}}.png">
-	<figcaption>{{page.figcaption}}</figcaption>
-</figure>
-
-<!-- SYSNONYMOUS TERMS PARAGRAPH(S), IF ANY -->
-
-Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.<sup class="ref">5</sup> 
-
-A given example can have more than one paragraph, of course.<sup class="ref">6</sup>
-
-<!-- FOOTNOTES REFERENCES -->
-<hr class="footnotes">
-
-<ol class="references nomark">
-	<li><sup>1</sup>
-		F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
-	</li>
-	<li><sup>2</sup>
-		F. Last, _[Title of article](url)_, Name of site, Blog, YYYY, (accessed Month DD, YYYY).
-	</li>
-	<li><sup>3</sup>
-		Et cetera
-	</li>
-</ol>
-```
+1. Duplicate the template file in your local clone folder.
+2. Rename the duplicated file for the term draft you're starting. Use hyphens in place of spaces, all lowercase. (E.g. `content-analysis.md`)
+3. Make whatever copy contributions you want following [Change explanations](#change-explanations) on this page.
+4. Sync (down) the master repository with your clone.
+5. Push (up) your local changes to the master repo.
+6. Make the necessary [Issue label updates](#issue-label-updates), as described at bottom of page. 
 
 # Change explanations
 
-Everywhere you need to edit something in your file is describe in the following sections, from top to bottom of file. You only have to edit the content areas as decribed, and use whatever little bit of Markdown you want in your own paragraphs, which is probably not much, if anything. (Refer to the [[Glossary Markdown cheatsheet]], if needed.)
-
-The template structure demarcated with HTML comments in all-caps to guide you along (`<!-- SUMMARY -->`, `<!-- CONTRIBUTING AUTHORS -->`, etc.). Remove all of these comment lines from your draft _after_ (and only if) you provide initial definition copy, as they are not needed or desired in the file in order to be **production ready**. If you do not add your own copy right away, leave them in place to help guide the next person.
+All of the markup is already in place. You're just going to add/edit regular copy, and use whatever little bit of Markdown you want in your own paragraphs. (See the [[Glossary Markdown cheatsheet]], if needed.)
 
 ## YAML Front Matter
 
