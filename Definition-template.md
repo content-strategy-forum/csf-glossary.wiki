@@ -11,7 +11,6 @@ This template and explanatory information will be updated whenever improvements 
     * [YAML Front Matter](#yaml-front-matter)
         * [published](#published)
         * [layout](#layout)
-        * [category](#category)
         * [file-name](#file-name)
         * [title](#title)
         * [description](#description)
@@ -53,7 +52,6 @@ When you're set up locally and have verified the green light for creating a defi
 
 1. Duplicate the template file in your local clone folder. (Your operating system probably has a right-click menu option for this.)
 1. Rename the duplicated file to reflect the term you're starting the file for. Do not change the file extension. Use hyphens in place of spaces, all lowercase. (E.g. `pair-writing.md`)
-1. Move the file into the appropriate alphabetical folder (i.e. A, B, C, D ...) for which the first letter of the term matches. (This folder structure is used to organize the [production index](https://content-strategy-forum.github.io/csf-glossary/index.html).)
 1. **Important!** Sync (down) the master repository to your clone. (Ensures you have collaborator changes first. )
 1. Commit/push (up) your local changes to the master repo. 
 
@@ -111,22 +109,6 @@ To be ready, a file must have all needed content elements as described on this p
 
 The `layout` variable is fixed for all definition files. It defines which layout template to use for the given page, which should always be `definition`.
 
-### category
-
-The `category` variable is for you to add. It represents a folder name of the pattern, 'A', 'B', 'C', 'D'... and so forth to the end of the alphabet. The letter you choose should be the folder you put the draft file into when creating the file, respective to the first-letter of the concerned term.
-
-For example, a file for the term, _User story_, would be categorized as:
-
-```
-category: U
-```
-
-This value is critical for a couple of reasons. First, the letter categories organize the glossary index page. Also, the value is needed as a dependency in the path of the "Definition draft" permlink in the footer of each definition page. 
-
-```
-https://github.com/content-strategy-forum/csf-glossary/blob/master/{{page.category}}/{{page.file-name}}.md
-```
-
 ### file-name
 
 The `file-name` variable is for you to add. It is the name part of the file you are creating, written as a lowercase, hyphenated slug. For example:
@@ -135,7 +117,11 @@ The `file-name` variable is for you to add. It is the name part of the file you 
 file-name: pair-writing
 ```
 
-This supplies the terminal variable dependency in the production site footer for the "Definition draft" permlink, as shown previously.
+This supplies the terminal variable dependency in the production site footer for the "Definition draft" permlink:
+
+```
+https://github.com/content-strategy-forum/csf-glossary/blob/master/{{page.file-name}}.md
+```
 
 ### title
 
