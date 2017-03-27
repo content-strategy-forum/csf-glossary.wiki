@@ -57,9 +57,16 @@ When you're set up locally and have verified the green light for creating a defi
 1. **Important!** Sync (down) the master repository to your clone. (Ensures you have collaborator changes first. )
 1. Commit/push (up) your local changes to the master repo. 
 
-At this point the new blank file is added to master. All collaborators can see it. You now have a choice to make: continue with writing draft definition copy, or leave the new file alone and come back to it later (or not). 
+At this point the new blank file is added to master. All collaborators can see it. You now have a choice to make: 
 
-Leaving it alone means anyone else can start working on it by adding the **definition claimed (7 days)** label on the associated issue and getting busy. If you want to start the initial definition copy, then you need to go to the term's issue and add the label yourself. This tells everyone to leave that file alone until your 7 days is over. This prevents collaborators from stepping on each others' toes. See additional protocols for issues at the end of this page for when you've made file copy changes.
+* continue with writing draft definition copy, or 
+* leave the new file alone and come back to it later (or not). 
+
+Leaving it alone means anyone else can start working on it by adding the **definition claimed (7 days)** label on the associated issue, then proceeding to get busy. The label is part of our collaboration protocols, as described in [[using issue labels]]. It prevents collaborators from stepping on each others' toes.
+
+If you want to start the initial definition copy, then you need to add the **definition claimed (7 days)** label yourself to the term's issue. This tells everyone to leave that file alone until your 7 days is over. See additional protocols for issues at the end of this page for when you've made file copy changes.
+
+**Attention:** the sole act of adding a new definition file to the repository does not count for getting author credit on the file. To earn your name on the file as a contributing author, you must actually contribute to the definition copy to a measurable degree. This measure is first determined by what you initially write in a new file, then later by _finishing_ definition files, then finally by whatever approved _challenges_ and corresponding revisions you make in course of collaboration [[using issues]] and [[using issue labels]].
 
 # File change explanations
 
@@ -195,9 +202,16 @@ tags: [tag1, tag2, tag3, etc]
 
 ### figname, figalt and figcaption
 
-The 3 "fig" variables (are for technical editor use only. The variables have placeholder values by default. Just leave them in place. They fill the variable dependencies in the figure markup, if used. 
+The 3 "fig" variables are for technical editor use only. The variables have placeholder values by default. Just leave them in place. They fill the variable dependencies in the figure markup:
 
-You can help make a determination if a definition needs a figure or not. See more about figures in the [Figure](#figure) section below.
+```
+<!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
+<figure><img alt="{{page.figalt}}" src="{% include domain.html %}/csf-glossary/assets/images/{{page.figname}}.png">
+	<figcaption>{{page.figcaption}}</figcaption>
+</figure>
+``` 
+
+See the [Figure](#figure) section below for more explanation about handling figures.
 
 ## Contributing authors and affiliations
 
@@ -240,20 +254,35 @@ The HTML `<sup>...</sup>` are necessary for adding inline reference numbers for 
 
 ### Primary explanation
 
-Replace the following paragraphs with your own copy.
+The opening paragraph(s) of the definition article should focus on the primary term being defined. The placeholder copy in the definition also explains this, and is denoted by an HTML tag
 
 ```
+<!-- PRIMARY PARAGRAPH(S) OF DEFINITION -->
+
 First para for primary term's explanation. Add the footnote reference number 
-on the most applicable sentence related to referenced source.<sup class="ref">1</sup> 
+on the most applicable sentence related to referenced source.<sup class="ref">1</sup> Yadda yadda.
 
 Or simply use the reference number at the end of a full paragraph, if appropriate.<sup class="ref">2</sup>
 
-Use multiple paragraphs if needed.<sup class="ref">3</sup>
+Use multiple paragraphs, if needed.
 ```
+
+Edit the copy accordingly, or leave all the placeholder content alone if you don't intend to make any changes this time around. 
 
 ### Figure
 
-Figures are a special situation in the collaborative workflow. Repo managers have the responsibility to create custom figures for all glossary definitions, if/when a figure is needed at all. At that time, managers will also add the necessary figure Front Matter values too. 
+When used, figures should be in relation to the primary part of the definition, but preceded by at least the opening paragraph. This is explained in the template's placeholder copy too:
+
+```
+Somewhere in relation to the primary explanation might be a figure, but inserted after the opening paragraph somewhere.
+
+<!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
+<figure><img alt="{{page.figalt}}" src="{% include domain.html %}/csf-glossary/assets/images/{{page.figname}}.png">
+	<figcaption>{{page.figcaption}}</figcaption>
+</figure>
+```
+
+However, figures are a special situation in the collaborative workflow. Repo managers have the responsibility to create custom figures for all glossary definitions, if/when a figure is needed at all. At that time, managers will also add the necessary figure Front Matter values too. You do not have to touch the figure markup at all. 
 
 We follow this process for several reasons:
 
@@ -264,45 +293,47 @@ We follow this process for several reasons:
 
 Some definitions can benefit from figures, and figure concept ideas are easily imagined. Others definitions don't need figures at all, or at least they are not critical to understanding (though they could be a nice finishing touch). 
 
-You can help make the initial call about whether the definition could benefit from a figure or not. If you think a figure _is_ needed, or could benefit from having one, then:
+You can help make the initial call about whether the definition could benefit from a figure or not. If you do think a figure is appropriate, then:
 
 1. leave the figure markup in place, 
 2. move to the synonymous terms and footnotes areas, and 
 3. address the figure in the term's issue as explained in the last section of this page.
 
-If you think a figure is _not_ needed, then remove the entire block of figure markup from your file (from `<figure>` to `</figure>`, and remove the three related variables from the Front Matter (`figname`, `figalt`, and `figcaption`).
+If you think a figure is _not_ needed, then remove the entire placeholder block of text and markup as shown above, and remove the 3 placeholder values from related variables in the Front Matter.
 
 ### Examples
 
-Replace the following paragraphs with your own copy for real-life examples, if you can. One paragraph my be enough for multiple examples, depending on how much you elaborate. Feel free to use a para per example if you like. (Again, the footnote number is arbitrary here.) 
+Following the primary definition and figure (if used) should be one or more real-world examples (as opposed to theoretical). Ideally there is one paragraph of varying length for each example provided, and each example should have at least one reference, or it's probably not a good example to use.
 
 ```
-Use a new paragraph for each real-world example. Each example must reference a source.<sup class="ref">4</sup> 
+<!-- EXAMPLE(S) -->
 
-A given example can have more than one paragraph, of course.
+Use a new paragraph for each real-world example.<sup class="ref">4</sup> 
+
+Each example should reference a source, unless theoretical.<sup class="ref">5</sup>
 ```
-
-Examples will definitely require a source reference in the footnotes; one per each different real-world example you mention. Please don't add examples but not an associated source of reference.
 
 ### Similar terms
 
-Synonymous terms refers to the terms that are similar in meaning to the primary term, but which did not win out (via collaborator debate and majority vote) as having the primary spot in the glossary. In this case, the terms are still added in the index, but redirects are provided to the primary term definition.
+Similar terms refers to the terms that are similar in meaning to the primary term, but which did not win out (via collaborator debate) as having the primary spot in the glossary. In this case, the terms are still added in the index as secondary terms that redirect to the primary definition entry.
 
-To give those terms some lip service, without adding redundant definition files in the glossary, we explain them a bit in this final region of the primary term's body. This part would obviously require some effort spent researching and reading about synonymous terms, in which case you should provide a footnote reference for each synonymous term you talk about.
+To give those terms some lip service, without adding redundant definition files in the glossary, we explain them a bit in this final region of the primary term's body. This part would obviously require some effort researching and reading about related terms, in which case you should provide a footnote reference for each related term you talk about.
 
 Develop this section according to the following "ifs":
 
-* If there are no synonymous terms, skip this part of the defintion. 
-* If there are only one or two and there's not much to say about them, then say what you can in a single paragraph, and be sure to add source numbers for footnote references. 
-* If there are 3 or more and/or a bit more can be said about each one, use a separate paragraph for each one, again using references as expected.
+* If there are no synonymous terms, skip this part of the definition entirely. 
+* If there are only one or two related terms and there's not much to say about them, then say what you can in a single paragraph for both, and be sure to add reference numbers to the appropriate sentences. 
+* If there are 3 or more and/or a bit more can be said about each one, use a separate paragraph for each one, adding the reference numbers at the end of each paragraph, respectively.
 
-Replace the following text with your own copy: 
+Note the placeholder copy is also explanatory: 
 
 ```
-Use a new paragraph for each mention of a synonymous term. Each synonymous term mentioned must reference a source.<sup class="ref">5</sup> 
+<!-- SIMILAR TERMS EXPLAINED, IF ANY -->
 
-A given example can have more than one paragraph, of course.<sup class="ref">6</sup>
+Use a new paragraph for each mention of a similar term. Similar terms are what we include in the glossary index as _secondary_ entries that redirect to the primary entry. So don't include a "similar" term if it's not synonymous with the primary term, or at least close. Any differences for close terms should be explained. Similar terms mentioned must have at least one (different) source reference each.<sup class="ref">6</sup>
 ```
+
+If no similar terms exist to mention, remove the above default block of text from the file, including the HTML comment.
 
 ### Footnote references
 
