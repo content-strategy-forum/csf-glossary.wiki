@@ -45,13 +45,13 @@ If a primary term issue does exist but there's no draft file started, the issue 
 
 ## II) Start the definition file
 
-The [definition template file](https://github.com/content-strategy-forum/csf-glossary/blob/master/definition-template.md) is in the root of the repository. When you [[clone the master repository]], which you should have done before this point, you'll have the template in your local directory. 
+The [definition-template.md](https://github.com/content-strategy-forum/csf-glossary/blob/master/definition-template.md) file is in the root of the repository. When you [[clone the master repository]], which you should have done before this point, you'll have the template in your local directory. 
 
 When you're set up locally and have verified the green light for creating a definition file, proceed as follows:
 
 1. Duplicate the template file in your local clone folder. (Your operating system probably has a right-click menu option for this.)
-1. Rename the duplicated file to reflect the term you're starting the file for. Do not change the file extension. Use hyphens in place of spaces, all lowercase. (E.g. `content-analysis.md`)
-1. Move the file into the appropriate alphabetical folder (i.e. A, B, C, D ...) for which the first letter of the term matches. (This folder structure is used to organize the [main index](https://content-strategy-forum.github.io/csf-glossary/index.html).)
+1. Rename the duplicated file to reflect the term you're starting the file for. Do not change the file extension. Use hyphens in place of spaces, all lowercase. (E.g. `pair-writing.md`)
+1. Move the file into the appropriate alphabetical folder (i.e. A, B, C, D ...) for which the first letter of the term matches. (This folder structure is used to organize the [production index](https://content-strategy-forum.github.io/csf-glossary/index.html).)
 1. **Important!** Sync (down) the master repository to your clone. (Ensures you have collaborator changes first. )
 1. Commit/push (up) your local changes to the master repo. 
 
@@ -61,39 +61,93 @@ Leaving it alone means anyone else can start working on it by adding the **defin
 
 # File change explanations
 
-All of the markup is already in place. You're just going to add/edit regular copy, and use whatever little bit of Markdown you want in your own paragraphs. (See the [[Glossary Markdown cheatsheet]], if needed.)
+Don't be put off by all the HTML markup you see in the template. You don't have to touch it, nor do you have to add any yourself. All of the markup is already in place. If any changes to template HTML are needed, the technical editors will do it and update any past definition files too. The HTML is necessary or we can't add important accessibility, metadata, and semantic schema attributes, which we will be adding over time. Markdown alone is incapable of supporting such attributes.
+
+But we can use basic Markdown in the general paragraphs (see the [[Glossary Markdown cheatsheet]], if needed), which are what you will be writing. And you can easily add the important text elements in the "Front Matter" at top of each file. Neither of which requires knowledge of HTML or touching it at all. Just be careful not to move or delete the HTML that already exists, unless instructed to.
 
 ## YAML Front Matter
 
-At the top of the template is the [YAML](http://yaml.org/) Front Matter. YAML is "a human friendly data serialization standard for all programming languages." In our case, it's part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the production frontend. 
-
-You don't have to know YAML, you just have to add content values where Front Matter elements are blank, when appropriate. The values you add are dynamically inserted in templates when pages are built at the production end. This makes it very easy to work on glossary definition files without wading through HTML unnecessarily.
-
-The Front Matter elements you need to provide content for are describe next.
-
-### title
-
-The `title` is the name of the term your starting the definition file for. The value is used in various output locations, including the page `<title>` for machines, the `<h1>` header for humans, and so forth. 
-
-Use sentence-case, and no punctuation. For example:
+At the top of the template is the [YAML](http://yaml.org/) Front Matter. It looks like this:
 
 ```
-title: Pair writing
+---
+published: false
+layout: definition
+
+file-name: 
+title: 
+description: 
+summary:
+tags: 
+
+figname: placeholder
+figalt: Placeholder
+figcaption: Candidate for a custom figure?
+---
 ```
+The Front Matter, as it's called, is part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the [production frontend](https://content-strategy-forum.github.io/csf-glossary/). It's also extremely user-friendly, making it easy to work on important elements without wading through HTML unnecessarily. All you have to do is add the missing variable text. 
+
+Specifically, you only focus on the 5 middle middle variables: `file-name`, `title`, `description`, `summary`, and `tags`. But we'll describe each here anyway so you know what they're for.
+
+### published
+
+The `published` variable relates with whether a file is published (`true`) or not (`false`). This variable is for chief editor use only. The file is not published by default and remains unpublished until it works through a collaborative state of being sufficiently ready. 
+
+To be ready, a file must have all needed content elements as described on this page, then pass the [[technical editor's checklist]], then be reviewed by the chief editor who will make the status change and update the [index.md](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) file in relation.  
+
+### layout
+
+The `layout` variable is fixed for all definition files. It defines which layout template to use for the given page, which should always be `definition`.
 
 ### file-name
 
-This is also the term name, but written as an hyphenated slug. This is used in the "draft" permlink back to the source file for the definition, which is in the footer of a given definition page.
-
-No capitalization and hyphens in place of spaces. For example:
+The `file-name` variable is for you to add. It is the name part of the file you are creating, written as a lowercase, hyphenated slug. For example:
 
 ```
 file-name: pair-writing
 ```
 
-### categories
+This is used as a link dependency in the production site footer. It provides the specific "Definition draft" permlink back to the source file for the definition, which is in the footer of a given definition page.
 
-Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
+### title
+
+The `title` variable is for you to add, it is the 'human-readable' form of the glossary term for which the file is for, written in sentence-case. For example:
+
+```
+title: Pair writing
+```
+
+The value is used in at least 2 output locations: the page `<title>` for machines, the `<h1>` header for humans at top of definition pages. 
+
+### description
+
+The `description` variable is for you to add (and can be edited by others, if reasonable). It should be a hyper-concise paragraph not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation. The description variable is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+
+As example, the following description has 130 characters, well within the ideal length:
+
+```
+description: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
+```
+
+Another example with 156 characters, also ideal (remember, 160 chars max):
+
+```
+description: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
+```
+
+### summary
+
+The `summary` variable is for you to add (and can be edited by others, if reasonable). The summary should be a single paragraph around 50 words, give or take. The summary should be slightly more explanatory than the description above, but much less detailed than the full definition. The summary outputs under the human-readable title on the production page.
+
+Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any footnote references or numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS.
+
+For example:
+
+```
+summary: Your own summary text goes here.
+```
+
+See any of the published definitions as example of target size and style.
 
 ### tags
 
@@ -109,38 +163,6 @@ And add multiple tags like this:
 
 ```
 tags: [tag1, tag2, tag3, etc]
-```
-
-### description
-
-The `description` value is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
-
-The description should be 1–3 sentences, but not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation of text in search results.
-
-For example, the following description has 130 characters, so it's well within an ideal size:
-
-```
-description: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
-```
-
-And here's another example with 156 characters, also ideal (remember, 160 chars max):
-
-```
-description: Short strings of text (1-5 words) used in digital interfaces to guide exploration, text input, personalization, and the like. Not the same as microcopy.
-```
-
-### summary
-
-The `summary` value is used at the top of the definition pages, and may also be used later when filtering definition articles by categories and/or tags as title/summary lists.
-
-The summary should be a single paragraph not more than about 50 words, give or take. The summary should be slightly more explanatory than the description above, but much less detailed than the full definition. 
-
-Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any footnote references or numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS.
-
-For example:
-
-```
-summary: Your own summary text goes here.
 ```
 
 ### figname, figalt and figcaption
