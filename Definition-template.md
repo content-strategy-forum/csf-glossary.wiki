@@ -84,9 +84,12 @@ published: false
 layout: definition
 
 file-name: 
-title: 
-description: 
+title:
+ 
+description:
+ 
 summary:
+
 tags: 
 
 figname: placeholder
