@@ -18,7 +18,7 @@ This template and explanatory information will be updated whenever improvements 
         * [summary](#summary)
         * [tags](#tags)
         * [figname, figalt and figcaption](#figname-figalt-and-figcaption)
-    * [Contributing authors and affiliations](#contributing-author-affiliations)
+    * [Contributing authors and affiliations](#contributing-authors-and-affiliations)
         * [Names](#names)
         * [Affiliations](#affiliations)
     * [Main definition](#main-definition)
