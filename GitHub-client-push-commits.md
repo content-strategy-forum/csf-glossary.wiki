@@ -14,7 +14,7 @@ Proceed as follows to push your changes:
 
 Regarding step 2: This syncs the master repo down to your clone. This ensures any changes made to the master by other collaborators since you were away are updated to your clone first, as they should be. This avoids syncing conflicts when you push your own changes back to the master.
 
-With regard to monitor collaborator contributions.. We work in relation to the collaboration protocols described in [[using issues]] and [[using labels]], so no collaborator should be working on the same drafts simultaneously. If you don't see any changes in relation to files you were working on, continue to commit your changes. Otherwise, check the discussion history and status labels in the issue for the term you're working on to see if there's confusion with a collaborator and clear that up before making any more file changes. The important thing here is we don't overwrite the progress others have made, rather we build on it and communicate that progress using issues.  
+With regard to monitor collaborator contributions.. We work in relation to the collaboration protocols described in [[using issues]] and [[using issue labels]], so no collaborator should be working on the same drafts simultaneously. If you don't see any changes in relation to files you were working on, continue to commit your changes. Otherwise, check the discussion history and status labels in the issue for the term you're working on to see if there's confusion with a collaborator and clear that up before making any more file changes. The important thing here is we don't overwrite the progress others have made, rather we build on it and communicate that progress using issues.  
 
 Regarding step 3: Your changed files will appear in the files list.
 
