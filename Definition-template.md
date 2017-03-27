@@ -57,7 +57,7 @@ When you're set up locally and have verified the green light for creating a defi
 
 At this point the new blank file is added to master. All collaborators can see it. You now have a choice to make: continue with writing draft definition copy, or leave the new file alone and come back to it later (or not). 
 
-Leaving it alone means anyone else can start working on it by adding the **definition claimed (7 days)** label and getting busy. If you want to start the initial definition copy, then you need to go to the term's issue and add the label yourself. This tells everyone to leave that file alone until your 7 days is over. See additional protocols for issues at the end of this page for when you've made file copy changes.
+Leaving it alone means anyone else can start working on it by adding the **definition claimed (7 days)** label on the associated issue and getting busy. If you want to start the initial definition copy, then you need to go to the term's issue and add the label yourself. This tells everyone to leave that file alone until your 7 days is over. This prevents collaborators from stepping on each others' toes. See additional protocols for issues at the end of this page for when you've made file copy changes.
 
 # File change explanations
 
