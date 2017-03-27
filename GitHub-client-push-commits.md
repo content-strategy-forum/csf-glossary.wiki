@@ -1,14 +1,8 @@
-To use these instructions you must have _Outside Collaborator_ rights to the repository, as explained in [[Project collaboration]]).
+To use these instructions you must have _Outside Collaborator_ rights to the repository, as explained in [[Project collaboration]]). 
 
-The assumption at this point is you have:
+The assumption at this point is you have [cloned the master repository on your local machine](), you are [familiar with the GitHub desktop client UI](), and you have changes ready to be _pushed_ back to the master. Thus your conceptual setup is represented by the following diagram.
 
-* the GitHub client installed, 
-* a clone of the master repository created on your local machine, and 
-* changes made to one or more files in the clone directory, which are ready to be _pushed_ back to the master.
-
-Thus your conceptual setup is represented by the following diagram.
-
-![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/push-rights-diagram.png) 
+![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/fig-clone-model.png) 
 
 Now proceed as follows to push your changes:
 
