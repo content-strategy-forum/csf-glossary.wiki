@@ -1,15 +1,13 @@
-Use this template to start a new glossary definition file. Make sure a term issue exists for the definition before starting. If no issue exists, start one first [[Using issues]] and [[Using issue labels]]. 
-
-You do not have to finish an entire definition. You don't even have to write any copy at first, just starting the draft file, if it's missing, is enough. Or you can start the definition copy and leave some work for others to do. This will likely be necessary for some things, like examples, references, and figures. Remember this is a collaborative project. Others might have their own insights. This is what collaboration is for.
-
-Using the template assumes you've already [cloned the master repository](https://github.com/content-strategy-forum/csf-glossary/wiki/Clone-the-master-repository), [found a trusty text editor](https://github.com/content-strategy-forum/csf-glossary/wiki/Find-a-good-text-editor), and have read about [[routine contributions]]. By wading through that information you're better equipped to dive in.   
+Use this template to start a new glossary definition file. You do not have to "finish" a definition (utopia is always a dangling carrot). You don't even have to start the initial copy. Creating the initial draft file, if it's missing, is enough. Or you can start the definition copy and leave some work for others to do. Whatever. This will likely be necessary anyway for elements like definition examples, references, and figures. Remember, this is a collaborative project.   
 
 This template and explanatory information will be updated whenever improvements are made to it. 
 
 **On this page:**
 
-* [Template](#template)
-* [Change explanations](#change-explanations)
+* [Using the template](#using-the-template)
+    * [I) Check status of term's issue](#i-check-status-of-terms-issue)
+    * [II) Start the definition file](#ii-start-the-definition-file)
+* [File change explanations](#change-explanations)
     * [YAML Front Matter](#yaml-front-matter)
         * [title](#title)
         * [file-name](#file-name)
@@ -33,20 +31,35 @@ This template and explanatory information will be updated whenever improvements 
             * [Reference system and format](#reference-system-and-format)
 * [Issue label updates](#issue-label-updates)
 
-# Template
+# Using the template
 
-The [definition template file](https://github.com/content-strategy-forum/csf-glossary/blob/master/definition-template.md) is in the root of the repository. When you [[clone the master repository]], you'll have the template in your local directory.
+New definition files should only be created according to collaboration protocols. Otherwise communication breaks down and people starting working rogue. That's not good. The protocol for creating new definition files is a two-step process.
 
-Here's how to start using it: 
+## I) Check status of term's issue
 
-1. Duplicate the template file in your local clone folder.
-2. Rename the duplicated file for the term draft you're starting. Use hyphens in place of spaces, all lowercase. (E.g. `content-analysis.md`)
-3. Make whatever copy contributions you want following [Change explanations](#change-explanations) on this page.
-4. Sync (down) the master repository with your clone.
-5. Push (up) your local changes to the master repo.
-6. Make the necessary [Issue label updates](#issue-label-updates), as described at bottom of page. 
+An issue must exist for each primary glossary term _before_ its definition file is started. Search the [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) list to find out if a given term issue exists. Term issues are distinctive by their titling convention, `term: Term name`. 
 
-# Change explanations
+Chances are the issue does already exist, unless you're intention is to propose a new glossary term, in which case you should _not_ be starting a draft file yet (see protocols in [[Using issues]] and [[Using issue labels]]). 
+
+If a primary term issue does exist but there's no draft file started, the issue should have 2 labels on it: **term primary** and **definition file needs created**. That's your green light to go ahead an create the file using the instructions in the next section.
+
+## II) Start the definition file
+
+The [definition template file](https://github.com/content-strategy-forum/csf-glossary/blob/master/definition-template.md) is in the root of the repository. When you [[clone the master repository]], which you should have done before this point, you'll have the template in your local directory. 
+
+When you're set up locally and have verified the green light for creating a definition file, proceed as follows:
+
+1. Duplicate the template file in your local clone folder. (Your operating system probably has a right-click menu option for this.)
+1. Rename the duplicated file to reflect the term you're starting the file for. Do not change the file extension. Use hyphens in place of spaces, all lowercase. (E.g. `content-analysis.md`)
+1. Move the file into the appropriate alphabetical folder (i.e. A, B, C, D ...) for which the first letter of the term matches. (This folder structure is used to organize the [main index](https://content-strategy-forum.github.io/csf-glossary/index.html).)
+1. **Important!** Sync (down) the master repository to your clone. (Ensures you have collaborator changes first. )
+1. Commit/push (up) your local changes to the master repo. 
+
+At this point the new blank file is added to master. All collaborators can see it. You now have a choice to make: continue with writing draft definition copy, or leave the new file alone and come back to it later (or not). 
+
+Leaving it alone means anyone else can start working on it by adding the **definition claimed (7 days)** label and getting busy. If you want to start the initial definition copy, then you need to go to the term's issue and add the label yourself. This tells everyone to leave that file alone until your 7 days is over. See additional protocols for issues at the end of this page for when you've made file copy changes.
+
+# File change explanations
 
 All of the markup is already in place. You're just going to add/edit regular copy, and use whatever little bit of Markdown you want in your own paragraphs. (See the [[Glossary Markdown cheatsheet]], if needed.)
 
