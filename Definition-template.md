@@ -10,6 +10,8 @@ This template and explanatory information will be updated whenever improvements 
 * [File change explanations](#change-explanations)
     * [YAML Front Matter](#yaml-front-matter)
         * [published](#published)
+        * [layout](#layout)
+        * [category](#category)
         * [file-name](#file-name)
         * [title](#title)
         * [description](#description)
@@ -21,9 +23,9 @@ This template and explanatory information will be updated whenever improvements 
         * [Affiliations](#affiliations)
     * [Main definition](#main-definition)
         * [Primary explanation](#primary-explanation)
-        * [Examples](#examples)
         * [Figure](#figure)
-        * [Synonymous terms](#synonymous-terms)
+        * [Examples](#examples)
+        * [Similar terms](#similar-terms)
         * [Footnote references](#footnote-references)
             * [References per region](#references-per-definition-region)
             * [Choosing references](#)
@@ -99,6 +101,22 @@ To be ready, a file must have all needed content elements as described on this p
 
 The `layout` variable is fixed for all definition files. It defines which layout template to use for the given page, which should always be `definition`.
 
+### category
+
+The `category` variable is for you to add. It represents a folder name of the pattern, 'A', 'B', 'C', 'D'... and so forth to the end of the alphabet. The letter you choose should be the folder you put the draft file into when creating the file, respective to the first-letter of the concerned term.
+
+For example, a file for the term, _User story_, would be categorized as:
+
+```
+category: U
+```
+
+This value is critical for a couple of reasons. First, the letter categories organize the glossary index page. Also, the value is needed as a dependency in the path of the "Definition draft" permlink in the footer of each definition page. 
+
+```
+https://github.com/content-strategy-forum/csf-glossary/blob/master/{{page.category}}/{{page.file-name}}.md
+```
+
 ### file-name
 
 The `file-name` variable is for you to add. It is the name part of the file you are creating, written as a lowercase, hyphenated slug. For example:
@@ -107,7 +125,7 @@ The `file-name` variable is for you to add. It is the name part of the file you 
 file-name: pair-writing
 ```
 
-This is used as a link dependency in the production site footer. It provides the specific "Definition draft" permlink back to the source file for the definition, which is in the footer of a given definition page.
+This supplies the terminal variable dependency in the production site footer for the "Definition draft" permlink, as shown previously.
 
 ### title
 
@@ -117,7 +135,17 @@ The `title` variable is for you to add, it is the 'human-readable' form of the g
 title: Pair writing
 ```
 
-The value is used in at least 2 output locations: the page `<title>` for machines, the `<h1>` header for humans at top of definition pages. 
+The value is used in 2 output locations. One is the page `<title>` for machines:
+
+```
+<title>{{page.title}} | UX Content Glossary</title>
+```
+
+The other is the `h1` header for humans at top of definition pages, which you can see the markup for in the template (**do not change it**):
+
+```
+<h1 class="term-title">{{page.title}}</h1>
+``` 
 
 ### description
 
@@ -167,35 +195,9 @@ tags: [tag1, tag2, tag3, etc]
 
 ### figname, figalt and figcaption
 
-When a figure is used in a definition, it must be done in conjunction with `figname`, `figalt`, and `figcaption` elements in the Front Matter. However, figures are a special situation in the collaborative workflow. Managers have the responsibility to create custom figures for all glossary definitions, if/when a figure is needed at all. At that time, managers will also add the necessary figure Front Matter values too. 
+The 3 "fig" variables (are for technical editor use only. The variables have placeholder values by default. Just leave them in place. They fill the variable dependencies in the figure markup, if used. 
 
-We follow this process for several reasons:
-
-1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. We skip that seek-and-ask step by creating our own, and thus all figures adopt the licensing rights of the glossary automatically. (See [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md).)
-2. It gives a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
-3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
-4. It simplifies the collaborative process around figure decisions, and keep issues updated in the process.
-
-Some definitions can benefit from figures, and figure concept ideas are easily imagined. Others definitions don't need figures at all, or at least they are not critical to understanding (though they could be a nice finishing touch). 
-
-You can help make the initial call about whether the definition could benefit from a figure or not...
-
-If you think a figure _is_ needed, or could benefit from having one, then:
-
-1. Leave the figure markup in place, 
-2. move to the synonymous terms and footnotes areas, and 
-3. address the figure in the term's issue as explained in the last section of this page.
-
-If you think a figure is _not_ needed, then remove the entire block of figure markup from your file, from the related HTML comment to closing `</figure>` tag, as indicated here:
-
-```
-<!-- FIGURE (REMOVE CODE IF NOT NEEDED) -->
-<figure>
-...
-</figure>
-```
-
-Either way, leave the 3 YAML Front Matter items blank.
+You can help make a determination if a definition needs a figure or not. See more about figures in the [Figure](#figure) section below.
 
 ## Contributing authors and affiliations
 
@@ -249,6 +251,27 @@ Or simply use the reference number at the end of a full paragraph, if appropriat
 Use multiple paragraphs if needed.<sup class="ref">3</sup>
 ```
 
+### Figure
+
+Figures are a special situation in the collaborative workflow. Repo managers have the responsibility to create custom figures for all glossary definitions, if/when a figure is needed at all. At that time, managers will also add the necessary figure Front Matter values too. 
+
+We follow this process for several reasons:
+
+1. It eliminates having to find figures that are public domain, or that we must get rights of use for; and they would have to be one or the other otherwise. We skip that seek-and-ask step by creating our own, and thus all figures adopt the licensing rights of the glossary automatically. (See [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md).)
+2. It gives a more unbiased impression to readers, as opposed to images sourced by a given brand or individual. The glossary is not meant to be a promotional vehicle for brands.
+3. It enables normalizing the design pattern across all figures in the glossary. This removes the visual hodge-podge affect that otherwise comes from plucking figures from many different sources.
+4. It simplifies the collaborative process around figure decisions, and keep issues updated in the process.
+
+Some definitions can benefit from figures, and figure concept ideas are easily imagined. Others definitions don't need figures at all, or at least they are not critical to understanding (though they could be a nice finishing touch). 
+
+You can help make the initial call about whether the definition could benefit from a figure or not. If you think a figure _is_ needed, or could benefit from having one, then:
+
+1. leave the figure markup in place, 
+2. move to the synonymous terms and footnotes areas, and 
+3. address the figure in the term's issue as explained in the last section of this page.
+
+If you think a figure is _not_ needed, then remove the entire block of figure markup from your file (from `<figure>` to `</figure>`, and remove the three related variables from the Front Matter (`figname`, `figalt`, and `figcaption`).
+
 ### Examples
 
 Replace the following paragraphs with your own copy for real-life examples, if you can. One paragraph my be enough for multiple examples, depending on how much you elaborate. Feel free to use a para per example if you like. (Again, the footnote number is arbitrary here.) 
@@ -261,7 +284,7 @@ A given example can have more than one paragraph, of course.
 
 Examples will definitely require a source reference in the footnotes; one per each different real-world example you mention. Please don't add examples but not an associated source of reference.
 
-### Synonymous terms
+### Similar terms
 
 Synonymous terms refers to the terms that are similar in meaning to the primary term, but which did not win out (via collaborator debate and majority vote) as having the primary spot in the glossary. In this case, the terms are still added in the index, but redirects are provided to the primary term definition.
 
