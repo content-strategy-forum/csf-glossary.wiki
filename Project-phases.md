@@ -17,16 +17,6 @@ Monitor [Issues](https://github.com/content-strategy-forum/csf-glossary/issues).
 
 As outside collaborators (writers and editors) continue to develop glossary definitions in phase II, project managers will keep developing the tech side of things, inching the production glossary closer to an ethical product. Besides getting the initial production architecture setup, including optimization of template front matter and use of Jekyll variables, it also means layering in the desired accessibility and semantic schema attributes on glossary templates.
 
-Where we're at so far:
-
-* [x] Wiki docs (mostly) written
-* [x] Google Page & Jekyll setup: [glossary homepage](https://content-strategy-forum.github.io/csf-glossary/)
-* [x] Base [[definition template]] ready for use
-* [ ] Accessibility attributes added to template
-* [ ] Semantic (RDFa) elements added to template
-* [ ] Glossary index fully constructed
-* [ ] Custom subdomain: glossary.csf.community (if we do this, it will not be "https", as the SSL for that requires using Cloudflare in relation to a GitHub Page, and we're not going to go that far with it)
-
 See [[Production glossary structure]] for more about production development and design.
 
 # IV) Evolution
