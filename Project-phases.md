@@ -9,22 +9,25 @@ To get settled into GitHub, we need to get all prior work in Google Drive migrat
 
 # II) Drafts development
 
-This phase is basically the ongoing collaboration routine; developing glossary entries from approving target terms to production ready status. 
+This phase is basically the ongoing collaboration routine; from proposing new glossary terms to making associated definition files production ready. Anyone can do this now, no matter your comfort zone with GitHub. See the links under **_Sign up and set up_** and **_Collaborate_** on the wiki [[Home]] to get started.
 
-Anyone can do this now, no matter your comfort zone with GitHub: 
-
-* [You have a GitHub account and know how to make pull requests](https://github.com/content-strategy-forum/csf-glossary/wiki/Jedi-path-to-collaboration).
-* [You're new to using GitHub](https://github.com/content-strategy-forum/csf-glossary/wiki/Padawan-path-to-collaboration).
+Monitor [Issues](https://github.com/content-strategy-forum/csf-glossary/issues). They are the life-blood of this project's collaboration. Read about [[using issues]] and [[using issue labels]] in relation.   
 
 # III) Production site development
 
-As outside collaborators (writers and editors) continue to develop glossary definitions in phase II, project managers will begin adding the production resources to the master repository. This effectively turns the master repository into a kind of flat-file database that powers a live glossary website, as depicted in the following figure.
+As outside collaborators (writers and editors) continue to develop glossary definitions in phase II, project managers will keep developing the tech side of things, inching the production glossary closer to an ethical product. Besides getting the initial production architecture setup, including optimization of template front matter and use of Jekyll variables, it also means layering in the desired accessibility and semantic schema attributes on glossary templates.
 
-![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/fig-production-model.png) 
+Where we're at so far:
 
-Anyone with [Jekyll](http://jekyllrb.com) website design/development experience is welcome to help with this phase, if it doesn't get done sooner. 
+* [x] Wiki docs (mostly) written
+* [x] Google Page & Jekyll setup: [glossary homepage](https://content-strategy-forum.github.io/csf-glossary/)
+* [x] Base [[definition template]] ready for use
+* [ ] Accessibility attributes added to template
+* [ ] Semantic (RDFa) elements added to template
+* [ ] Glossary index fully constructed
+* [ ] Custom subdomain: glossary.csf.community (if we do this, it will not be "https", as the SSL for that requires using Cloudflare in relation to a GitHub Page, and we're not going to go that far with it)
 
-See [[Production glossary structure]] for more specifics about production development and design.
+See [[Production glossary structure]] for more about production development and design.
 
 # IV) Evolution
 
