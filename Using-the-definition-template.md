@@ -10,13 +10,11 @@ This template and explanatory information will be updated whenever improvements 
 * [File change explanations](#change-explanations)
     * [Front Matter](#yaml-front-matter)
         * [published](#published)
-        * [layout](#layout)
-        * [file-name](#file-name)
-        * [title](#title)
         * [description](#description)
         * [summary](#summary)
         * [tags](#tags)
-        * [figname, figalt and figcaption](#figname-figalt-and-figcaption)
+        * [contributors](#contributors)
+        * [figure variable](#figname-variable)
     * [Contributing authors and affiliations](#contributing-authors-and-affiliations)
         * [Names](#names)
         * [Affiliations](#affiliations)
@@ -74,82 +72,72 @@ But we can use basic Markdown in the general paragraphs (see the [[Glossary Mark
 
 ## Front Matter
 
-At the top of the template is [YAML](http://yaml.org/) "Front Matter". YAML is a human-friendly data serialization language, which, oversimplifying it, makes it easy for people to work with content without all the code in the way:
+At the top of the template is the "front matter", written in [YAML](http://yaml.org/), a human-friendly data serialization language. The front matter is a critical part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the [production frontend](https://content-strategy-forum.github.io/csf-glossary/).
+
+Front matter is also great for adding/editing metadata, microcopy, and similar so you don't have to wade through HTML markup. Instead, you add your text strings and microcopy at the top of the page where it's easy to see and read. This also helps prevent accidental edits of the HTML. 
+
+The front matter begins and ends with a line of 3 hyphens. Never remove those. Between those lines are a series of variables (e.g. `published`, `layout`, `issue_id`, etc). This is what you see by default:
 
 ```
 ---
 published: false
 layout: definition
+issue_id:
 
-file-name: 
+file_name: 
 title:
  
 description:
  
 summary:
 
-tags: 
+tags:
+
+contributors:
+  - name: First Last
+    affiliation: Entity Name
+    url: https://content-strategy-forum.github.io/csf-glossary/{{file_name}}.html 
 
 figname: placeholder
 figalt: Placeholder
 figcaption: Candidate for a custom figure?
 ---
 ```
-The Front Matter is important for a couple of reasons. First it's part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the [production frontend](https://content-strategy-forum.github.io/csf-glossary/). 
 
-It's also great for dealing with metadata, microcopy, and the like so that it's easier for people to add and edit content without wading through HTML itself. This also helps prevent accidental edits of the HTML. All you have to do is add the missing variable text. 
+The top-to-bottom order of the variables doesn't matter, but we have them organized in a semi-logical manner for technical editing reasons, so it's best if you don't go mixing the order around to stay consistent. The blank lines between variables also don't matter, but it's just easier to see the variables like this than when they are all pressed together, especially after you start adding the content values.
 
-Specifically, you only focus on the 5 middle middle variables: `file-name`, `title`, `description`, `summary`, and `tags`. But we'll describe each here anyway so you know what they're for.
+The following table explains all the front matter variables and which ones you are responsible for.
+
+| Variable | Do you add/edit? | What is it (or for)? | Rules | 
+| --- | --- | --- |
+| published | No | defines whether the file is published or not | true/false |
+| layout | No | defines what HTML template the web page should use | fixed value (`definition`) |
+| issue_id | Yes | the ID of the issue for the file, which must exist before file is started | number |
+| file_name | Yes | the file name for the Markdown document; parses to "Source file" link in production site footer | a lowercase, hyphenated slug (e.g. `pair-writing`) |
+| title | Yes | human-friendly version of term; parses to the human-readable title of definition page | sentence-case (e.g. `Pair writing`) |
+| description | Yes | parses to the HTML `head` meta-description, etc | 160 characters max |
+| summary | Yes | parses to the definition summary under the page title | single para; ~50 words, give or take |
+| tags | No, not yet | will provide a means for filtering the glossary; but this is a future development | single, or comma-separated |
+| contributors | Yes | values parse into the respective author/affiliation markup | your names and URL |
+| figure | No | values parse into the respective figure markup, when one is appropriate | file name, alt text, caption |
+
+Additional notes, where appropriate, are provided for each variable in the following sections.
 
 ### published
 
-The `published` variable relates with whether a file is published (`true`) or not (`false`). This variable is for chief editor use only. The file is not published by default and remains unpublished until it works through a collaborative state of being sufficiently ready. 
+The `published` variable is for chief editor use only. The file is not published by default and remains unpublished until it works through a collaborative state of being sufficiently ready for prime-time. To be ready, a file must:
 
-To be ready, a file must have all needed content elements as described on this page, then pass the [[technical editor's checklist]], then be reviewed by the chief editor who will make the status change and update the [index.md](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md) file in relation.  
+1. have all needed content elements as described on this page, 
+1. pass the [[technical editors' checklist]], then 
+1. be reviewed by the chief editor
 
-### layout
-
-The `layout` variable is fixed for all definition files. It defines which layout template to use for the given page, which should always be `definition`.
-
-### file-name
-
-The `file-name` variable is for you to add. It is the name part of the file you are creating, written as a lowercase, hyphenated slug. For example:
-
-```
-file-name: pair-writing
-```
-
-This supplies the terminal variable dependency in the production site footer for the "Definition draft" permlink:
-
-```
-https://github.com/content-strategy-forum/csf-glossary/blob/master/{{page.file-name}}.md
-```
-
-### title
-
-The `title` variable is for you to add, it is the 'human-readable' form of the glossary term for which the file is for, written in sentence-case. For example:
-
-```
-title: Pair writing
-```
-
-The value is used in 2 output locations. One is the page `<title>` for machines:
-
-```
-<title>{{page.title}} | UX Content Glossary</title>
-```
-
-The other is the `h1` header for humans at top of definition pages, which you can see the markup for in the template (**do not change it**):
-
-```
-<h1 class="term-title">{{page.title}}</h1>
-``` 
+The chief editor then changes the variable value to `true`, add term to the [index.md](https://github.com/content-strategy-forum/csf-glossary/blob/master/index.md), and commits changes to publish the work.
 
 ### description
 
-The `description` variable is for you to add (and can be edited by others, if reasonable). It should be a hyper-concise paragraph not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation. The description variable is used in various output locations, including the `meta` description tag, the title attribute value of linked terms in the glossary index, and search engine results.
+The `description` value should be a hyper-concise paragraph not more than a 160 characters in total length. The Mozilla Developer Network [recommends 155 characters(https://moz.com/learn/seo/meta-description) to avoid any truncation. The description variable is used in the `meta` description tag, search engine results, and potentially in the title attribute value of linked terms in the glossary index.
 
-As example, the following description has 130 characters, well within the ideal length:
+An example description with 130 characters, well within the ideal length:
 
 ```
 description: A collaborative writing process that matches a knowledge expert with a copywriter or editor to produce a piece of written content. 
@@ -163,21 +151,11 @@ description: Short strings of text (1-5 words) used in digital interfaces to gui
 
 ### summary
 
-The `summary` variable is for you to add (and can be edited by others, if reasonable). The summary should be a single paragraph around 50 words, give or take. The summary should be slightly more explanatory than the description above, but much less detailed than the full definition. The summary outputs under the human-readable title on the production page.
-
-Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any footnote references or numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS.
-
-For example:
-
-```
-summary: Your own summary text goes here.
-```
-
-See any of the published definitions as example of target size and style.
+The `summary` value should be a single paragraph around 50 words, give or take. The summary should be slightly more explanatory than the description above, but much less detailed than the full definition. Do not mention examples, figures, or synonymous terms in the summary. Nor should there be any inline footnote numbers added here. Do not use Markdown formatting on any of the copy, as formatting is handled in CSS.
 
 ### tags
 
-Skip this one for now. Leave it blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
+Skip this one for now. Leave the variable value blank. We'll come back to grouping and tagging terms later after exploring it a bit in [[Term categories and tags]]. This information will update when functionally ready.
 
 But, when adding tags, add a single tag like this:
 
@@ -191,7 +169,43 @@ And add multiple tags like this:
 tags: [tag1, tag2, tag3, etc]
 ```
 
-### figname, figalt and figcaption
+### contributors
+
+The `contributors` variable requires 3 pieces of information for each contributing writer: name, affiliation, and URL of affiliation. Placeholder values exist in the default variable:
+
+```
+contributors:
+  - who: First Last
+    affiliation: Entity Name
+    affiliation-url: https://content-strategy-forum.github.io/csf-glossary/{{file_name}}.html
+```
+
+Contributors add their own details in the order contributions are made to the file. You only add the information for yourself _if_ you provide any copy contribution to the definition. (Just creating the file doesn't count for author credit.)
+
+So, if you were "Pat Stewart" working at "Stewart Agency", which had a website at "https://pat-stewart.agency", you would change the default values to:
+
+```
+contributors:
+  - who: Pat Stewart
+    affiliation: Stewart Agency
+    affiliation-url: https://pat-stewart.agency
+```
+
+If Tracy Connors was the second contributor to the definition, they would add another three lines for their details immediately under the previous entry:
+
+```
+contributors:
+  - who: Pat Stewart
+    affiliation: Stewart Agency
+    affiliation-url: https://pat-stewart.agency
+  - who: Tracy Connors
+    affiliation: University of Twente, Department of Marketing and Communications
+    affiliation-url: https://www.utwente.nl/en/mc/
+```
+
+Note the indentation of each line, and particularly the first line for each respective contributor, which requires the preceding hyphen to parse each person's data correctly. To make it easy, each additional contributor can copy the three lines of the preceding contributor, paste the lines underneath, and edit them accordingly.
+
+### figure variable
 
 The 3 "fig" variables are for technical editor use only. The variables have placeholder values by default. Just leave them in place. They fill the variable dependencies in the figure markup:
 
@@ -200,7 +214,26 @@ The 3 "fig" variables are for technical editor use only. The variables have plac
 <figure><img alt="{{page.figalt}}" src="{% include domain.html %}/csf-glossary/assets/images/{{page.figname}}.png">
 	<figcaption>{{page.figcaption}}</figcaption>
 </figure>
-``` 
+```
+
+<section class="contributors">
+	<ul class="authors nomark">
+		{% assign counter = 1 %}
+			{% for item in include.ref %}
+			<li>{{item.name}}<sup>{{counter}}</sup></li>
+        		{% assign counter = counter | plus:1 %}
+		{% endfor %}
+	</ul>
+	<ol class="affiliations nomark">
+		{% assign counter = 1 %}
+			{% for item in include.ref %}
+        		<li><sup>{{counter}}</sup><a href="{{item.url}}">{{item.affiliation}}</a></li>
+        		{% assign counter = counter | plus:1 %}
+		{% endfor %}
+	</ol>
+</section>
+
+
 
 See the [Figure](#figure) section below for more explanation about handling figures.
 
