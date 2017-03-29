@@ -37,7 +37,7 @@ For the words people:
 
 * [[Style guidelines]]
 * [[Glossary Markdown cheatsheet]]
-* [[Definition template]]
+* [[Using the definition template]]
 
 For the code and colors people:
 
