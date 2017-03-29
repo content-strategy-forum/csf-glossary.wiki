@@ -43,7 +43,7 @@ For the code and colors people:
 
 * [[Production glossary structure]]
     * _Psst!_ A sweet ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
-* [[Definition template]]
+* [[Using the definition template]]
 
 ## GitHub explained
 
