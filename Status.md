@@ -22,6 +22,6 @@ The mile-high picture of where we're at. When all boxes are checked in the follo
     * [ ] Accessibility attributes added to template
     * [ ] Semantic schema (RDFa) attributes added to template
 * [ ] Glossary index templates fully constructed
-* [ ] Custom subdomain set up (glossary.csf.community )
+* [ ] **Maybe.** Custom subdomain set up (glossary.csf.community )
 
-If we go forward with the subdomain, it probably won't be "https", because you can't set it up on a GitHub Page without using Cloudflare, and we're not setting up a Cloudflare account for that one purpose. Since this site is a static file system with no data transactions, it's not a big deal anyway. 
+If we go forward with the subdomain, it probably won't be "https", because you can't set it up on a GitHub Page without using Cloudflare, and we're not setting up a Cloudflare account for that one purpose. Since this site is a static file system with no data transactions and custom-created imagery, it's not a big deal anyway. 
