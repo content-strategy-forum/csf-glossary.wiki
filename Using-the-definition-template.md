@@ -8,7 +8,7 @@ This template and explanatory information will be updated whenever improvements 
     * [I) Check status of term's issue](#i-check-status-of-terms-issue)
     * [II) Start the definition file](#ii-start-the-definition-file)
 * [File change explanations](#change-explanations)
-    * [YAML Front Matter](#yaml-front-matter)
+    * [Front Matter](#yaml-front-matter)
         * [published](#published)
         * [layout](#layout)
         * [file-name](#file-name)
@@ -72,9 +72,9 @@ Don't be put off by all the HTML markup you see in the template. You don't have 
 
 But we can use basic Markdown in the general paragraphs (see the [[Glossary Markdown cheatsheet]], if needed), which are what you will be writing. And you can easily add the important text elements in the "Front Matter" at top of each file. Neither of which requires knowledge of HTML or touching it at all. Just be careful not to move or delete the HTML that already exists, unless instructed to.
 
-## YAML Front Matter
+## Front Matter
 
-At the top of the template is the [YAML](http://yaml.org/) Front Matter. It looks like this:
+At the top of the template is [YAML](http://yaml.org/) "Front Matter". YAML is a human-friendly data serialization language, which, oversimplifying it, makes it easy for people to work with content without all the code in the way:
 
 ```
 ---
@@ -95,7 +95,9 @@ figalt: Placeholder
 figcaption: Candidate for a custom figure?
 ---
 ```
-The Front Matter, as it's called, is part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the [production frontend](https://content-strategy-forum.github.io/csf-glossary/). It's also extremely user-friendly, making it easy to work on important elements without wading through HTML unnecessarily. All you have to do is add the missing variable text. 
+The Front Matter is important for a couple of reasons. First it's part of the templating system used by GitHub Pages and Jekyll to make the repository function as a flat-file backend to the [production frontend](https://content-strategy-forum.github.io/csf-glossary/). 
+
+It's also great for dealing with metadata, microcopy, and the like so that it's easier for people to add and edit content without wading through HTML itself. This also helps prevent accidental edits of the HTML. All you have to do is add the missing variable text. 
 
 Specifically, you only focus on the 5 middle middle variables: `file-name`, `title`, `description`, `summary`, and `tags`. But we'll describe each here anyway so you know what they're for.
 
