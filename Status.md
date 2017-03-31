@@ -18,7 +18,7 @@ The mile-high picture of where we're at. When all boxes are checked in the follo
 * [x] Glossary architecture conceived ([[production glossary structure]])
 * [x] Wiki docs written
 * [x] Production site set up with Google Page & Jekyll ([Glossary Index](https://content-strategy-forum.github.io/csf-glossary/)
-* [x] [[Using the definition template]] created (can be used now)
+* [x] [[Using the definition template]] created. **Currently undergoing dev here!**
     * [ ] Accessibility attributes added to template
     * [ ] Semantic schema (RDFa) attributes added to template
 * [ ] Glossary index templates fully constructed
