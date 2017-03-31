@@ -6,7 +6,7 @@ The mile-high picture of where we're at. When all boxes are checked in the follo
 
 * [ ] Issues created for _initial_ terms:
     * [x] Dropped terms
-    * [ ] Primary terms (about 80% done)
+    * [ ] Primary terms (about 50% done)
 * [ ] Source files started for initial primary terms (1%)
 * [ ] Initial term definitions production ready ( <1%)
 
