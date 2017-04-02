@@ -2,7 +2,7 @@ Keep this top-to-bottom structure in mind as we work to production development l
 
 # Production glossary site
 
-The production glossary will function as a standalone web product at `glossary.csf.community`. The site will be built as an HTML5 document type, semantically structured with RDFa against [schema.org](https://schema.org), have sufficient metadata for search ranking, and so forth. The production site will be powered by the master repository itself as a flat-file website using GitHub Pages and Jekyll. The concept is shown in the following diagram.
+The production glossary will function as a standalone web product. The site will be built as an HTML5 document type, semantically structured with RDFa against [schema.org](https://schema.org), have sufficient metadata for search ranking, and so forth. The production site will be powered by the master repository itself as a flat-file website using GitHub Pages and Jekyll. The concept is shown in the following diagram.
 
 ![Editors model of GitHub use](https://github.com/content-strategy-forum/csf-glossary/blob/master/_wikiuse/fig-production-model.png)
 
@@ -10,9 +10,7 @@ As the diagram shows:
 
 1. Collaborators work with master files via local clones of the repository.
 2. The master evolves from the collaboration and serves as a kind of flat-file database that live-feeds the website.
-3. The glossary is rendered as a fully interactive website at `https:glossary.csf.community`.
-
-The website must be setup using [GitHub Pages](https://pages.github.com/), [Jekyll](http://jekyllrb.com/), and a [subdomain name](https://help.github.com/articles/setting-up-a-custom-subdomain/) with [https setup](https://www.jonathan-petitcolas.com/2017/01/13/using-https-with-custom-domain-name-on-github-pages.html). 
+3. The glossary is rendered as a fully interactive website.
 
 # Glossary index
 
@@ -43,7 +41,7 @@ The specific components, top-to-bottom, that make up the definition article type
 
 1. Title (glossary term)
 1. Summary (brief, and used at top of definition copy and as hover-title microcopy on index links)
-1. Names and affiliations of contributors to the definition (as tracked through repo collaboration and [[using issues]])
+1. Names and affiliations of contributors to the definition (as tracked through repo collaboration and [[using issues]] and [[using issue labels]])
 1. Keywords
 1. Definition body (including any figures as inserted components)  
 1. Footnote references
@@ -62,11 +60,11 @@ Not every definition must have all the descriptive elements. For example, some d
 
 # Glossary terms
 
-In addition to drafting/editing definitions, a key aspect of the collaboration process ([[using issues]]) is to hash out:
+In addition to drafting/editing definitions, a key aspect of the collaboration process ([[using issues]] and [[using issue labels]]) is to hash out:
 
 1. What terms represent the principle glossary entries among potentially synonymous terms.
 1. What terms can be left out of the glossary entirely.
 
 **Expect to exclude:** proprietary terms, terms strongly aligned to one specific area of interest, proper nouns, expressions coined and used by one person or agency, and so forth. This determination is a little subjective, of course, which is why all terms (selected for use or not) must have an associated [Issue](https://github.com/content-strategy-forum/csf-glossary/issues) for friendly debate and status tracking.
 
-See the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k) for the current working list of terms. See [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) for decision status of any given term. If a term does not yet have an issue, feel free to create it following the protocols for [[using issues]] in this project.
+See the [Glossary terms register](https://docs.google.com/spreadsheets/d/1jHT7VYY7YZ7aPAsXVt-tIOr1kwr_qkCOu02J0m1bT4k) for the current working list of terms. See [Issues](https://github.com/content-strategy-forum/csf-glossary/issues) for decision status of any given term. If a term does not yet have an issue, feel free to create it following the protocols for [[using issues]]  and [[using issue labels]] in this project.
