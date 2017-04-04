@@ -1,4 +1,4 @@
-Any plain text editor will work for this project, so what do we mean by a "Markdown-friendly" text editor? 
+Any plain text editor will work for this project if you're already comfortable with markup languages like Markdown, so what do we mean by a "Markdown-friendly" text editor? 
 
 Before we answer that, let's make clear what you should _not_ use when editing definition files in this project...
 
