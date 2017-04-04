@@ -14,7 +14,7 @@ That's right. **Do not** use something like Microsoft Word to edit Markdown file
 
 ## What is "Markdown-friendly"?
 
-Now, to the question. A Markdown-friendly text editor means one that will give you some visual feedback about the Markdown syntax you apply on content as you write it. This is called "live preview" out in the wild. Live preview is nice because it allows you to see, in many cases, how the syntax changes the text you're applying it to without having to render the content first as a web file.
+A Markdown-friendly text editor means one that will give you some visual feedback about the Markdown syntax you apply on content as you write it. This is called "live preview" out in the wild. Live preview is nice because it allows you to see, in many cases, how the syntax changes the text you're applying it to without having to render the content first as a web file.
 
 ## Two types of text editors — pick the one that best suits you
 
