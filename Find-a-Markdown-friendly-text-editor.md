@@ -2,15 +2,17 @@ Any plain text editor will work for this project, so what do we mean by a "Markd
 
 Before we answer that, let's make clear what you should _not_ use when editing definition files in this project...
 
-          ↓ ⬇︎ ↓
+```
+         ↓ ⬇︎ ↓
 ┏━━━━━━━━━━━━━━━━━━━━━┓
 ┃  NO WORD PROCESSORS!  ┃
 ┗━━━━━━━━━━━━━━━━━━━━━┛
-          ↑ ⬆︎ ↑
+         ↑ ⬆︎ ↑
+```
 
 That's right. **Do not** use something like Microsoft Word to edit Markdown files. Beside the fact word processors like Word do not create plain text content (i.e. content that is not formatted with rich text), you should be looking at this project as a chance to get out of your hum-drum tool routine and learn something new. Spread your wings. Expand your horizons.
 
-Now, to the question. A Markdown-friendly text editor means one that will give you some visual feedback about the Markdown syntax you apply on content as you write it. This is nice because it allows you to see what the syntax applies, in many cases, without having to render the content first as a web file.
+Now, to the question. A Markdown-friendly text editor means one that will give you some visual feedback about the Markdown syntax you apply on content as you write it. This is called "live preview" out in the wild. Live preview is nice because it allows you to see how formatting your adding, in many cases, in relation to the syntax you're using without having to render the content first as a web file.
 
 One thing to be aware of when picking text editors, they generally come as two kinds: editors for coders, and editors for writers. The 'coder' editors can be used for writing, of course, but the 'writer' editors are not well suited for coding. And by coding we mean something as basic as HTML or CSS. If you're just a writer, we recommend a text editor geared for that purpose. 
 
