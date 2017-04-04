@@ -22,6 +22,8 @@ One thing to be aware of when picking text editors, they generally come designed
 
 You can easily see who a text editor is for by the way the application is marketed. A text editor for writers will address writer needs specifically. You won't see any mention of "coding" or "development" anywhere in the marketing copy for a 'writers' editor. Another distinction between the two types is line numbers. If an editor provides line numbers down the left side, it's primarily got coders in mind.
 
+Writers in this project will never have to touch code, so you do not need a 'code' editor. But either type will work just fine.
+
 ## Mac users
 
 Mac users will know what we mean. A great text editor geared for 'writers' on macOS and iOS is [iA Writer](https://ia.net/writer/). Another great one is [Ulysses](https://ulyssesapp.com/). But there are others.
