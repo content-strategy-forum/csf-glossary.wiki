@@ -8,18 +8,19 @@ This wiki aims to describe everything you need to know about the **[UX Content G
 
 The bird's-eye perspective:
 
+* The customary [README](https://github.com/content-strategy-forum/csf-glossary/blob/master/README.md)
 * [[Status]]
 * [[Audience and scope]]
-* [[Project phases]] (from now to post-production)
-* [[Project collaboration]] (how we work together)
+* [[Project phases]] (through post-production)
+* [[Project collaboration]] (roles and hierarchy)
 
 ## Sign up and set up
 
 You can't do anything until you do this first, in order:
 
 1. Create a [free GitHub account](https://github.com/join), if you don't have one.
-1. [[Request to collaborate]].
-1. [[Find a good text editor]]
+1. [[Request to collaborate]]
+1. [[Find a Markdown-friendly text editor]]
 1. [[Install the GitHub desktop client]]
 1. [[Clone the master repository]]
     * _Psst!_ A ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
