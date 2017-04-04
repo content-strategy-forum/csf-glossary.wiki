@@ -28,7 +28,7 @@ You can't do anything until you do this first, in order:
 
 ##  Collaboration & communication
 
-Or, how to do the harmonious two-step.
+Or, how to do the _harmonious boogie_.
 
 * [[Routine contributions]] (workflow scenarios)
 * [[Collaborative decision-making]]
