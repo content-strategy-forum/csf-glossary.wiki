@@ -22,7 +22,7 @@ You can't do anything until you do this first, in order:
 1. [[Find a good text editor]]
 1. [[Install the GitHub desktop client]]
 1. [[Clone the master repository]]
-    * _Psst!_ A cool ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
+    * _Psst!_ A ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
 ##  Collaborate
@@ -44,7 +44,7 @@ For the words people:
 For the code and colors people:
 
 * [[Production glossary structure]]
-    * _Psst!_ A sweet ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
+    * _Psst!_ A ["collaboration to production" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-production-model.png)
 * [[Using the definition template]]
 
 ## GitHub explained
