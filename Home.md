@@ -6,7 +6,7 @@ This wiki aims to describe everything you need to know about the **[UX Content G
 
 ## Project overview
 
-Get the big picture perspective of the glossary project:
+The bird's-eye perspective:
 
 * [[Status]]
 * [[Audience and scope]]
