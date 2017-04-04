@@ -18,9 +18,9 @@ A Markdown-friendly text editor means one that will give you some visual feedbac
 
 ## Two types of text editors — pick the one that best suits you
 
-One thing to be aware of when picking text editors, they generally come designed with a specific user in mind: coders and writers. The 'coder' editors can be used for writing, of course, but the 'writer' editors are not well suited for coding. And by coding we mean something as basic as HTML or CSS. If you're just a writer, we recommend a text editor geared for that purpose. If you dabble at all in a little HTML or want that exposure, then go with a 'coder' editor. Or, like this author, you can have one of each.
+One thing to be aware of when picking text editors, they generally come designed with a specific user in mind: coders or writers. The 'coder' editors can be used for writing, of course, but the 'writer' editors are not well suited for coding. And _coding_ here means something as basic as HTML or CSS. If you're just a writer, we recommend a text editor geared for that purpose. If you dabble at all in a little HTML or want that exposure, then go with a 'coder' editor. Or, like this author, you can have one of each for whatever situation you're working in.
 
-You can easily see which is which by the way the application is marketed. A text editor for writers will address writer needs specifically. You won't see any mention of "coding" or "development" anywhere in the marketing copy for a 'writers' editor. Another distinction between the two types is line numbers. If an editor provides line numbers down the left side, it's primarily got coders in mind.
+You can easily see who a text editor is for by the way the application is marketed. A text editor for writers will address writer needs specifically. You won't see any mention of "coding" or "development" anywhere in the marketing copy for a 'writers' editor. Another distinction between the two types is line numbers. If an editor provides line numbers down the left side, it's primarily got coders in mind.
 
 ## Mac users
 
