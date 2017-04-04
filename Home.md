@@ -26,13 +26,14 @@ You can't do anything until you do this first, in order:
     * _Psst!_ A ["clone setup" diagram](https://github.com/content-strategy-forum/csf-glossary/raw/master/_wikiuse/fig-clone-model.png)
 1. [Tour the GitHub client UI](https://github.com/content-strategy-forum/csf-glossary/wiki/GitHub-client-UI-explained)
 
-##  Collaborate
+##  Collaboration & communication
+
+Or, how to do the harmonious two-step.
 
 * [[Routine contributions]] (workflow scenarios)
 * [[Collaborative decision-making]]
 * [[Using issues]] (decision histories)
 * [[Using issue labels]] (status flags)
-* [[Communication channels]] (merge into decision-making?)
 
 ## Collaborator resources
 
