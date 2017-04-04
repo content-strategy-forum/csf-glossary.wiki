@@ -10,7 +10,7 @@ Before we answer that, let's make clear what you should _not_ use when editing d
          ↑ ⬆︎ ↑
 ```
 
-That's right. **Do not** use something like Microsoft Word to edit Markdown files. Beside the fact word processors like Word do not create plain text content (i.e. content that is not formatted with rich text), you should be looking at this project as a chance to get out of your hum-drum tool routine and learn something new. Spread your wings. Expand your horizons.
+That's right. **Do not** use something like Microsoft Word to edit Markdown files. Beside the fact word processors like Word do not create plain text content (i.e. content that is not formatted with rich text), you should be looking at this project as a chance to learn something new. To spread your wings and expand your horizons. To do things as others do when working on certain platforms and with certain file formats.
 
 Now, to the question. A Markdown-friendly text editor means one that will give you some visual feedback about the Markdown syntax you apply on content as you write it. This is called "live preview" out in the wild. Live preview is nice because it allows you to see how formatting your adding, in many cases, in relation to the syntax you're using without having to render the content first as a web file.
 
