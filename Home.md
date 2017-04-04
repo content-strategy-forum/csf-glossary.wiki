@@ -35,7 +35,7 @@ You can't do anything until you do this first, in order:
 
 For the words people:
 
-* [[Style guidelines]]
+* [[Glossary style guidelines]]
 * [[Glossary Markdown cheatsheet]]
 * [[Using the definition template]]
 
