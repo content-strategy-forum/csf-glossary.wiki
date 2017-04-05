@@ -12,7 +12,7 @@ The bird's-eye perspective:
 * [[Status]]
 * [[Audience and scope]]
 * [[Project phases]] (through post-production)
-* [[Project collaboration]] (roles and hierarchy)
+* [[Collaboration roles and hierarchy]]
 
 ## Sign up and set up
 
