@@ -1,4 +1,4 @@
-This is it, Octocat! This is your business-as-usual routine as a collaborator. By this point you're familiar with the project objectives and protocols, have your local clone set up and synced, and you're ready to make a contribution as a collaborator. Let's put it all together by walking through some likely scenarios.
+By this point you're familiar with the project objectives and protocols, have your local clone set up and synced, and you're ready to make a contribution as a collaborator. This page details some likely next scenarios.
 
 On this page:
 
