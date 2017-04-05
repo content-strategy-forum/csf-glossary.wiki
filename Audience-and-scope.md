@@ -14,7 +14,7 @@ Target users of this glossary are:
 
 ## Glossary collaborators
 
-We assume people interested in collaborating on the glossary will work in content-as-service fields across the UX domain, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return. See [[project collaboration]] about different collaborating roles.
+We assume people interested in collaborating on the glossary will work in content-as-service fields across the UX domain, but may also be new to GitHub. If you are new to GitHub, great. GitHub is as useful for content collaboration as it is for code collaboration. We want to help you see that with this opportunity to learn GitHub basics in a friendly and supportive way, while you help create something useful for target audiences in return. See [[Collaboration roles and hierarchy]] for more about roles, rights, and attribution.
 
 Experienced GitHub users are welcome too, of course, and feel free to use `git` on the command-line, if you prefer.
 
