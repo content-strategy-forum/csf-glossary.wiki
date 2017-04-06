@@ -1,4 +1,4 @@
-We'll remain a little flexible on this, but following are the high-level stages of development from draft to production.
+We'll remain a little flexible on this, but following are the high-level stages of development from draft to production. You might want to see what the [[Status]] is too.
 
 # I) Migration from Google Drive
 
