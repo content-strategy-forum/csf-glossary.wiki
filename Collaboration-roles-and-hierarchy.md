@@ -2,7 +2,7 @@ Collaboration on the glossary is a function of access rights to the repository, 
 
 **On this page:**
 
-* [Content](#context)
+* [Context](#context)
 * [Owner](#owner)
 * [Managers](#managers)
 * [Outside collaborators](#outside-collaborators)
