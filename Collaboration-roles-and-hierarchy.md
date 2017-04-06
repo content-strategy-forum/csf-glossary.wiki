@@ -113,9 +113,9 @@ Inquirers are people who don't have — nor want — a GitHub account, but still
 
 # Request to collaborate
 
-You must request and be granted **outside collaborator** rights (see [[Collaboration roles and hierarchy]]) in order to modify glossary content (create, edit, or delete files, improve metadata or semantics, etc.)
+You must request **outside collaborator** rights to modify glossary content (create, edit, or delete files, improve metadata or semantics, etc.)
 
-If you have a GitHub account and want to collaborate, go to the [REQUESTS TO COLLABORATE](https://github.com/content-strategy-forum/csf-glossary/issues/70) issue and make a reply comment with the following information:
+If you would like to do this and have a GitHub account, go to the [REQUESTS TO COLLABORATE](https://github.com/content-strategy-forum/csf-glossary/issues/70) issue and make a reply comment with the following information:
 
 * Your first and last name
 * An affiliation website URL
