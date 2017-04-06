@@ -1,18 +1,14 @@
-You must request and be granted **outside collaborator** rights (see [[project collaboration]]) in order to contribute as a writer or editor and get credit in the production glossary. 
+You must request and be granted **outside collaborator** rights (see [[Collaboration roles and hierarchy]]) in order to modify glossary content (create, edit, or delete files, improve metadata or semantics, etc.)
 
-After creating your GitHub account, do this:
+If you have a GitHub account and want to collaborate, open the [Request to collaborate]() issue and make a reply comment with the following information:
 
-1. Start a [new issue](https://github.com/content-strategy-forum/csf-glossary/issues)
-2. For the **title**, use "Request to collaborate".
-3. In the **Comment**,  begin with "@wion" and continue to present yourself by sharing responses to the following:
-    * What's your day job title? (Or what do you primarily do?)
-    * What's your professional web address? (Indicate the one we can use on your credits information.)
-    * What's your interest as a collaborator? (Do you mostly expect to write? Edit the writing of others? Both?) 
-    * What's your familiarity with GitHub, Markdown, and HTML? (Be honest. Beginners most welcome here.)
-    * Have you ever worked with a GitHub Pages/Jekyll repository before? (Such experience is not required, but maybe you're someone who can help in that respect.)
+* Your first and last name
+* An affiliation website URL
+* Your country of residence
+* The primarily **role** you expect to contribute by
 
-The '@wion' part in the comment will ensure the repository owner is notified of your request. You're request will be addressed at first opportunity and a response made back to you on the issue you start.
+**Why do we request this information?**
+
+We need this information to give you attribution on the glossary index (all collaborators), and on the individual definition files you might work on (writers only). The information is also necessary for the metadata and linked data built into the glossary architecture.
 
 When your rights are granted, you'll be added to the list of [Outside Collaborators](https://github.com/orgs/content-strategy-forum/outside-collaborators) with associated rights of access to the "csf-glossary" repository.
-
-Now you need to [[Install the GitHub desktop client]].
