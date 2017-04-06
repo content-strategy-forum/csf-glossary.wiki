@@ -19,7 +19,7 @@ As outside collaborators (writers and editors) continue to develop glossary defi
 
 See [[Production glossary structure]] for more about production development and design.
 
-# IV) Evolution
+# IV) Rolling / evolution
 
 Basically this is phase II in "continuous" mode. 
 
