@@ -1,34 +1,32 @@
-Collaboration on the glossary is a function of access rights to the repository, the types of contributor roles we need, and your familiarity using GitHub. The following total collaborator types are identified and defined for glossary collaboration:
+Collaboration on the glossary is a function of access rights to the repository, the types of contributor roles we need, and your familiarity using GitHub. We assume most collaborators won't have much GitHub experience, if any at all. Thus we aim for using GitHub in a way that lowers the bar to contributions as much as possible while still using GitHub's workflow to help regulate glossary progress. Collaborators must be self-regulating, diplomatic, and working within the established protocols to ensure collaboration is systematic and productive. Be sure to read up on [[Using issues]] and [[Using issue labels]].
 
-* [owner](#owner)
-* [managers](#managers)
-* [outside collaborators](#outside-collaborators)
-    * [editors](#editors)
-    * [writers](#writers)
-    * [developers](#developers)
-* [advisors](#advisors)
-* [inquirers](#inquirers)
+**On this page:**
 
-First a little context in relation to the collaborator list above.
+* [Content](#context)
+* [Owner](#owner)
+* [Managers](#managers)
+* [Outside collaborators](#outside-collaborators)
+    * [Editors](#editors)
+    * [Writers](#writers)
+    * [Developers](#developers)
+* [Advisors](#advisors)
+* [Inquirers](#inquirers)
 
 # Context
 
-"**Owner**", "**managers**", and "**outside collaborators**" are GitHub terms in relation to repository access. We adopt the terms here for convenience because you'll see them used in the GitHub interface when looking in the right places. These 3 classifications of collaborators (including editors, writers, and developers) have 'write' (push) access to the repository, which is the primary way we work on this project. No pull requests will be accepted (except possibly from developers in relation to production architecture).
+"**Owner**", "**managers**", and "**outside collaborators**" are GitHub terms in relation to repository access. We adopt the terms here for convenience because you'll see them used in the GitHub interface if looking in the right places. These 3 classifications of collaborators (including editors, writers, and developers) have 'write' access to the repository, which is the primary way we work on this project. No pull requests will be accepted (except, perhaps, from developers in relation to production architecture).
 
-We assume most collaborators won't have much GitHub experience, if any at all. Thus we aim for using GitHub in a way that lowers the bar to contributions as much as possible while still providing technical regulation to our collaborative workflow. This means, contrary to logic, that people with little GitHub experience will nevertheless have full access rights to the master repository files. 
+The glossary is semantically structured against [schema.org](http://schema.org) to give attribution to contributors. The attribution is manifest to humans on glossary pages via YAML data serialization, and to machines as linked data via JSON-LD. All collaborators with rights to the repository will contribute in one or more of the following roles, which are relevant to linked data attribution:
 
-Instead of technology controlling the workflow between writers, editors, and publishers (managers), collaborators must be self-regulated and diplomatic. To that end, protocols are in place to help ensure collaboration is systematic and productive. Be sure to read up on [[Using issues]] and [[Using issue labels]].
-
-## Collaborator attribution
-
-The glossary is semantically structured to give attribution to contributors. The attribution is manifest to humans on glossary pages, and to machines as linked data. Of the total recognized types of collaborators listed above, the following specific roles are relevant to linked data attribution:
-
-* writers
+* owner
 * editors
+* writers
 * developers
 * advisors
 
-Technical specs are forthcoming to describe how it all works, for those interested. Or you can simply look at the files in the repository. It's all there in black and white. The manifest aspects for humans, however, are detailed in the relevant sections below.
+For those curious about the semantic side of this project, technical specs are forthcoming to describe how it works in relation to the technologies involved under the hood (Jekyll, YAML, Liquid, HTML, and JSON-LD). Or you can simply look at the repository file tree. It's all there in black and white, for your learning pleasure. 
+
+The human side of it all is detailed in the relevant sections below.
 
 # Owner
 
