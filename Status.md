@@ -24,4 +24,4 @@ The mile-high picture of where we're at. When all boxes are checked in the follo
 * [ ] Glossary index template fully constructed and file tree functioning as index lists
 * [ ] Custom subdomain set up (e.g. glossary.csf.community ) — TENTATIVE
 
-If we go forward with the custom subdomain, it won't be secure "https", because you can't set up true Secure Socket Layers (SSL) on GitHub Pages if you use any kind of custom domain. (It's currently secure with GitHub's default URL.) It's possible to use Cloudflare as an intermediate solution, but we're not setting up a Cloudflare account for the sole purpose of this project. 
+If we go forward with the custom subdomain, it won't be secure "https", because you can't set up true Secure Socket Layers (SSL) on GitHub Pages if you use any kind of custom domain. (It's currently secure with GitHub's default URL.) It's possible to use [Cloudflare](https://www.cloudflare.com) as an intermediate solution, but we're not setting up a Cloudflare account for the sole purpose of this project. 
