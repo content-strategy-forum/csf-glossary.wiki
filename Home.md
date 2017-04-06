@@ -19,7 +19,7 @@ The bird's-eye perspective:
 You can't do anything until you do this first, in order:
 
 1. Create a [free GitHub account](https://github.com/join), if you don't have one.
-1. [[Request to collaborate]]
+1. [Request to collaborate](https://github.com/content-strategy-forum/csf-glossary/issues/70)
 1. [[Find a Markdown-friendly text editor]]
 1. [[Install the GitHub desktop client]]
 1. [[Clone the master repository]]
