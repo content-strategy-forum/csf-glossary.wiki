@@ -64,7 +64,9 @@ Additional conditions are noted below for each role type.
 
 ### Editors
 
-Ideally, contributing editors are people who are editors by trade, recognized in their field, and/or have published a relevant book.
+(In this project, the labels, 'editors' and 'reviewers' mean the same thing — people who review the copy efforts of definition writers. The two terms are relevant to YAML and JSON-LD development, but for purposes of collaboration, they mean the same thing.) 
+
+Ideally, contributing editors are people who are editors by trade, recognized in their field, and/or have published a relevant book on the subject of a given definition.
 
 Editors review and correct definition copy from writers. They also have more decision-making power as far as draft development goes, within the collaborative framework.
 
@@ -77,6 +79,8 @@ The scope of editor responsibilities are:
 Editors are credited in the global contributors list on the glossary index (homepage). They also get added to the (semantic) linked data as ‘editor’ for the respective definition files they serve as editor for (i.e. they appear to machines, not humans.) Multiple editors can exist for a given definition file over time.
 
 ### Writers
+
+(In this project, the labels, 'writers' and 'authors' mean the same thing — people who contribute definition copy. The two terms are relevant to YAML and JSON-LD development, but for purposes of collaboration, they mean the same thing.)
 
 A writer contributes copy to definitions. They can not be authors of a published book in the field. We let the glossary be an opportunity for less known writers to get some attribution.
 
